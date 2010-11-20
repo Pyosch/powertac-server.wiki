@@ -11,7 +11,7 @@ This space is for managing the development of the Power TAC competitive simulati
 ## [[Getting Started]]
 Find out how to set up a development environment and hook up to the various tools that we use to share and coordinate our work.
 
-## Development Policies
+## [[Development Policies]]
 
 ## Game Design
 
