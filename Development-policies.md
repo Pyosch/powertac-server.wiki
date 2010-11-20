@@ -27,6 +27,11 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
 
 ### Coding Guidelines
 
+* Please follow our [[Coding Guidelines]].
+* Consistency and readability are at least as important as performance, except in very unusual circumstances. If you find yourself in one of those circumstances, please include commentary that explains why you felt a need to diverge from project standards.
+* For small standalone tools (shell scripts, Python programs), include a header that explains how to use your code.
+* For all other code, include a header comment that explains what the code is, what role it plays, and how to use it. 
+
 ### Package (namespace) usage
 The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages.
 
