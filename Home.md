@@ -11,8 +11,9 @@ Ressources
 * **Discussions**: Please subscribe to the developers mailing list at [[http://power-tac-developers.975333.n3.nabble.com/]].
 * **Papers**: Can be found at [[http://powertac.org]].
 
-Getting Started
+[[Getting Started]]
 ----------------------
+Find out how to set up a development environment and hook up to the various tools that we use to share and coordinate our work.
 
 Development Policies
 -------------------------------
