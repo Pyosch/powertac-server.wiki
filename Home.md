@@ -12,6 +12,7 @@ This space is for managing the development of the Power TAC competitive simulati
 Find out how to set up a development environment and hook up to the various tools that we use to share and coordinate our work.
 
 ## [[Development Policies]]
+Coding/Documentation guidelines, issue tracking, testing and committing code.
 
 ## Game Design
 
