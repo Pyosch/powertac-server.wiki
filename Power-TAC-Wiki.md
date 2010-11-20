@@ -1,0 +1,28 @@
+Welcome to the Power TAC Wiki
+==========================
+
+Introduction
+-----------------
+This space is for managing the development of the Power TAC competitive simulation. Please feel free to add material to existing pages or to create new pages. See our whitepaper for a reasonably detailed description of the Power TAC scenario.
+
+Ressources
+-----------------
+* **Issues**: Please use the github issue tracker for each specific repository.
+* **Discussions**: Please subscribe to the developers mailing list at [[http://power-tac-developers.975333.n3.nabble.com/]].
+* **Papers**: Can be found at [[http://powertac.org]].
+
+Getting Started
+----------------------
+
+Development Policies
+-------------------------------
+
+Game Design
+--------------------
+
+Architecture
+------------------
+
+Roles and Tasks
+------------------------
+
