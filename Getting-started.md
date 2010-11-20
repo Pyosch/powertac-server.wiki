@@ -1,8 +1,6 @@
-Getting Started
-===========
+# Getting Started
 
-Prerequisites
--------------------
+## Prerequisites
 * Required Software
  * JDK
  * Groovy
@@ -12,8 +10,7 @@ Prerequisites
  * Netbeans
  * Eclipse
 
-Recommended Setup
--------------------------------
+## Recommended Setup
 ...
 
 ## Source code
