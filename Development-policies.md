@@ -5,7 +5,7 @@
 ### License
 Project code is licensed under the Apache License, version 2.0. All modules, as well as other code-like artifacts, need to contain a license notice at the top in appropriate comment format. For Java/Groovy modules, the notice shall read as follows:
 
-`/*
+```/*
  * Copyright 2009-2010 the original author or authors.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -21,7 +21,7 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
  *
  * either express or implied. See the License for the specific language
  * governing permissions and limitations under the License.
- */`
+ */```
 
 ### Coding Guidelines
 
