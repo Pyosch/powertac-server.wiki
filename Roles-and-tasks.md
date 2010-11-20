@@ -5,9 +5,9 @@ This is a place for team members to identify themselves and describe what they a
 Each entry should give name, location, role, and tasks they have committed to. Please sort by last name.
 
 ### Carsten Block
-Location: Karlsruhe, Germany (KIT)
-Roles:
-Responsibilities: 
+* Location: Karlsruhe, Germany (KIT)
+* Roles:
+* Responsibilities: 
 
 ### Antonios Chrysopoulos
 * Location: Thessaloniki, Greece at Aristotle University of Thessaloniki (AUTH)
