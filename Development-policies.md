@@ -1,0 +1,39 @@
+# Development Policies
+
+## Writing Code
+
+### License
+Project code is licensed under the Apache License, version 2.0. All modules, as well as other code-like artifacts, need to contain a license notice at the top in appropriate comment format. For Java/Groovy modules, the notice shall read as follows:
+
+`/*
+ * Copyright 2009-2010 the original author or authors.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *  http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an
+ *
+ * "AS IS" BASIS,  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+ *
+ * either express or implied. See the License for the specific language
+ * governing permissions and limitations under the License.
+ */`
+
+### Coding Guidelines
+
+### Package (namespace) usage
+The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages.
+
+## Issue Tracking
+Use GitHub's issue tracking system
+
+## Testing
+Always use unit testing.
+
+## Committing Code
+* Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]
+* In order to commit code, you should be a collaborator on the repository you are working on. In order to become a collaborator, create an issue and ask for collaboration rights.
