@@ -2,13 +2,13 @@
 
 ## Prerequisites
 * Required Software
- * JDK
- * Groovy
- * Git
+  * JDK
+  * Groovy
+  * Git
 * Optional Software
- * IntelliJ IDEA
- * Netbeans
- * Eclipse
+  * IntelliJ IDEA
+  * Netbeans
+  * Eclipse
 
 ## Recommended Setup
 ...
