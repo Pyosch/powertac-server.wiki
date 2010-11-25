@@ -5,7 +5,6 @@ External to internal command objects specify the possible actions of the brokers
 
 ## External to internal
 [[/ExternalInternalCommands.png|width=800px]]
-[[]]
 
 * [[PublishTariffCommand]]
 * [[RevokeTariffCommand]]
