@@ -10,6 +10,8 @@ TimeslotCommands serve as the basis for time management and are triggered by the
 
 ##Class Diagramm
 id:Long 
+
 startDate:YodaDate.LocalDateTime
+
 startDate:YodaDate.LocalDateTime
 isCurrent:Boolean
