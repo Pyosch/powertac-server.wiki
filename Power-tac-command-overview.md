@@ -12,18 +12,18 @@ External to internal command objects specify the possible actions of the brokers
 * [[EditShoutCommand]]
 
 ## Internal to external individual
-* TariffReplyCommand
-* CustomerInfoCommand
-* MeterReadingCommand
-* DepotPositionCommand
-* CashPositionCommand
+* [[TariffReplyCommand]]
+* [[CustomerInfoCommand]]
+* [[MeterReadingCommand]]
+* [[DepotPositionCommand]]
+* [[CashPositionCommand]][[/path/to/image.png]]
 
 ## Internal to public
-* CompetitionStatusCommand
-* TimeslotStatusCommand
-* WeatherDataCommand
-* TariffListCommand
-* CustomerInfoCommand
+* [[CompetitionStatusCommand]]
+* [[TimeslotStatusCommand]]
+* [[WeatherDataCommand]]
+* [[TariffListCommand]]
+* [[CustomerInfoCommand]]
 
 ## Internal to internal
-* MRSumCommand
+* [[MRSumCommand]]
