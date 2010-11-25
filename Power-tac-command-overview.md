@@ -4,12 +4,12 @@ Command Objects represent the payload of messages sent between the broker agents
 External to internal command objects specify the possible actions of the brokers. Information sent to the brokers can be separated by public and by individual information.  
 
 ## External to internal
-* PublishTariffCommand
-* RevokeTariffCommand
-* UpdateTariffCommand
-* SubmitShoutCommand
-* DeleteShoutCommand
-* EditShoutCommand
+* [[PublishTariffCommand]]
+* [[RevokeTariffCommand]]
+* [[UpdateTariffCommand]]
+* [[SubmitShoutCommand]]
+* [[DeleteShoutCommand]]
+* [[EditShoutCommand]]
 
 ## Internal to external individual
 * TariffReplyCommand
