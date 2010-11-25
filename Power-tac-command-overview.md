@@ -4,7 +4,7 @@ Command Objects represent the payload of messages sent between the broker agents
 External to internal command objects specify the possible actions of the brokers. Information sent to the brokers can be separated by public and by individual information.  
 
 ## External to internal
-[[https://github.com/powertac/server/wiki/ExternalToInternalCommands.png|width=800px]]
+[[https://github.com/powertac/server/wiki/ExternalToInternalCommands.png]]
 
 * [[PublishTariffCommand]]
 * [[RevokeTariffCommand]]
