@@ -1,6 +1,6 @@
-##Command Objects
+#Command Objects
 
-# External to internal
+## External to internal
 * PublishTariffCommand
 * RevokeTariffCommand
 * UpdateTariffCommand
@@ -8,19 +8,19 @@
 * DeleteShoutCommand
 * EditShoutCommand
 
-# Internal to external individual
+## Internal to external individual
 * TariffReplyCommand
 * CustomerInfoCommand
 * MeterReadingCommand
 * DepotPositionCommand
 * CashPositionCommand
 
-# Internal to public
+## Internal to public
 * CompetitionStatusCommand
 * TimeslotStatusCommand
 * WeatherDataCommand
 * TariffListCommand
 * CustomerInfoCommand
 
-# Internal to internal
+## Internal to internal
 * MRSumCommand
