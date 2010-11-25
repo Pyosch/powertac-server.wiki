@@ -1,5 +1,8 @@
 #Command Objects
 
+Command Objects represent the payload of messages sent between the broker agents and the server or within the server.
+External to internal command objects specify the possible actions of the brokers. Information sent to the brokers can be separated by public and by individual information.  
+
 ## External to internal
 * PublishTariffCommand
 * RevokeTariffCommand
