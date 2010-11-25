@@ -9,8 +9,7 @@ TimeslotCommands serve as the basis for time management and are triggered by the
 - CC-AC-CU-AC-Br: Assign Customer to Tariffs
 
 ##Class Diagramm
-id:Long <br>
-startDate:YodaDate.LocalDateTime
-
-startDate:YodaDate.LocalDateTime
-isCurrent:Boolean
+id:Long <br />
+startDate:YodaDate.LocalDateTime <br />
+endDate:YodaDate.LocalDateTime <br />
+isCurrent:Boolean<br />
