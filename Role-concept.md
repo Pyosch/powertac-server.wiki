@@ -1,24 +1,24 @@
 The core entities of the Power Tac Environement comprise:
 
-* Brokers
+* **Brokers**
   * Software agents outside the server
-* Customers
-  * Producers and consumers
+* **Customers**
+  * Producers, consumers, or prosumers
   * Small and big customers
   * Managed within the server 
-* Accounting Service
+* **Accounting Service**
   * Central bookkeeping entity
-  * Write access to the database
-* Competition Controller
+  * Write access to the central database
+* **Competition Controller**
   * Central scheduling unit
-  * Tiggers timeslots
-* Tariff Rule Enforcer
+  * Triggers competition time changes
+* **Tariff Rule Enforcer**
   * Validates tariff offers
   * Supervises negotiation rules
-* Distribution Utility / Distribution System Operator
+* **Distribution Utility / Distribution System Operator**
   * Power balancing
-* Wholesale Market
+* **Wholesale Market**
   * Auctioneer
-  * Liquidity Provide
-* Physical Environement
+  * Liquidity Provider
+* **Physical Environement**
   * Publish weather data
