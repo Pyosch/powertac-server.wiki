@@ -14,11 +14,7 @@
 ...
 
 ## Source code
-...
-
-## Building the server
-1. `cd server`
-2. `mvn clean package` creates a OSGi-based .jar file for every project in `/server/<project>/target/`
+Checkout the source code from this project's repository ([[https://github.com/powertac/server]])
 
 ## Initial Eclipse Virgo setup
 The PowerTAC server and it's modules run within the Eclipse Virgo application server. Modules within this server are OSGi based. To setup Virgo, follow these instructions:
@@ -32,3 +28,12 @@ The PowerTAC server and it's modules run within the Eclipse Virgo application se
 7. Download and expand **Spring-WS** 1.5.9-minimal from [[http://static.springsource.org/spring-ws/sites/1.5/downloads/releases.html]]
 8. Copy `/spring-ws-1.5.9/dist/modules/spring-xml-1.5.9.jar` to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
 9. Download `com.springsource.javax.jms-1.1.0.jar` from [[http://ebr.springsource.com/repository/app/bundle/version/detail?name=com.springsource.javax.jms&version=1.1.0]] and copy it to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
+10. From the server source code, copy `/virgo-config/pickup/powertac.plan` to `/virgo-kernel-2.1.0.RELEASE/pickup/`
+
+## Building the server
+1. `cd server`
+2. `mvn clean package` creates a OSGi-based .jar file for every project in `/server/<project>/target/`
+
+## Deploying and running the server
+1. Copy all .jar files from the target directories (e.g., `/core/target/core-0.0.1.jar`) to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
+2. Start the server using `cd /virgo-kernel-2.1.0.RELEASE/; ./bin/startup.sh -clean`
