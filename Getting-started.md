@@ -11,13 +11,13 @@
   * Eclipse
 
 ## Recommended Setup
-...
+We recommend using IntelliJ IDEA v10 which will give you an easy-to-use Git/Maven integration.
 
 ## Source code
 Checkout the source code from this project's repository ([[https://github.com/powertac/server]])
 
 ## Initial Eclipse Virgo setup
-The PowerTAC server and it's modules run within the Eclipse Virgo application server. Modules within this server are OSGi based. To setup Virgo, follow these instructions:
+The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.eclipse.org/virgo/]] application server. Modules within this server are OSGi based. To setup Virgo, follow these instructions:
 
 1. Download and expand **Virgo Kernel** 2.1.0.RELEASE from [[http://www.eclipse.org/virgo/download/]]
 2. Remove all files matching `org.springframework.*-3.0.0.RELEASE.jar` from `/virgo-kernel-2.1.0.RELEASE/repository/ext`
