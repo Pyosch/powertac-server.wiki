@@ -1,9 +1,9 @@
-## Time horizon
+## General competition timeline 
 
 The timeline is represented by timeslots of an equal duration 
 [[figures/timehorizon.png|width=700px]]
 
-## Tariff time constraints
+## Tariff events and constraints
 
 [[figures/tariffTimeline.png|width=700px]]
 
