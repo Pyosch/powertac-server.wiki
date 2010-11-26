@@ -1,11 +1,11 @@
 #TimeslotCommand
 
 ##Description
-TimeslotCommands serve as the basis for time management and are triggered by the Competition Controller. Several actions within the server are started at particular timeslot changes, which are detailed in the user stories below.
+TimeslotCommands serve as the basis for time management and are triggered by the Competition Controller. Several actions within the server are started at particular timeslot changes (i.e. upon a server component receiving a TimeslotCommand instance). These are detailed below.
 
-Note: Brokers are not limited to acting upon receiving a timeslot event, more specifically, they are not even required to react to timeslot events in any form. Instead they are free to submit their actions any time during competition runtime. However, server response *may* not be immediate but deferred to timeslot events (e.g. a broker can publish a tariff any time he wants but the updated tariff list is only forwarded to customers and brokers upon the subsequent timeslot change while an incoming shout for the wholesale market is processed immediately).  
+**Note:** In contrast to server components, Brokers are *not* limited to acting upon receiving a timeslot event, more precisely, they are not even required to react to timeslot events in any form. Instead they are free to submit their actions (e.g. tariff publishing, shout submission) any time during competition runtime. However, server response to these broker actions *may* not be immediate but instead deferred to timeslot events. For example, a broker can publish a tariff any time he wants but the updated tariff list is only forwarded to customers (and all other brokers) upon the subsequent timeslot change. An incoming shout from a broker, in contrast, is immediately  processed by the wholesale market.  
 
-##Created By: 
+##Command created by: 
 - Competition Controller
 
 ##Server logic triggered by this command:
