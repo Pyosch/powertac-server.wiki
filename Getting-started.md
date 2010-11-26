@@ -21,7 +21,7 @@ The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.e
 
 1. Download and expand **Virgo Kernel** 2.1.0.RELEASE from [[http://www.eclipse.org/virgo/download/]]
 2. Remove all files matching `org.springframework.*-3.0.0.RELEASE.jar` from `/virgo-kernel-2.1.0.RELEASE/repository/ext`
-3. Download and expand **Spring Framework** 3.0.5.RELEASE from [[http://www.springsource.org/download]]
+3. Download and expand **Spring Framework** 3.0.5.RELEASE from [[http://www.springsource.org/download]]. This is necessary as Spring Integration 2.0.0 requires Spring Framework 3.0.5 while Virgo only ships with Spring Framework 3.0.0.
 4. Copy all files from `/spring-framework-3.0.5.RELEASE/dist/` to `/virgo-kernel-2.1.0.RELEASE/repository/ext`
 5. Download and expand **Spring Integration** 2.0.0.RELEASE from [[http://www.springsource.org/download]]
 6. Copy `/spring-integration-2.0.0.RELEASE/bin/spring-integration-{core, jms, xml}-2.0.0.RELEASE.jar` to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
