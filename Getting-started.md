@@ -22,6 +22,7 @@
 
 ## Initial Eclipse Virgo setup
 The PowerTAC server and it's modules run within the Eclipse Virgo application server. Modules within this server are OSGi based. To setup Virgo, follow these instructions:
+
 1. Download and expand **Virgo Kernel** 2.1.0.RELEASE from [[http://www.eclipse.org/virgo/download/]]
 2. Remove all files matching `org.springframework.*-3.0.0.RELEASE.jar` from `/virgo-kernel-2.1.0.RELEASE/repository/ext`
 3. Download and expand **Spring Framework** 3.0.5.RELEASE from [[http://www.springsource.org/download]]
