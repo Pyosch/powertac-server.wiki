@@ -15,4 +15,4 @@ Brokers can revoke tariffs they previously published any time during the competi
 '[[/figures/xyz.png]]
 
 ##Class Diagramm
-'[[/classDiagrams/RevokeTariffCommand.png]]
+[[/classDiagrams/RevokeTariffCommand.png]]
