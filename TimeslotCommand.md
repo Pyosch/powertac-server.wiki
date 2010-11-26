@@ -5,6 +5,8 @@ TimeslotCommands serve as the basis for time management and are triggered by the
 
 **Note:** In contrast to server components, Brokers are *not* limited to acting upon receiving a timeslot event, more precisely, they are not even required to react to timeslot events in any form. Instead they are free to submit their actions (e.g. tariff publishing, shout submission) any time during competition runtime. However, server response to these broker actions *may* not be immediate but instead deferred to timeslot events. For example, a broker can publish a tariff any time he wants but the updated tariff list is only forwarded to customers (and all other brokers) upon the subsequent timeslot change. An incoming shout from a broker, in contrast, is immediately  processed by the wholesale market.  
 
+See also [[Time Management]] for additional information.
+
 ##Command created by: 
 - Competition Controller
 
@@ -24,6 +26,14 @@ A TimeslotCommand for a *current* timeslot triggers the customer service activat
 
 ###Publish Tariff List 
 - CC-AC-CU-AC-Br: Assign Customer to Tariffs
+
+[[/figures/TimeslotCommandPublishTariffList.png]]
+
+###Time proceed
+- CC-BR: Brokers are informed about timeslot change
+
+###Calculate Timeslot Emission Tax / Renewable Subsidy
+- CC-AC-TA-AC-BR
 
 ##Class Diagramm
 [[/classDiagrams/TimeslotCommand.png]]
