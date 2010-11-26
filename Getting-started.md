@@ -36,4 +36,4 @@ The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.e
 
 ## Deploying and running the server
 1. Copy all .jar files from the target directories (e.g., `/core/target/core-0.0.1.jar`) to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
-2. Start the server using `cd /virgo-kernel-2.1.0.RELEASE/; ./bin/startup.sh -clean`
+2. Start the server using `cd /virgo-kernel-2.1.0.RELEASE/; ./bin/startup.sh -clean`. All required models are defined in `powertac.plan` and loaded at server startup. You can edit this file to add more modules.
