@@ -13,7 +13,7 @@ Note: Brokers are not limited to acting upon receiving a timeslot event, more sp
 ###Publish a customer's meter reading of the current timeslot
 - CC-Cu-AC-Br: Publishing MeterReadings
 
-A TimeslotCommand for a *current* timeslot triggers the customer service activator generateMeterreading(), which determines the customer's power consumption / generation for this timeslot which is subsequently sent as a MeterReadingCommand. This command triggers the accounting service to log the consumption of this customer in this timeslot.
+A TimeslotCommand for a *current* timeslot triggers the customer service activator generateMeterreading(), which determines the customer's power consumption / generation for this timeslot which is subsequently sent as a MeterReadingCommand to both the customer's broker and the accounting service. This command triggers the accounting service to log the consumption of this customer in this timeslot.
 
 [[/figures/TimeslotCommandGenerateMeterReading.png]]
 
