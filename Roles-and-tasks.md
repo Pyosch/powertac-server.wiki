@@ -38,9 +38,9 @@ Each entry should give name, location, role, and tasks they have committed to. P
 
 ### David Dauer
 * Location: Karlsruhe, Germany (KIT)
-* Roles: Student, working on Bachelor Thesis
+* Roles: Student
 * Responsibilities:
-  * Server development
+  * Overall and Server Architecture and Development
   * Demo broker agent
 
 ### Dominik Ebeling
