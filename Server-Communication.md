@@ -1,0 +1,37 @@
+#Command Objects
+
+Command Objects represent the payload of messages sent between the broker agents and the server or within the server.
+External to internal command objects specify the possible actions of the brokers. Information sent to the brokers can be separated by public and by individual information.
+
+[[Channel naming convention]]
+
+## External to internal
+[[figures/ExternalInternalCommands.png|width=700px|align=center]]
+
+* [[PublishTariffCommand]]
+* [[RevokeTariffCommand]]
+* [[UpdateTariffCommand]]
+* [[SubmitShoutCommand]]
+* [[DeleteShoutCommand]]
+* [[EditShoutCommand]]
+
+## Internal to external individual
+[[figures/InternalSelectedExternalCommands.png|width=700px|align=center]]
+
+* [[TariffReplyCommand]]
+* [[CustomerInfoCommand]]
+* [[MeterReadingCommand]]
+* [[DepotPositionCommand]]
+* [[CashPositionCommand]]
+
+## Internal to public
+[[figures/InternalAllCommands.png|width=700px|align=center]]
+
+* [[CompetitionStatusCommand]]
+* [[TimeslotStatusCommand]]
+* [[WeatherDataCommand]]
+* [[TariffListCommand]]
+* [[CustomerInfoCommand]]
+
+## Internal to internal
+* [[MRSumCommand]]
