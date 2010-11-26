@@ -1,6 +1,6 @@
 ## Time horizon
 
-[[figures/timehorizon.png|width=500px]]
+[[figures/timehorizon.png|width=650px]]
 
 ## Tariff time constraints
 
