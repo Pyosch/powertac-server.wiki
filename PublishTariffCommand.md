@@ -1,7 +1,7 @@
 #PublishTariffCommand
 
 ##Description
-Brokers can publish tariffs any time during the competition. These are stored by the Accounting Service in a `PublishedTariffList`. Upon each timeslot change, [[TimeslotCommand|the latest version of this list is sent out to all customers and all brokers]].
+Brokers can publish tariffs any time during the competition. These are stored by the Accounting Service in a `PublishedTariffList`. Upon each timeslot change, [[the latest version of this list is sent out to all customers and all brokers|TimeslotCommand]].
 
 ##Command created by: 
 - Broker
