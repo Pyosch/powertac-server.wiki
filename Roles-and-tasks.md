@@ -65,7 +65,7 @@ Each entry should give name, location, role, and tasks they have committed to. P
   * Overall architecture (with help from many others)
   * Technical architecture and lead development of Power TAC Server 
   * Project management (with Carsten, John, and Wolf)
-  * Co-Leader of the Karlsruhe Power TAC group with Chris Flath
+  * Co-Leader of the Karlsruhe Power TAC group with Carsten Block
 
 ### Benjamin Kett
 * Location: Minneapolis, USA (Minnesota)
