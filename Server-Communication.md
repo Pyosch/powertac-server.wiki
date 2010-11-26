@@ -5,7 +5,7 @@ External to internal command objects specify the possible actions of the brokers
 
 [[Channel naming convention]]
 
-## External-to-internal (-to-external) Communication
+## Broker -> Server Communication
 [[figures/ExternalInternalCommands.png|width=700px|align=center]]
 
 * [[PublishTariffCommand]]
@@ -15,7 +15,7 @@ External to internal command objects specify the possible actions of the brokers
 * [[DeleteShoutCommand]]
 * [[EditShoutCommand]]
 
-## Internal to external individual
+## Server -> Specific Broker Communication
 [[figures/InternalSelectedExternalCommands.png|width=700px|align=center]]
 
 * [[TariffReplyCommand]]
@@ -24,7 +24,7 @@ External to internal command objects specify the possible actions of the brokers
 * [[DepotPositionCommand]]
 * [[CashPositionCommand]]
 
-## Internal to public
+## Server -> Everybody Communication
 [[figures/InternalAllCommands.png|width=700px|align=center]]
 
 * [[CompetitionStatusCommand]]
