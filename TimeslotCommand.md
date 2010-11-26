@@ -32,7 +32,7 @@ A TimeslotCommand for a *current* timeslot triggers the customer service activat
 ###Time proceed
 - CC-BR: Brokers are informed about timeslot change
 
-###Calculate Emission Tax / Renewable Subsidy
+###Calculate Timeslot Emission Tax / Renewable Subsidy
 - CC-AC-TA-AC-BR
 
 ##Class Diagramm
