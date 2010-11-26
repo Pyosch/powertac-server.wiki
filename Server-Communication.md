@@ -3,9 +3,7 @@
 Command Objects represent the payload of messages sent between the broker agents and the server or within the server.
 External to internal command objects specify the possible actions of the brokers. Information sent to the brokers can be separated by public and by individual information.
 
-[[Channel naming convention]]
-
-## Broker -> Server Communication
+## Broker to TAC Server Communication
 [[figures/ExternalInternalCommands.png|width=700px|align=center]]
 
 * [[PublishTariffCommand]]
@@ -15,7 +13,7 @@ External to internal command objects specify the possible actions of the brokers
 * [[DeleteShoutCommand]]
 * [[EditShoutCommand]]
 
-## Server -> Specific Broker Communication
+## TAC Server to Single Broker Communication
 [[figures/InternalSelectedExternalCommands.png|width=700px|align=center]]
 
 * [[TariffReplyCommand]]
@@ -24,7 +22,7 @@ External to internal command objects specify the possible actions of the brokers
 * [[DepotPositionCommand]]
 * [[CashPositionCommand]]
 
-## Server -> Everybody Communication
+## TAC Server to Public Communication
 [[figures/InternalAllCommands.png|width=700px|align=center]]
 
 * [[CompetitionStatusCommand]]
@@ -33,5 +31,5 @@ External to internal command objects specify the possible actions of the brokers
 * [[TariffListCommand]]
 * [[CustomerInfoCommand]]
 
-## Internal to internal
+## TAC Server internal communication 
 * [[MRSumCommand]]
