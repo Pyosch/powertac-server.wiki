@@ -28,7 +28,7 @@ External to internal command objects specify the possible actions of the brokers
 [[figures/InternalAllCommands.png|width=700px|align=center]]
 
 * [[CompetitionStatusCommand]]
-* [[TimeslotStatusCommand]]
+* [[TimeslotCommand]]
 * [[WeatherDataCommand]]
 * [[TariffListCommand]]
 * [[CustomerInfoCommand]]
