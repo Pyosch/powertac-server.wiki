@@ -19,4 +19,4 @@ Note: Brokers are not limited to acting upon receiving a timeslot event, more sp
 - CC-AC-CU-AC-Br: Assign Customer to Tariffs
 
 ##Class Diagramm
-[[/classdiagrams/TimeslotCommand.png]]
+[[/classDiagrams/TimeslotCommand.png]]
