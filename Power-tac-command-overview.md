@@ -6,7 +6,7 @@ External to internal command objects specify the possible actions of the brokers
 [[Channel naming convention]]
 
 ## External to internal
-[[/ExternalInternalCommands.png|width=800px|align=center]]
+[[figures/ExternalInternalCommands.png|width=800px|align=center]]
 
 * [[PublishTariffCommand]]
 * [[RevokeTariffCommand]]
@@ -16,7 +16,7 @@ External to internal command objects specify the possible actions of the brokers
 * [[EditShoutCommand]]
 
 ## Internal to external individual
-[[/InternalSelectedExternalCommands.png|width=800px|align=center]]
+[[figures/InternalSelectedExternalCommands.png|width=800px|align=center]]
 
 * [[TariffReplyCommand]]
 * [[CustomerInfoCommand]]
@@ -25,7 +25,7 @@ External to internal command objects specify the possible actions of the brokers
 * [[CashPositionCommand]]
 
 ## Internal to public
-[[/InternalAllCommands.png|width=800px|align=center]]
+[[figures/InternalAllCommands.png|width=800px|align=center]]
 
 * [[CompetitionStatusCommand]]
 * [[TimeslotStatusCommand]]
