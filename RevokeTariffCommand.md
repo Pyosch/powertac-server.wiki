@@ -1,4 +1,4 @@
-#PublishTariffCommand
+#RevokeTariffCommand
 
 ##Description
 TODO
