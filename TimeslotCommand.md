@@ -10,8 +10,10 @@ Note: Brokers are not limited to acting upon receiving a timeslot event, more sp
 
 ##Server logic triggered by this command:
 
-###Publish a customer's meter reading of the current timeslot 
+###Publish a customer's meter reading of the current timeslot
 - CC-Cu-AC-Br: Publishing MeterReadings
+
+[[/figures/TimeslotCommandGenerateMeterReading.png]]
 
 ###Calculate Balancing Power for the past timeslot
 - CC-AC-DU-AC-Br: Balance MeterReadings
