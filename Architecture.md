@@ -1,5 +1,11 @@
+## [[Role Concept]]
+Core entities of the Power TAC environement
+
 ## [[Server Communication]]
-Inter- and intra-communication of the server is conducted by exchanging command objects between the entities. The posibble actions of broker agents are defined by the accessible command objects. 
+Inter- and intra-communication of the server is conducted by exchanging command objects between the entities. The posibble actions of broker agents are defined by the accessible command objects.
+
+## [[Domain model]]
+Only the accounting service is permitted to write domain class entries to the database. All other entities should preferably be provided with command objects.
 
 ##[[Time management]]
 The CompetitionController issues [[TimeslotCommands|TimeslotCommand]] that serve as the basis for any time scheduling in the competition.
