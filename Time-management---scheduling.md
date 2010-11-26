@@ -3,9 +3,9 @@
 The timeline is represented by timeslots of an equal duration 
 [[figures/timehorizon.png|width=700px]]
 
-[[figures/tariffTimeline.png|width=700px]]
-
 ## Tariff time constraints
+
+[[figures/tariffTimeline.png|width=700px]]
 
 ###Publishing tariff offers
 Brokers can send tariffs to the server until 24 hours prior to the possible start date of the tariff.
