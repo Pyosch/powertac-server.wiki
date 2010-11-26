@@ -1,5 +1,5 @@
 ## [[Server Communication]]
-Overview of existing command objects that specify the posibble actions of the broker agents and the inter- and intra-communication of the server. 
+Inter- and intra-communication of the server is conducted by exchanging command objects between the entities. The posibble actions of broker agents are defined by the accessible command objects. 
 
 ##[[Time management]]
 The CompetitionController issues [[TimeslotCommands|TimeslotCommand]] that serve as the basis for any time scheduling in the competition.
