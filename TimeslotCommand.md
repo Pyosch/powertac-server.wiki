@@ -29,8 +29,8 @@ A TimeslotCommand for a *current* timeslot triggers the customer service activat
 
 [[/figures/TimeslotCommandPublishTariffList.png]]
 
-##Class Diagramm
-[[/classDiagrams/TimeslotCommand.png]]
-
 ###Time proceed
 - CC-BR: Brokers are informed about timeslot change
+
+##Class Diagramm
+[[/classDiagrams/TimeslotCommand.png]]
