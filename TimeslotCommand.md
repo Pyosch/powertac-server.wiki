@@ -15,4 +15,4 @@ TimeslotCommands serve as the basis for time management and are triggered by the
 - CC-AC-CU-AC-Br: Assign Customer to Tariffs
 
 ##Class Diagramm
-[[classDiagrams/TimeslotCommand.png|align=center]]
+[[classDiagrams/TimeslotCommand.png]]
