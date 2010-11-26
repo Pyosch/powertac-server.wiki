@@ -20,6 +20,8 @@ A TimeslotCommand for a *current* timeslot triggers the customer service activat
 ###Calculate Balancing Power for the past timeslot
 - CC-AC-DU-AC-Br: Balance MeterReadings
 
+[[/figures/TimeslotCommandCalculateBalancingPower.png]]
+
 ###Publish Tariff List 
 - CC-AC-CU-AC-Br: Assign Customer to Tariffs
 
