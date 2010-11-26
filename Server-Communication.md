@@ -5,7 +5,7 @@ External to internal command objects specify the possible actions of the brokers
 
 [[Channel naming convention]]
 
-## External to internal
+## External-to-internal (-to-external) Communication
 [[figures/ExternalInternalCommands.png|width=700px|align=center]]
 
 * [[PublishTariffCommand]]
