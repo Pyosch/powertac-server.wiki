@@ -19,8 +19,8 @@ Find out how to set up a development environment and hook up to the various tool
 Coding/Documentation guidelines, issue tracking, testing and committing code.
 
 ## Game Design
-
+[[
 ## Architecture
-
+]]
 ## [[Roles and Tasks]]
 Who is working on what?
