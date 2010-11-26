@@ -30,6 +30,15 @@ The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.e
 9. Download `com.springsource.javax.jms-1.1.0.jar` from [[http://ebr.springsource.com/repository/app/bundle/version/detail?name=com.springsource.javax.jms&version=1.1.0]] and copy it to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
 10. From the server source code, copy `/virgo-config/pickup/powertac.plan` to `/virgo-kernel-2.1.0.RELEASE/pickup/`
 
+## Optional Eclipse Virgo Setup
+* To gain access to the OSGi console, uncomment `#osgi.console=2401` in `/config/org.eclipse.virgo.kernel.userregion.properties`.
+* `System.out` and `System.err` statements in your code are only logged to log files in `/serviceability/logs/`. To print `System.out` statements into the console where you might have started the server from, change add the following code to `/config/serviceability.xml`:
+```xml
+<logger level="DEBUG" additivity="false" name="System.out">
+   <appender-ref ref="EVENT_LOG_STDOUT" />
+</logger>
+```
+
 ## Building the server
 1. `cd server`
 2. `mvn clean package` creates a OSGi-based .jar file for every project in `/server/<project>/target/`
