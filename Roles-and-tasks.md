@@ -40,7 +40,7 @@ Each entry should give name, location, role, and tasks they have committed to. P
 * Location: Karlsruhe, Germany (KIT)
 * Roles: Student
 * Responsibilities:
-  * Overall and Server Architecture and Development
+  * Overall and server architecture and development
   * Demo broker agent
 
 ### Dominik Ebeling
