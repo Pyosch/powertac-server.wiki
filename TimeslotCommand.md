@@ -27,5 +27,7 @@ A TimeslotCommand for a *current* timeslot triggers the customer service activat
 ###Publish Tariff List 
 - CC-AC-CU-AC-Br: Assign Customer to Tariffs
 
+[[/figures/TimeslotCommandPublishTariffList.png]]
+
 ##Class Diagramm
 [[/classDiagrams/TimeslotCommand.png]]
