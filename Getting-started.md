@@ -40,12 +40,22 @@ The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.e
 ```
 
 ## Building the server
+The server is made up of separate modules. The build process will build all modules defined in the `/server/pom.xml` file.
+
 1. `cd server`
-2. `mvn clean package` creates a OSGi-based .jar file for every project in `/server/<project>/target/`
+2. `mvn package` creates a OSGi-based .jar file for every project in `/server/<project>/target/`
 
 ## Deploying and running the server
-1. Copy all .jar files from the target directories (e.g., `/core/target/core-0.0.1.jar`) to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
-2. Start the server using `cd /virgo-kernel-2.1.0.RELEASE/; ./bin/startup.sh -clean`. All required models are defined in `powertac.plan` and loaded at server startup. You can edit this file to add more modules.
+1. Automatic deployment
+    1. Edit the `powertac.virgo.path` property in `/server/pom.xml` to reflect the top-level directory of your Eclipse Virgo installation
+    2. `cd server; mvn install;` As a temporary solution, the .jar files will be automatically copied to `/{powertac.virgo.path}/repository/usr`
+2. Manual deployment
+    1. Copy all .jar files from the target directories (e.g., `/server/core/target/core-0.0.1.jar`) to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
+
+Start the server using `cd /virgo-kernel-2.1.0.RELEASE/; ./bin/startup.sh -clean;`. All required models are defined in `powertac.plan` and loaded at server startup. You can edit this file to add more modules.
 
 ## Future
-The build and deploy process will be automated in the future. For now, manual copying of your module's jar files is required.
+Deploying is limited in several ways at the moment.
+
+1. The powertac.plan file is static and needs to be manually edited to reflect changes to module version changes or module additions
+2. Automatic .jar deployment is only supported after the `mvn install` build phase at the moment. This build phase however is not intended to show this behavior but merely push the .jar files into the local maven repository. A separate installation script that deploys the .jar files into the Virgo application server and (re)starts it may be more appropriate.
