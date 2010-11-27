@@ -59,3 +59,4 @@ Deploying is limited in several ways at the moment.
 
 1. The powertac.plan file is static and needs to be manually edited to reflect changes to module version changes or module additions
 2. Automatic .jar deployment is only supported after the `mvn install` build phase at the moment. This build phase however is not intended to show this behavior but merely push the .jar files into the local maven repository. A separate installation script that deploys the .jar files into the Virgo application server and (re)starts it may be more appropriate.
+3. We will likely provide a completely packaged version of the server with a set of default modules installed, so that a default server installation is merely limited to unpacking an archive file and starting the server.  
