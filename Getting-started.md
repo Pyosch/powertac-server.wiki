@@ -2,16 +2,15 @@
 
 ## Prerequisites
 * Required Software
-  * JDK
-  * Groovy
-  * Git
-  * Maven
+  * [[JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]]
+  * [[Git|http://git-scm.com]]
+  * [[Maven|http://maven.apache.org]]
 * Optional Software
-  * IntelliJ IDEA
-  * Eclipse
+  * [[Groovy|http://groovy.codehaus.org]]
+  * Integrated Development Environment (e.g. [[IntelliJ IDEA|http://www.jetbrains.com/idea/index.html]] or [[Eclipse|http://eclipse.org]])
 
 ## Recommended Setup
-We recommend using IntelliJ IDEA v10 which will give you an easy-to-use Git/Maven integration.
+For development we recommend using either [[IntelliJ IDEA v10|http://www.jetbrains.com/idea/nextversion/index.html]] or [[SpringSource ToolSuite|http://www.springsource.com/developer/sts]] (a customized eclipse version with default support for Spring IoC container, and Groovy). Both also provide excellent and easy-to-use Git & Maven integration.
 
 ## Source code
 Checkout the source code from this project's repository ([[https://github.com/powertac/server]])
