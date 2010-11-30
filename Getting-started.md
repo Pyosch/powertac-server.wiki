@@ -12,10 +12,29 @@
 ## Recommended Setup
 For development we recommend using either [[IntelliJ IDEA v10|http://www.jetbrains.com/idea/nextversion/index.html]] or [[SpringSource ToolSuite|http://www.springsource.com/developer/sts]] (a customized eclipse version with default support for Spring IoC container, and Groovy). Both also provide excellent and easy-to-use Git & Maven integration.
 
+## Reading Material
+In order to get familiar with the frameworks we're using and to fully understand the development/deployment process, we recommend you get familiar with:
+
+* Spring
+    * [[Spring in Action, Third Edition|http://www.manning.com/walls2/]]
+    * [[Website||http://www.springsource.org/about]]
+* Spring Roo
+    * [[Spring Roo in Action|http://www.manning.com/dickens/]]
+    * [[Website|http://www.springsource.org/roo]]
+* Spring Integration
+    * [[Spring Integration in Action|http://www.manning.com/fisher/]]
+    * [[Reference Documentation |http://static.springsource.org/spring-integration/reference/htmlsingle/]]
+    * [[Website|http://www.springsource.org/spring-integration]] with link to Webinar and forums
+* Gemini Blueprint
+    * used to be [[Spring Dynamic Modules|http://www.springsource.org/osgi]]
+    * Spring Dynamic Modules 2.0.0.M1 (=Gemini Blueprint) [[Reference Documentation|http://static.springsource.org/osgi/docs/2.0.0.M1/reference/html-single/]]
+    * [[Spring Dynamic Modules in Action|http://www.manning.com/cogoluegnes/]] still applies.
+    * [[Website|http://www.eclipse.org/gemini/blueprint/]]
+
 ## Source code
 Checkout the source code from this project's repository ([[https://github.com/powertac/server]])
 
-## Initial Eclipse Virgo setup
+## Initial Eclipse Virgo Setup
 The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.eclipse.org/virgo/]] application server. Modules within this server are OSGi based. To setup Virgo, follow these instructions:
 
 1. Download and expand **Virgo Kernel** 2.1.0.RELEASE from [[http://www.eclipse.org/virgo/download/]]
@@ -38,13 +57,13 @@ The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.e
 </logger>
 ```
 
-## Building the server
+## Building the Server
 The server is made up of separate modules. The build process will build all modules defined in the `/server/pom.xml` file.
 
 1. `cd server`
 2. `mvn package` creates a OSGi-based .jar file for every project in `/server/<project>/target/`
 
-## Deploying and running the server
+## Deploying and Running the Server
 1. Automatic deployment
     1. Edit the `powertac.virgo.path` property in `/server/pom.xml` to reflect the top-level directory of your Eclipse Virgo installation
     2. `cd server; mvn install;` As a temporary solution, the .jar files will be automatically copied to `/{powertac.virgo.path}/repository/usr`
