@@ -1,5 +1,5 @@
 ## [[Role Concept]]
-Core entities of the Power TAC environement
+Core entities of the Power TAC environment
 
 ## [[Server Communication]]
 Inter- and intra-communication of the server is conducted by exchanging command objects between the entities. The posibble actions of broker agents are defined by the accessible command objects.
