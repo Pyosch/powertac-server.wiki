@@ -25,3 +25,4 @@ Coding/Documentation guidelines, issue tracking, testing and committing code.
 Who is working on what?
 
 ## Team Meetings
+Agendas and minutes from team meetings.
