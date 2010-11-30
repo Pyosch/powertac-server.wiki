@@ -15,9 +15,13 @@ Find out how to set up a development environment and hook up to the various tool
 ## [[Development Policies]]
 Coding/Documentation guidelines, issue tracking, testing and committing code.
 
+## Development Roadmap
+
 ## Game Design
 
-## [[ Architecture]]
+## [[Architecture]]
 
 ## [[Roles and Tasks]]
 Who is working on what?
+
+## Team Meetings
