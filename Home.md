@@ -7,7 +7,6 @@ This space is for managing the development of the Power TAC competitive simulati
 * **Issues**: Please use the github issue tracker for each specific repository.
 * **Discussions**: Please subscribe to the developers mailing list at [[http://power-tac-developers.975333.n3.nabble.com/]].
 * **Papers**: Can be found at [[http://powertac.org]].
-* **Meetings**: ...
 
 ## [[Getting Started]]
 Find out how to set up a development environment and hook up to the various tools that we use to share and coordinate our work.
