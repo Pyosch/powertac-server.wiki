@@ -22,6 +22,8 @@ A TimeslotCommand for a *current* timeslot triggers the customer service activat
 ###Calculate Balancing Power for the past timeslot
 - CC-AC-DU-AC-Br: Balance MeterReadings
 
+A TimeslotCommand for a *current* timeslot triggers the accounting service service activator MeterReadingSum() compiling the sums of the meter readings (together with the futures market positions) for each broker of the prior timeslot. These are reported to the distribution utility which will determine the balancing fees and create the corresponding cash positions for each broker. Each of these cash positions are subsequently sent out to the accounting service and the corresponding broker.
+
 [[/figures/TimeslotCommandCalculateBalancingPower.png]]
 
 ###Publish Tariff List 
