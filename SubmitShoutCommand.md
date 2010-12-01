@@ -12,7 +12,7 @@ TODO
 - Involved: TODO
 - Description todo
 
-'[[/figures/SubmitShoutCommand.png]]
+[[/figures/SubmitShoutCommand.png]]
 
 ##Class Diagramm
-'[[/classDiagrams/SubmitShoutCommand.png]]
+[[/classDiagrams/SubmitShoutCommand.png]]
