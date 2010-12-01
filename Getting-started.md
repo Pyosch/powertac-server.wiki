@@ -25,6 +25,7 @@ In order to get familiar with the frameworks we're using and to fully understand
 * Spring Integration
     * [[Spring Integration in Action|http://www.manning.com/fisher/]]
     * [[Reference Documentation |http://static.springsource.org/spring-integration/reference/htmlsingle/]]
+    * [[Enterprise Integration Patters|http://www.eaipatterns.com/toc.html]]
     * [[Website|http://www.springsource.org/spring-integration]] with link to Webinar and forums
 * Gemini Blueprint
     * used to be [[Spring Dynamic Modules|http://www.springsource.org/osgi]]
