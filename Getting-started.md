@@ -17,6 +17,7 @@ In order to get familiar with the frameworks we're using and to fully understand
 
 * Spring
     * [[Spring in Action, Third Edition|http://www.manning.com/walls2/]]
+    * [[Reference Documentation|http://static.springsource.org/spring/docs/3.0.5.RELEASE/spring-framework-reference/htmlsingle/spring-framework-reference.html]]
     * [[Website|http://www.springsource.org/about]]
 * Spring Roo
     * [[Spring Roo in Action|http://www.manning.com/dickens/]]
