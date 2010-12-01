@@ -10,6 +10,14 @@ See also [[Time Management]] for additional information.
 ##Command created by: 
 - Competition Controller
 
+##Involved roles:
+- Competition Controller
+- Accounting service
+- Broker
+- Customer
+- Distribution Utility
+- (Auctioneer - for non-CDA markets)
+
 ##Server logic triggered by this command:
 
 ###Publish a customer's meter reading of the current timeslot
