@@ -1,7 +1,7 @@
 #CustomerInfoCommand
 
 ##Description
-A Customer has to disclose basic public information about itself at the beginning of a competition. The customer info is stored by the accounting service and can be accessed by the the participating brokers.
+A Customer has to disclose basic public information about itself at the beginning of a competition. The customer info is stored by the accounting service and can be accessed by the participating brokers.
 
 ##Created By: 
 - Customer
