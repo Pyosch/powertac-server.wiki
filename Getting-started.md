@@ -47,7 +47,9 @@ The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.e
 6. Copy `/spring-integration-2.0.0.RELEASE/bin/spring-integration-{core, jms, xml}-2.0.0.RELEASE.jar` to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
 7. Download and expand **Spring-WS** 1.5.9-minimal from [[http://static.springsource.org/spring-ws/sites/1.5/downloads/releases.html]]
 8. Copy `/spring-ws-1.5.9/dist/modules/spring-xml-1.5.9.jar` to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
-9. Download `com.springsource.javax.jms-1.1.0.jar` from [[http://ebr.springsource.com/repository/app/bundle/version/detail?name=com.springsource.javax.jms&version=1.1.0]] and copy it to `/virgo-kernel-2.1.0.RELEASE/repository/usr`
+9. From the [[SpringSource Enterprise Bundle Repository|https://ebr.springsource.com/repository/app/]], search, download and copy the following files to `/virgo-kernel-2.1.0.RELEASE/repository/usr`:
+    1. `com.springsource.javax.jms-1.1.0.jar` 
+    2. `com.springsource.org.joda.time-1.6.0.jar`
 10. From the server source code, copy `/virgo-config/pickup/powertac.plan` to `/virgo-kernel-2.1.0.RELEASE/pickup/`
 
 ## Optional Eclipse Virgo Setup
