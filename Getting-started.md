@@ -27,6 +27,7 @@ In order to get familiar with the frameworks we're using and to fully understand
     * [[Reference Documentation |http://static.springsource.org/spring-integration/reference/htmlsingle/]]
     * [[Enterprise Integration Patters|http://www.eaipatterns.com/toc.html]]
     * [[Website|http://www.springsource.org/spring-integration]] with link to Webinar and forums
+    * [[Message-Driven Architecture with Spring Integration 2.0|http://www1.springsource.com/files/mda-with-spring%2011-18-10.pdf]] slides
 * Gemini Blueprint
     * used to be [[Spring Dynamic Modules|http://www.springsource.org/osgi]]
     * Spring Dynamic Modules 2.0.0.M1 (=Gemini Blueprint) [[Reference Documentation|http://static.springsource.org/osgi/docs/2.0.0.M1/reference/html-single/]]
