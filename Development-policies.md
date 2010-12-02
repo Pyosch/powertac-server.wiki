@@ -44,6 +44,8 @@ If your module needs to have access to third-party libraries, please consider th
 1. Use the [[SpringSource Enterprise Bundle Repository|https://ebr.springsource.com/repository/app/]] to download an OSGi-ready version of the library. Place the library in `virgo-server/repository/usr/` and include the library in `powertac.plan`.
 2. With your module project, copy the library to /src/main/resources/ and add the library to a `Bundle-ClassPath` entry within your project's `template.mf` file.
 
+We will provide a separate package with commonly used libraries, including Repast Simphony, so you will not have to include these libraries within your module.
+
 ## Issue Tracking
 Use GitHub's issue tracking system
 
