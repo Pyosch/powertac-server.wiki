@@ -25,6 +25,9 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
  */
 ```
 
+### Version Control
+After cloning the git repository, *always* start a new local branch before you start working. When you're done with your work you may pull the latest changes from the server into your master branch, then merge your working branch with the master branch and finally commit and push the master branch.
+
 ### Coding Guidelines
 
 * Please follow our [[Coding Guidelines]].
@@ -34,6 +37,12 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
 
 ### Package (namespace) usage
 The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages.
+
+## Third-Party packages
+If your module needs to have access to third-party libraries, please consider the following approaches in their respective order:
+
+1. Use the [[SpringSource Enterprise Bundle Repository|https://ebr.springsource.com/repository/app/]] to download an OSGi-ready version of the library. Place the library in `virgo-server/repository/usr/` and include the library in `powertac.plan`.
+2. With your module project, copy the library to /src/main/resources/ and add the library to a `Bundle-ClassPath` entry within your project's `template.mf` file.
 
 ## Issue Tracking
 Use GitHub's issue tracking system
