@@ -8,10 +8,10 @@ When you schedule a meeting, the process is to first create a page to post the a
 Agendas and minutes for meetings of the Minnesota group.
 
 ##Organizational meetings
-*[[14 June 2010|Meeting Minutes 20100614]], organizational meeting with Carsten and John
-*[[14 July, 2010|Meeting Minutes 20100714]], organizational meeting with Carsten, John, and Wolf
-*16 July, 2010, brainstorming meeting with Arun and Wolf
-*[[27 July, 2010|Meeting Minutes 20100727]], introductory meeting with John, Wolf and Prashant
-*[[28 July, 2010|Meeting Minutes 20100728]], organizational meeting with John, Wolf, Andreas and Anthony
-*[[16 August, 2010|Meeting Minutes 20100816]], organizational meeting with John, Wolf and David
-*[[26 August, 2010|Meeting Minutes 20100826]], development meeting with Wolf, John and Prashant
+* [[14 June 2010|Meeting Minutes 20100614]], organizational meeting with Carsten and John
+* [[14 July, 2010|Meeting Minutes 20100714]], organizational meeting with Carsten, John, and Wolf
+* 16 July, 2010, brainstorming meeting with Arun and Wolf
+* [[27 July, 2010|Meeting Minutes 20100727]], introductory meeting with John, Wolf and Prashant
+* [[28 July, 2010|Meeting Minutes 20100728]], organizational meeting with John, Wolf, Andreas and Anthony
+* [[16 August, 2010|Meeting Minutes 20100816]], organizational meeting with John, Wolf and David
+* [[26 August, 2010|Meeting Minutes 20100826]], development meeting with Wolf, John and Prashant
