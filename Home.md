@@ -23,5 +23,5 @@ Coding/Documentation guidelines, issue tracking, testing and committing code.
 ## [[Roles and Tasks]]
 Who is working on what?
 
-##[[Team_Meetings|Team meetings]]
+##[[Team Meetings|Team_Meetings]]
 Agendas and minutes from team meetings.
