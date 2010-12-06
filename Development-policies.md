@@ -16,9 +16,7 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
  *  http://www.apache.org/licenses/LICENSE-2.0
  *
  * Unless required by applicable law or agreed to in writing, software
- * distributed under the License is distributed on an
- *
- * "AS IS" BASIS,  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+ * distributed under the License is distributed on an * "AS IS" BASIS,  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
  *
  * either express or implied. See the License for the specific language
  * governing permissions and limitations under the License.
@@ -54,4 +52,7 @@ Always use unit testing.
 
 ## Committing Code
 * Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]
+    * Especially make sure you understand how **submodules** work (Submodules on [[Pro Git|http://progit.org/book/ch6-6.html]], [[Git Book|http://book.git-scm.com/5_submodules.html]] or some recent [[blog postings|http://longair.net/blog/2010/06/02/git-submodules-explained/]]
 * In order to commit code, you should be a collaborator on the repository you are working on. In order to become a collaborator, create an issue and ask for collaboration rights.
+* Be sure you know what you are doing and completely understand the consequences of pushing changes to the server.
+* 
