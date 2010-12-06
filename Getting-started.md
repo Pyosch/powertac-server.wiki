@@ -40,6 +40,8 @@ Checkout the source code from this project's repository ([[https://github.com/po
 1. `git clone --recursive git@github.com:powertac/server.git` (recommended)
 2. `git clone git@github.com:powertac/server.git; cd server; git submodule init; git submodule update;`
 
+For further interaction with the source code, you are required to read and follow our [[Development Policies]] completely.
+
 ## Initial Eclipse Virgo Setup
 The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.eclipse.org/virgo/]] application server. Modules within this server are OSGi based. To setup Virgo, follow these instructions:
 
