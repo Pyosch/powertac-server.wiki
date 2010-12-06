@@ -52,6 +52,6 @@ Always use unit testing.
 
 ## Committing Code
 * Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]
-    * Especially make sure you understand how **submodules** work (Submodules on [[Pro Git|http://progit.org/book/ch6-6.html]], [[Git Book|http://book.git-scm.com/5_submodules.html]] or some recent blog posts like [[http://longair.net/blog/2010/06/02/git-submodules-explained/]] or [[http://pacific.mpi-cbg.de/wiki/index.php/Git_submodule_tutorial]]
+    * Especially make sure you understand how **submodules** work (Submodules on [[Pro Git|http://progit.org/book/ch6-6.html]], [[Git Book|http://book.git-scm.com/5_submodules.html]] or some recent blog posts like [[http://longair.net/blog/2010/06/02/git-submodules-explained/]] or [[http://pacific.mpi-cbg.de/wiki/index.php/Git_submodule_tutorial]])
 * In order to commit code, you should be a collaborator on the repository you are working on. In order to become a collaborator, create an issue and ask for collaboration rights.
 * Be sure you know what you are doing and completely understand the consequences of pushing changes to the server.
