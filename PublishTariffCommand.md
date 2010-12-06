@@ -16,7 +16,7 @@ Brokers can publish tariffs any time during the competition. These are stored by
 
 ##Class Diagram
 
-Please see the [[https://github.com/powertac/domain-data/wiki/Tariff-representation][updated Tariff structure]] in the domain-data repository.
+Please see the [[updated Tariff structure|https://github.com/powertac/domain-data/wiki/Tariff-representation]] in the domain-data repository.
 
 
 [[/classDiagrams/PublishTariffCommand.png]]
