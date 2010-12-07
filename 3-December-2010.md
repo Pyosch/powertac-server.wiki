@@ -16,7 +16,7 @@ Key results and decisions:
 
 
 * Two tier and multi-tier pricing potentially too complex
-* Difference between Population and individual Customer model
+* Difference between Population and individual Customer models needs to be better definied - this is a question of game mechanics / server performance: fewer aggregated customer models with multiple tariffs vs. many micro-level models with single tariffs
 
 * There was a discussion on the amount of tariff traffic data communication. John asks to keep this in mind.
     * Unclear if the traffic limitation due to competition controller is enough - will need to check this as soon as we have a running system.
