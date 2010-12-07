@@ -23,6 +23,8 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
  */
 ```
 
+In IntelliJ Idea, go to Settings > Copyright > Copyright Profiles and create a new profile with the copyright text that is **not** wrapped into a Java comment. In Settings > Copyright add a new entry with the scope *All* and save. This will automatically add the copyright information to files you create or are working on.
+
 ### Version Control
 After cloning the git repository, *always* start a new local branch before you start working. When you're done with your work you may pull the latest changes from the server into your master branch, then merge your working branch with the master branch and finally commit and push the master branch.
 
