@@ -3,7 +3,7 @@ This is a set of links to agendas and minutes of team meetings. Please keep this
 When you schedule a meeting, the process is to first create a page to post the agenda, then afterward (or during) edit the page with the minutes. The agenda can form the outline of the minutes in most cases.
 
 ##Power TAC telcos
-* [[3 December. 2010|Tariff discussion minutes]], telco with Carsten, John, Prashant, David, Daniel, Alex and Chris
+* [[3 December 2010|Tariff discussion minutes]], telco with Carsten, John, Prashant, David, Daniel, Alex and Chris
 
 ##[[Minnesota PowerTAC meetings|Minnesota PowerTAC Meetings]]
 
