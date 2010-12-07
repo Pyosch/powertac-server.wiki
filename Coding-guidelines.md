@@ -18,23 +18,23 @@ Here are the most important highlights:
 # File layout
 Organize the material in each file as follows:
 
-    * Header, including a one-line description, id tag, and copyright statement
-    * package statement
-    * import statements
-    * A javadoc comment explaining the purpose of this file
-    * The class declaration itself 
+* Header, including a one-line description, id tag, and copyright statement
+* package statement
+* import statements
+* A javadoc comment explaining the purpose of this file
+* The class declaration itself 
 
 # Classes
 In every class, it usually makes sense to first list all public features, then all protected and private features. Exceptions include cases where there is both a public and a private way of doing the same thing; then you would put the private version directly after the public version, and make the commentary clear about the fact that they go together.
 
 List features in the following order:
 
-    * public static final constants (see the state constants in edu.umn.cs.tac.repository.Repository for an example)
-    * member variables
-    * instance methods
-    * static methods
-    * static (class) variables (see below)
-    * inner classes 
+* public static final constants (see the state constants in edu.umn.cs.tac.repository.Repository for an example)
+* member variables
+* instance methods
+* static methods
+* static (class) variables (see below)
+* inner classes 
 
 Leave a blank line after every function, and use whitespace appropriately elsewhere. Avoid multiple blank lines. Instead, use section separators to split up the presentation into sections that hang together. If there are a lot of them, perhaps you should create multiple classes. 
 
@@ -52,7 +52,7 @@ Supply a default constructor for every class, and begin every constructor with t
 Avoid static (class) variables whenever possible. One obvious exception to this is the instance reference in a Singleton. 
 
 # Methods
-Every public or protected method (except perhaps for main) should be introduced with a comment in javadoc format. See the javadoc writeup and try to follow the writing style guidelines given there. Understand what javadoc does, and think about how the comment will read in its final form. If the method parameters are clearly named and described in the narrative, then it isn't absolutely necessary to use the @param keyword. If there are multiple parameters, a non-void return value, or exceptions thrown, then those must be included in the javadoc. Feel free to use html tags in your comments, including <p>, <ol>, <tt>, <pre>, etc.
+Every public or protected method (except perhaps for main) should be introduced with a comment in javadoc format. See the javadoc writeup and try to follow the writing style guidelines given there. Understand what javadoc does, and think about how the comment will read in its final form. If the method parameters are clearly named and described in the narrative, then it isn't absolutely necessary to use the @param keyword. If there are multiple parameters, a non-void return value, or exceptions thrown, then those must be included in the javadoc. Feel free to use html tags in your comments, including `<p>, <ol>, <tt>, <pre>`, etc.
 ```java
   /**
    * Submit a protocol event to the server. Customer and Supplier
@@ -130,27 +130,121 @@ will not do what the indentation level suggests, and it can take hours to find s
 ##The for statement
 Only use for loops when a variable runs from somewhere to somewhere with some constant increment/decrement.
 ```java
-for (i = 0; i < a.length; i++) 
-  print(a[i]);
-
+  for (i = 0; i < a.length; i++) 
+    print(a[i]);
+```
 Don't use a for loop for weird constructs such as
-
-for (a = a / 2; count < ITERATIONS; System.out.println(xnew)) 
-  . . .
-/* Don't */
-
+```java
+  for (a = a / 2; count < ITERATIONS; System.out.println(xnew)) 
+    . . .
+  /* Don't */
+```
 Make such a loop into a while loop. That way, the sequence of instructions is much clearer.
-
-a = a / 2; 
-while (count < ITERATIONS) { /* Ok */ 
-   . . .
-   System.out.println(xnew);
-}
-
+```java
+  a = a / 2; 
+  while (count < ITERATIONS) { /* Ok */ 
+     . . .
+     System.out.println(xnew);
+  }
+```
 A for loop makes sense with an Iterator:
+```java
+  for (Iterator combinations = new CombinationIterator(usedOn);
+       combinations.hasNext(); ) { /* Ok */
+    Object[] temp = (Object[])combinations.next();
+    . . .
+  }
+```
+## Exceptions
+TBD
 
-for (Iterator combinations = new CombinationIterator(usedOn);
-    combinations.hasNext(); ) { /* Ok */
-  Object[] temp = (Object[])combinations.next();
-  . . .
-}
+# Naming
+Strive for a good balance between descriptiveness and brevity in your naming. Don't be afraid to go back and fix up your names if you got them wrong; just make sure the javadoc gets regenerated afterward, and be careful about finding all the references. The master javadoc should gets updated once a day, and Eclipse will help you find the references if you do your renaming using the "refactor" capability.
+
+When names refer to domain concepts, it is absolutely necessary to use domain terminology correctly. Misusing a domain term, and using the wrong term for a defined domain concept, are *bugs*.
+
+Names should be reasonably descriptive. Use `firstPlayer` instead of `fp`. Don't drp yr vwls. Local variables that are fairly routine can be short (`ch`, `i`) as long as their scope is short enough that you can see the declaration from the furthest use, and they are really just boring holders for an input character, a loop counter etc. Do not use `ctr`, `c`, `cntr`, `cnt`, `c2` for five counter variables in your function. Surely these variables all have a specific purpose and can be named to remind the reader of it (e.g. `current`, `next`, `previous`, `result` . . .). 
+
+# Presentation
+Use blank lines freely, but not gratuitously, to separate logically separate parts of a method. Avoid multiple blank lines within a method.
+
+Separate related groups of methods by comments like `//---------` all the way across the page.
+
+Surround every binary operator with spaces.
+```java
+  x1 = (-b - sqrt(b * b - 4 * a * c)) / (2 * a); /* Good */ 
+  x1=(-b-sqrt(b*b-4*a*c))/(2*a);/*Bad*/
+```
+Leave a blank space after (and not before) each comma, semicolon, and keyword, but not after a method name in code. Put a blank space after the method name in a method declaration.
+```java
+if (result == 0) 
+foo(actions, billings[i]);
+```
+Every line must fit on 80 columns. Don't run your editor window clear across the screen. That makes life difficult for people who aren't blessed with such a big screen, or who must read the code on paper. If you must break a statement, add an indentation level for the continuation, and put the operator at the start of the second line:
+```java
+  a[n] = .................................................. 
+    + .................;
+```
+or better yet
+```java
+  a[n] = .................................................. 
+         + .................;
+```
+If this happens in an if or while, be sure to surround the body with braces, even if there is only one statement.
+```java
+  if ( ......................................................... 
+        && .................. 
+        || .......... ) {
+    . . .  
+  }
+```
+If it wasn't for the braces, it would be hard to visually separate the continuation of the condition from the statement to be executed. 
+
+## Braces
+The opening and closing braces in a class declaration should be on lines by themselves, aligned below the opening keyword (normally the first column).
+```java
+  public class OracleImpl
+    implements Oracle, LogEnabled, Configurable, Serviceable, Initializable,
+          ThreadSafe, StartOfGameListener
+  {
+    . . .
+  }
+```
+The opening and closing braces in a method declaration should be on lines by themselves, aligned below the Method keyword.
+```java
+  public Evaluation evaluate (Evaluable thing)
+  {
+    recomputeIfNecessary();
+    return new Evaluation() {
+        public Object getResult () {
+          return (double[][])allocations.clone();
+        }
+      };
+  }
+```
+Note that the anonymous class declaration here is treated differently from a named class, to make it look more like control flow.
+
+In control flow, the opening brace should normally be on the same line as the control statement, and the closing brace on a line by itself, vertically aligned with the control statement.
+```java
+    while (!done) {
+      doSomething(); 
+      done = moreToDo(); 
+    }
+```
+
+## Unstable layout
+In general, try to get your editor set up to produce good results and go with it. If your editor isn't indenting right, fix the editor, don't futz with the code by hand. Most decent editors are customizable; if yours isn't, get a different one.
+
+Some programmers take great pride in lining up certain columns in their code.
+```java
+firstRecord      = readInt("First record:");
+lastRecord       = readInt("Last record:");
+cutoff           = readDouble("Cutoff:");
+```
+This is undeniably neat, but don't do it manually. The layout is not stable under change. A new variable name that is longer than the preallotted number of columns requires that you move all entries around.
+```java
+firstRecord      = readInt("First record:");
+lastRecord       = readInt("Last record:");
+cutoff           = readDouble("Cutoff:");
+marginalFudgeFactor = readDouble("Marginal Fudge Factor:");
+```
