@@ -1,4 +1,4 @@
-# Overview
+# Power TAC coding style guidelines
 This style guide is a set of suggestions for program layout and formatting. Uniform style makes it easier for us to read and understand each other's code.
 
 Here are the most important highlights:
