@@ -1,6 +1,7 @@
 After a presentation of the new server structure and the technical foundations by David we proceeded to a lively discussions of our tariff model. The key conflict which arose is (as often) richness vs. tractability. The current attributes list in the wiki was compiled from what is out there (mainly English market) not from a customer modelling perspective. Since besides a realistic desciption of the power market consumer modelling as well as a robust game design are a key goals of our project we spent some time to elaborate on what aspects are ultimately required for our initial launch.
 
 Key results and decisions:
+
 * OWL ontology is powerful and enables queries against tariff base: “Customer wants a tariff which is better in two dimensions than my current”
 * However, reasoning can create a lot of overhead in the game context as we need F-logic triples (problem also showed up in SESAM project)
 * Technology-wise simple XML objects are preferred – just parse them as java objects on the server which could be hard
