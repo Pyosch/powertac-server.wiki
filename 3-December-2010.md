@@ -3,9 +3,9 @@ After a presentation of the new server structure and the technical foundations b
 Key results and decisions:
 
 * OWL ontology is powerful and enables queries against tariff base: “Customer wants a tariff which is better in two dimensions than my current”
- * However, reasoning can create a lot of overhead in the game context as we need F-logic triples (problem also showed up in SESAM project)
- * Technology-wise simple XML objects are preferred – just parse them as java objects on the server which could be hard
- * **Solution**: The OWL tariff ontology will be kept as a full specification but in every given year we focus on specific type of tariff detail and elaborate on these effects with a simpler representations
+ ** However, reasoning can create a lot of overhead in the game context as we need F-logic triples (problem also showed up in SESAM project)
+ ** Technology-wise simple XML objects are preferred – just parse them as java objects on the server which could be hard
+ ** **Solution**: The OWL tariff ontology will be kept as a full specification but in every given year we focus on specific type of tariff detail and elaborate on these effects with a simpler representations
 
 * Bundling of multiple customer attributes (e.g. solar panel + family power plan + electriv vehicle with V2G), although being an important concept in marketing and pricing, may be a bit too complex for our first realization:
 * We will proceed by modelling these in a seperate fashion, i.e. a solar panel customer, a family power customer and an EV with V2G customer which will each sign up for a separate contactl. This allows easier customer models and allows brokers to easily understand what tariff properties attract what type of customer
