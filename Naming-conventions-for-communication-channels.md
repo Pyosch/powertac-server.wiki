@@ -13,3 +13,5 @@ Commands are named as follows:
 Where $ObjectCommand is the Object of this command, e.g. TariffCommand, ShoutCommand, TimeSlotCommand
 
 and $CommandType is the type of the command, e.g. Publish, Revoke, Update
+
+##[[Discussion|http://power-tac-developers.975333.n3.nabble.com/Comment-on-Naming-Conventions-for-Communication-Channels-td2054251.html]]
