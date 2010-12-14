@@ -35,12 +35,15 @@ In order to get familiar with the frameworks we're using and to fully understand
     * [[Website|http://www.eclipse.org/gemini/blueprint/]]
 
 ## Source code
-Checkout the source code from this project's repository ([[https://github.com/powertac/server]]). Note that the project contains a reference to the domain-data repository. Therefore, checkout the code using either
+* If you do not plan to contribute to PowerTAC, you can checkout the source code from this project's repository ([[https://github.com/powertac/server]]). 
+* If you plan to contribute, read up on http://help.github.com/forking/, fork the project's repository ([[https://github.com/powertac/server]]) and use your own URL.
 
-1. `git clone --recursive git@github.com:powertac/server.git` (recommended)
+Note that the project contains a reference to the domain-data repository. In both cases, checkout the code using either
+
+1. `git clone --recursive git@github.com:powertac/server.git` (recommended), or
 2. `git clone git@github.com:powertac/server.git; cd server; git submodule init; git submodule update;`
 
-For further interaction with the source code, you are required to read and follow our [[Development Policies]] completely.
+If you're contributing, please read and follow our [[Development Policies]] completely.
 
 ## Initial Eclipse Virgo Setup
 The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.eclipse.org/virgo/]] application server. Modules within this server are OSGi based. To setup Virgo, follow these instructions:
