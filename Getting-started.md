@@ -60,7 +60,14 @@ The PowerTAC server and it's modules run within the [[Eclipse Virgo|http://www.e
 
 ## Optional Eclipse Virgo Setup
 * To gain access to the OSGi console, uncomment `#osgi.console=2401` in `/config/org.eclipse.virgo.kernel.userregion.properties`.
-* `System.out` and `System.err` statements in your code are only logged to log files in `/serviceability/logs/`. To print `System.out` statements into the console where you might have started the server from, add the following code to `/config/serviceability.xml`:
+* The default logging level is `INFO` (see `/config/serviceability.xml`). If you want you module to be able to use a different log level, add the following code to `/config/serviceability.xml`:
+```xml
+<logger level="DEBUG" additivity="false" name="org.powertac">
+   <appender-ref ref="SIFTED_LOG_FILE" />
+</logger>
+```
+This will set the logging level to `DEBUG` for all org.powertac.* classes.
+* **not recommended **`System.out` and `System.err` statements in your code are only logged to log files in `/serviceability/logs/`. To print `System.out` statements into the console where you might have started the server from, add the following code to `/config/serviceability.xml`:
 ```xml
 <logger level="DEBUG" additivity="false" name="System.out">
    <appender-ref ref="EVENT_LOG_STDOUT" />
