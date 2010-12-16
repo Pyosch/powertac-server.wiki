@@ -36,6 +36,12 @@ Each entry should give name, location, role, and tasks they have committed to. P
   * Testing (particularly, the feature set directed to facilitate the participation of non-programmer, domain experts in the competition)
   * Some documentation
 
+###Travis Daudelin
+* Location: Minneapolis, Minnesota (University of Minnesota)
+* Roles: Undergraduate working on Power TAC
+* Responsibilities:
+  * TBD
+
 ### David Dauer
 * Location: Karlsruhe, Germany (KIT)
 * Roles: Student
