@@ -1,0 +1,1 @@
+Please start with the [[https://github.com/powertac/domain-data/wiki/Tariff-representation|representation and semantics of Tariffs]] in the domain-data component.
