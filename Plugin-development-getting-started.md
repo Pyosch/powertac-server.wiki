@@ -20,8 +20,12 @@ In the file `PowertacPhysicalEnvironmentGrailsPlugin.groovy` add your name, the 
 Add a plugin dependency for the powertac-common plugin (as of writing of this guide, the latest version of the powertac-common plugin was 0.2.1). The powertac-common module defines the common database layout as well as helper methods and all plugin interface definitions.         
 `def dependsOn = ['org.powertac.plugins:powertac-common': '0.2.1']`
 
+<strike>
 Add a `groupId` property, which is later used to resolve the plugin group during remote deployment to the central PowerTAC plugin repository.                                                                                             
 `def groupId = 'org.powertac.plugins'`
+<strike>
+
+Update: Please do not use groupId anymore as this leads to problems resolving nested powertac plugins.
                             
 The resulting file should look like this:
 [[/screenshots/screenshot1.jpg]]
