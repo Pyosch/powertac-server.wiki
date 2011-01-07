@@ -25,7 +25,7 @@ Add a `groupId` property, which is later used to resolve the plugin group during
 `def groupId = 'org.powertac.plugins'`
 <strike>
 
-Update: Please do not use groupId anymore as this leads to problems resolving nested powertac plugins.
+**Update:** Please do not use groupId anymore as this leads to problems resolving nested powertac plugins.
                             
 The resulting file should look like this:
 [[/screenshots/screenshot1.jpg]]
