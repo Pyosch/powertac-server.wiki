@@ -36,5 +36,5 @@ Browse to [[http://localhost:8080/powertac-server]] to check that your server is
 
 A PowerTAC Client getting started tutorial will be posted here soon.                                       
 
-## Developing Customer PowerTAC Plugins                                       
+## Developing Custom PowerTAC Plugins (Customer, Auctioneer, Weather, etc.)                                      
 Please refer to the [[plugin development getting started guide|Plugin-development-getting-started]].                      
