@@ -6,11 +6,7 @@
 	* [[Grails 1.3.6|http://grails.org/Download]]
 * Optional Software
 	* [[Git|http://git-scm.com]] 
-	* Integrated Development Environment (e.g. [[IntelliJ IDEA|http://www.jetbrains.com/idea/index.html]] or [[Eclipse|http://eclipse.org]])                        
-
-
-## Recommended Setup
-For development we recommend using either [[IntelliJ IDEA v10|http://www.jetbrains.com/idea/nextversion/index.html]], [[NetBeans|http://netbeans.org/]], or [[SpringSource ToolSuite|http://www.springsource.com/developer/sts]] (a customized eclipse version with default support for Groovy and Grails). Both also provide excellent and easy-to-use Git integration.
+	* Integrated Development Environment. We recommend [[IntelliJ IDEA v10|http://www.jetbrains.com/idea/nextversion/index.html]], [[NetBeans|http://netbeans.org/]], or [[SpringSource ToolSuite|http://www.springsource.com/developer/sts]] (a customized eclipse version with default support for Groovy and Grails), or [[Netbeans|http://netbeans.org/]])                        
 
 ## Reading Material
 In order to get familiar with the grails framework we're using and to fully understand the development/deployment process, we recommend you get familiar with:
