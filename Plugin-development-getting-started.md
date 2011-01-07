@@ -1,0 +1,83 @@
+# PowerTAC Plugin Development - Getting Started
+
+## Prerequisites, Recommended Setup, Reading Material
+
+Please refer to the [[getting started wiki page|Getting-started]].                  
+
+Note: If you're contributing, please read and follow our [[Development Policies|Development-policies]] completely.
+
+## Building, Testing, and Deploying a PowerTAC Plugin
+The PowerTAC server is made up of separate modules. In the next few sections we walk you through the creation, testing and Deployment of a new PowerTAC module, in this case a module that simulates the physical environment within a PowerTAC competition.
+       
+### Step1: Create a new, empty grails plugin 
+`cd /my/home/folder`
+`grails create-plugin powertac-physical-environment`
+`cd powertac-physical-environment`
+                                             
+### Step2: Define basic plugin description and dependencies 
+In the file `PowertacPhysicalEnvironmentGrailsPlugin.groovy` add your name, the plugin title and a short description.
+
+Add a plugin dependency for the powertac-common plugin (as of writing of this guide, the latest version of the powertac-common plugin was 0.2). The powertac-common module defines the common database layout as well as helper methods and all plugin interface definitions.         
+`def dependsOn = ['org.powertac.plugins:powertac-common': '0.2']`
+
+Add a `groupId` property, which is later used to resolve the plugin group during remote deployment to the central PowerTAC plugin repository.                                                                                             
+`def groupId = 'org.powertac.plugins'`
+                            
+The resulting file should look like this:
+[[/screenshots/screenshot1.jpg]]
+                          
+### Step 3: Adjust the plugin build configuration
+Open the file `grails-app\conf\BuildConfig.groovy`
+                             
+Add the PowerTAC central plugin repositories to the dependency resolution section of the file:
+`mavenRepo "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-release-local/"`
+`mavenRepo "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/libs-release-local/"` 
+
+The result should look like this (note: ask the PowerTAC admins for login credentials if you want to use remote deploy feature):
+[[/screenshots/screenshot2.jpg]]    
+
+### Step 4: Locally install plugins and check configuration
+Locally install powertac-common plugin: 
+`grails install-plugin org.powertac.plugins:powertac-common`
+
+Optionally install maven-publisher plugin if you want to automatically deploy the plugin into the PowerTAC plugin repository via command line (otherwise you can also do that manually via the plugin repository's web interface at [[http://ibwstinger.iw.uni-karlsruhe.de/artifactory]])
+`grails install-plugin maven-publisher`
+
+Now type `grails run-app` in the command line to start a tomcat application server locally. 
+Note: The first start-up will take a bit longer as the powertac-common plugin and optionally the maven-publisher plugin have to be downloaded from the remote repostitories and locally installed on your computer.
+
+##Step 5: Develop your own business logic
+At this point you're done with setting up the plugin and you can start developing your business logic. In this case we create a simple physical environment model.
+
+Create a new service class (the default location where business logic is stored in grails) by typing in the command line:
+`grails create-service org.powertac.physicalenvironmentmodel.PhysicalEnvironment`
+
+Open the new created file at
+`grails-app/services/org/powertac/physicalenvironmentmodel/PhysicalEnvironmentService.groovy`
+
+Make this class implement the interface `org.powertac.common.interfaces.PhysicalEnvironment` which is provided by the powertac-common plugin and create method stubs for all methods defined in the interface (your favorite IDE will probably do that automatically for you). 
+
+The result should look like this:
+
+[[/screenshots/screenshot3.jpg]]                
+        
+##Step 5: Test your code
+At PowerTAC we favor [[test driven development|http://www.agiledata.org/essays/tdd.html]] or at least production code that is well covered with unit and integration tests. Grails actually [[supports you with writing unit and integration tests|http://www.grails.org/doc/latest/guide/9.%20Testing.html]] with a very [[http://www.grails.org/doc/latest/guide/9.%20Testing.html#9.1%20Unit%20Testing|nice mock framework for unit testing]] and a [[http://www.grails.org/doc/latest/guide/9.%20Testing.html#9.2%20Integration%20Testing|dedicated test database for integration testing]].
+
+When you created the `PhysicalEnvironmentService.groovy`, grails also created a corresponding `PhysicalEnvironmentServiceTests.groovy` class located under `test/unit/org/powertac/physicalenvironmentModel`. Use this test class to check that you business logic is not flawed. Not particularly, that method calls might come with **null values** in the parameter list. Account for that!
+                                                                              
+Once you've written your test code and the corresponding business logic that satisfies all tests, you can execute it on the command line with
+`grails test-app` (user `grails test-app -unit` for executing unit tests and `grails test-app -integration` for executing integration tests only).
+
+You can also install cobertura code-coverage plugin in order to get a better idea on how well your test code is covering your business logic:
+`grails install-plugin code-coverage`                   
+`grails test-app -coverage`                                     
+                          
+All test results are stored under `target/test-reports`
+
+##Step 6: Deploy the plugin
+Once you've finished writing your plugin it needs to be packaged and made accessible to others. To package the plugin execute on the command line
+`grails package-plugin`, which compiles a single zip file of your plugin. For more details on which plugin files are included and which are not, please refer to the [[grails plugin development guide|http://grails.org/doc/latest/guide/single.html#12.%20Plug-ins]].
+
+If you want to automatically deploy your plugin to the grails PowerTAC plugin repository, please request login credentials for the plugin repository on the [[Power TAC Developers List|http://power-tac-developers.975333.n3.nabble.com/]], put these into the `BuildConfig.groovy` file and then run the following command on the command line:                
+`grails maven-deploy --repository=powertacPlugins`
