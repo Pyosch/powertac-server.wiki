@@ -24,7 +24,7 @@ Add a plugin dependency for the powertac-common plugin (as of writing of this gu
 
 `def dependsOn = ['powertacCommon': '0.2.3']`
 
-Note: You can also defined the dependency as `0.2.3 > *` which means "version 0.2.3 or greater of the plugin" but for the time being we recommend to define a specific version of powertac-common as there still might be breaking changes before the plugin reaches 1.0 version status. 
+Note: You can also defined the dependency as `0.2.3 > *` which means "version 0.2.3 or greater of the plugin" but for the time being we recommend to define a specific version of powertac-common as there still might be breaking changes between versions until the plugin reaches 1.0 version status. 
 
 <strike>
 Add a `groupId` property, which is later used to resolve the plugin group during remote deployment to the central PowerTAC plugin repository.                                                                                             
