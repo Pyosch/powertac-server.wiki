@@ -28,7 +28,8 @@ If you're contributing, please read and follow our [[Development Policies|https:
 4. `cd powertac-server`
 5. `grails run-app`
 
-After downloading additional dependencies and plugins the server will initialize itself and start locally on your computer:
+After downloading additional dependencies and plugins the server will initialize itself, start locally on your computer, and indicate its ready state:
+
 `Server running. Browse to http://localhost:8080/powertac-server`
 
 Browse to [[http://localhost:8080/powertac-server]] to check that your server is up and running correctly. Here you can set up local competitions in order to test your own PowerTAC client. 
