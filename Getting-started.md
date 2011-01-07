@@ -23,10 +23,10 @@ If you're contributing, please read and follow our [[Development Policies|https:
 ## Downloading and running the PowerTAC Server
                                                                          
 1. `cd /your/target/checkout/directory`
-2a. `git clone --recursive https://github.com/powertac/powertac-server.git`           
-2b. Alternatively you may [[download the latest source code snapshot|http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-server/]].
-3. `cd powertac-server`
-4. `grails run-app`
+2. `git clone --recursive https://github.com/powertac/powertac-server.git`           
+3. Alternatively you may [[download the latest source code snapshot|http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-server/]].
+4. `cd powertac-server`
+5. `grails run-app`
 
 After downloading additional dependencies and plugins the server will initialize itself and start locally on your computer:
 `Server running. Browse to http://localhost:8080/powertac-server`
