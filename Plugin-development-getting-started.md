@@ -100,7 +100,7 @@ Once you've finished writing your plugin it needs to be packaged and made access
 
 `grails package-plugin`
 
-This will produce a zip file in your plugin root folder, which contains all relevant plugin data and excludes all local configuration (such your local test  database definitions etc.) by default. For more details on which files are included or excluded please refer to the [[grails plugin development guide|http://grails.org/doc/latest/guide/single.html#12.%20Plug-ins]].
+This will produce a zip file in your plugin root folder, which contains all relevant plugin data and excludes all local configuration (such your local test  database definitions etc.) by default. For more details on which files are included or excluded please refer to the [[grails plugin development guide|http://grails.org/doc/latest/guide/single.html#12.%20Plug-ins]]. You can then send this zip file to one of the PowerTAC admins or manually upload it to the plugin repository using its webinterface.
 
 If you want to automatically deploy the plugin to the PowerTAC plugin repository, make sure that you have installed the grails maven publisher plugin. In the command line...
 
