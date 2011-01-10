@@ -94,9 +94,28 @@ You can also install cobertura code-coverage plugin in order to get a better ide
 All test results are stored under `target/test-reports`
 
 ##Step 6: Deploy the plugin
-Once you've finished writing your plugin it needs to be packaged and made accessible to others. To package the plugin execute on the command line
-`grails package-plugin`, which compiles a single zip file of your plugin. For more details on which plugin files are included and which are not, please refer to the [[grails plugin development guide|http://grails.org/doc/latest/guide/single.html#12.%20Plug-ins]].
+Once you've finished writing your plugin it needs to be packaged and made accessible to others. To compile and package the plugin, just execute 
 
-If you want to automatically deploy your plugin to the grails PowerTAC plugin repository, please request login credentials for the plugin repository on the [[Power TAC Developers List|http://power-tac-developers.975333.n3.nabble.com/]], put these into the `BuildConfig.groovy` file and then run the following command on the command line:                
+`grails package-plugin`
+
+This will produce a zip file in your plugin root folder, which contains all relevant plugin data and excludes all local configuration (such your local test  database definitions etc.) by default. For more details on which files are included or excluded please refer to the [[grails plugin development guide|http://grails.org/doc/latest/guide/single.html#12.%20Plug-ins]].
+
+If you want to automatically deploy the plugin to the PowerTAC plugin repository, make sure that you have installed the grails maven publisher plugin. In the command line...
+
+`grails list-plugins`
+
+`grails grails install-plugin maven-publisher`
+
+Next, make sure that you have added your publishing configuration to grails-app/conf/BuildConfig.groovy. Below the last line of the original config add:
+
+`grails.project.dependency.distribution = {
+  remoteRepository(id: "powertacPlugins", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-release-local/") {
+    authentication username: "[your powertac plugin repo username]", password: "[your password]"
+  }
+}`
+ 
+Please request login credentials for the plugin repository on the [[Power TAC Developers List|http://power-tac-developers.975333.n3.nabble.com/]]. John, David, or Carsten will help you out. Put these into the `BuildConfig.groovy` file as shown above and then run the following command on the command line:                
 
 `grails maven-deploy --repository=powertacPlugins`
+
+This will package your plugin and then automatically deployed it into the PowerTAC plugin repository (Note: for the first run, the plugin downloads a lot of additional dependencies. That takes some time. The next run will be much faster). After the deploy process  has finished, please check, that [[your plugin is correctly published|http://ibwstinger.iw.uni-karlsruhe.de/artifactory/webapp/browserepo.html?pathId=plugins-release-local%3Aorg%2Fgrails%2Fplugins]]. 
