@@ -11,11 +11,11 @@ The PowerTAC server is made up of separate modules. In the next few sections we 
        
 ### Step1: Create a new, empty grails plugin 
 
-`cd /my/home/folder`
-
-`grails create-plugin powertac-physical-environment`
-
-`cd powertac-physical-environment`
+```csh
+  cd /my/home/folder
+  grails create-plugin powertac-physical-environment
+  cd powertac-physical-environment
+```
                                              
 ### Step2: Define basic plugin description and dependencies 
 In the file `PowertacPhysicalEnvironmentGrailsPlugin.groovy` add your name, the plugin title and a short description.
@@ -87,9 +87,10 @@ Once you've written your test code and the corresponding business logic that sat
 
 You can also install cobertura code-coverage plugin in order to get a better idea on how well your test code is covering your business logic:
 
-`grails install-plugin code-coverage`                   
-
-`grails test-app -coverage`                                     
+```csh
+  grails install-plugin code-coverage                   
+  grails test-app -coverage
+```                                     
                           
 All test results are stored under `target/test-reports`
 
@@ -102,19 +103,20 @@ This will produce a zip file in your plugin root folder, which contains all rele
 
 If you want to automatically deploy the plugin to the PowerTAC plugin repository, make sure that you have installed the grails maven publisher plugin. In the command line...
 
-`grails list-plugins`
-
-`grails grails install-plugin maven-publisher`
+```csh
+  grails list-plugins
+  grails grails install-plugin maven-publisher
+```
 
 Next, make sure that you have added your publishing configuration to grails-app/conf/BuildConfig.groovy. Below the last line of the original config add:
 
-<code>
-grails.project.dependency.distribution = {
-  remoteRepository(id: "powertacPlugins", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-release-local/") {
-    authentication username: "[your powertac plugin repo username]", password: "[your password]"
+```java
+  grails.project.dependency.distribution = {
+    remoteRepository(id: "powertacPlugins", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-release-local/") {
+      authentication username: "[your powertac plugin repo username]", password: "[your password]"
+    }
   }
-}
-</code>
+```
  
 Please request login credentials for the plugin repository on the [[Power TAC Developers List|http://power-tac-developers.975333.n3.nabble.com/]]. John, David, or Carsten will help you out. Put these into the `BuildConfig.groovy` file as shown above and then run the following command on the command line:                
 
