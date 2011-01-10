@@ -108,11 +108,13 @@ If you want to automatically deploy the plugin to the PowerTAC plugin repository
 
 Next, make sure that you have added your publishing configuration to grails-app/conf/BuildConfig.groovy. Below the last line of the original config add:
 
-`grails.project.dependency.distribution = {
+<code>
+grails.project.dependency.distribution = {
   remoteRepository(id: "powertacPlugins", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-release-local/") {
     authentication username: "[your powertac plugin repo username]", password: "[your password]"
   }
-}`
+}
+</code>
  
 Please request login credentials for the plugin repository on the [[Power TAC Developers List|http://power-tac-developers.975333.n3.nabble.com/]]. John, David, or Carsten will help you out. Put these into the `BuildConfig.groovy` file as shown above and then run the following command on the command line:                
 
