@@ -20,7 +20,7 @@ The PowerTAC server is made up of separate modules. In the next few sections we 
 ### Step2: Define basic plugin description and dependencies 
 In the file `PowertacPhysicalEnvironmentGrailsPlugin.groovy` add your name, the plugin title and a short description.
 
-Add a plugin dependency for the powertac-common plugin (as of writing of this guide, the latest version of the powertac-common plugin was 0.2.3). Note: You have to use CamelCase Notation for the plugin name (i.e. powertacCommon instead of powertac-common otherwise automatic plugin resolution fails). The powertac-common module defines the common database layout as well as helper methods and all plugin interface definitions.         
+Add a plugin dependency for the powertac-common plugin (as of writing of this guide, the latest version of the powertac-common plugin was <strike>0.2.3<strike> 0.3). Note: You have to use CamelCase Notation for the plugin name (i.e. powertacCommon instead of powertac-common otherwise automatic plugin resolution fails). The powertac-common module defines the common database layout as well as helper methods and all plugin interface definitions.         
 
 `def dependsOn = ['powertacCommon': '0.2.3']`
 
