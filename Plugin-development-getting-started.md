@@ -91,7 +91,7 @@ You can also install cobertura code-coverage plugin in order to get a better ide
   grails install-plugin code-coverage                   
   grails test-app -coverage
 ```                                     
-                          
+                      
 All test results are stored under `target/test-reports`
 
 ##Step 6: Deploy the plugin
