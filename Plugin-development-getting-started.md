@@ -12,7 +12,7 @@ The PowerTAC server is made up of separate modules. In the next few sections we 
 ### Step1: Create a new, empty grails plugin 
 
 ```csh
-  cd /my/home/folder
+  cd /plugin/home/folder
   grails create-plugin powertac-physical-environment
   cd powertac-physical-environment
 ```
@@ -88,9 +88,10 @@ Once you've written your test code and the corresponding business logic that sat
 You can also install cobertura code-coverage plugin in order to get a better idea on how well your test code is covering your business logic:
 
 ```csh
+  cd /plugin/home/folder
   grails install-plugin code-coverage                   
   grails test-app -coverage
-```                                     
+```
                       
 All test results are stored under `target/test-reports`
 
