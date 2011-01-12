@@ -76,9 +76,11 @@ Make this class implement the interface `org.powertac.common.interfaces.Physical
 The result should look like this:
 
 [[/screenshots/screenshot3.jpg]]                
-        
+               
+Now it's time to write the plugin's business logic. Before you start your implementation, please make sure that you understand and adhere to the few PowerTAC conventions, particularly the **table ownership** and **package naming** conventions. Also make sure that you understand and follow the [[PowerTAC Development Policies|Development-policies]]. 
+
 ##Step 5: Test your code
-At PowerTAC we favor [[test driven development|http://www.agiledata.org/essays/tdd.html]] or at least production code that is well covered with unit and integration tests. Grails actually [[supports you with writing unit and integration tests|http://www.grails.org/doc/latest/guide/9.%20Testing.html]] with a very [[http://www.grails.org/doc/latest/guide/9.%20Testing.html#9.1%20Unit%20Testing|nice mock framework for unit testing]] and a [[http://www.grails.org/doc/latest/guide/9.%20Testing.html#9.2%20Integration%20Testing|dedicated test database for integration testing]].
+At PowerTAC we favor [[test driven development|http://www.agiledata.org/essays/tdd.html]] or at least production code that is well covered with unit and integration tests. Grails actually [[supports you in writing unit and integration tests|http://www.grails.org/doc/latest/guide/9.%20Testing.html]] with a very [[nice mock framework for unit testing|http://www.grails.org/doc/latest/guide/9.%20Testing.html#9.1%20Unit%20Testing]] and a [[dedicated test database for integration testing|http://www.grails.org/doc/latest/guide/9.%20Testing.html#9.2%20Integration%20Testing]].
 
 When you created the `PhysicalEnvironmentService.groovy`, grails also created a corresponding `PhysicalEnvironmentServiceTests.groovy` class located under `test/unit/org/powertac/physicalenvironmentModel`. Use this test class to check that you business logic is not flawed. Not particularly, that method calls might come with **null values** in the parameter list. Account for that!
                                                                               
