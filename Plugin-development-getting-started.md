@@ -25,16 +25,11 @@ Add a plugin dependency for the powertac-common plugin (as of writing of this gu
 `def dependsOn = ['powertacCommon': '0.2.3']`
 
 Note: You can also defined the dependency as `0.2.3 > *` which means "version 0.2.3 or greater of the plugin" but for the time being we recommend to define a specific version of powertac-common as there still might be breaking changes between versions until the plugin reaches 1.0 version status. 
-
-<strike>
-Add a `groupId` property, which is later used to resolve the plugin group during remote deployment to the central PowerTAC plugin repository.                                                                                             
-*`def groupId = 'org.powertac.plugins'`
-<strike>
-
-**Update:** Please do not use groupId anymore as this leads to problems resolving nested powertac plugins.
                             
 The resulting file should look like this:
 [[/screenshots/screenshot1.jpg]]
+
+Add a [[.gitignore file|https://github.com/powertac/powertac-server/blob/master/.gitignore]] to the root folder of your project in order to ignore project files, class files etc.
                           
 ### Step 3: Adjust the plugin build configuration
 Open the file `grails-app\conf\BuildConfig.groovy`
