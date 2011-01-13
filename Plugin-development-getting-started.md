@@ -29,9 +29,10 @@ Note: You can also defined the dependency as `0.2.3 > *` which means "version 0.
 The resulting file should look like this:
 [[/screenshots/screenshot1.jpg]]
 
-Add a [[.gitignore file|https://github.com/powertac/powertac-server/blob/master/.gitignore]] to the root folder of your project in order to ignore project files, class files etc.
+### Step 3: Add .gitignore file to your plugin project
+Add a [[.gitignore file|https://github.com/powertac/powertac-server/blob/master/.gitignore]] to the root folder of your project in order to ignore IDE project files, class files etc.
                           
-### Step 3: Adjust the plugin build configuration
+### Step 4: Adjust the plugin build configuration
 Open the file `grails-app\conf\BuildConfig.groovy`
                              
 Add the PowerTAC central plugin repositories to the dependency resolution section of the file:
@@ -43,7 +44,7 @@ Add the PowerTAC central plugin repositories to the dependency resolution sectio
 The result should look like this (note: ask the PowerTAC admins for login credentials if you want to use remote deploy feature):
 [[/screenshots/screenshot2.jpg]]    
 
-### Step 4: Locally install plugins and check configuration
+### Step 5: Locally install plugins and check configuration
 Locally install powertac-common plugin: 
 
 `grails install-plugin powertac-common`
@@ -55,7 +56,7 @@ Optionally install maven-publisher plugin if you want to automatically deploy th
 Now type `grails run-app` in the command line to start a tomcat application server locally. 
 Note: The first start-up will take a bit longer as the powertac-common plugin and optionally the maven-publisher plugin have to be downloaded from the remote repostitories and locally installed on your computer.
 
-##Step 5: Develop your own business logic
+##Step 6: Develop your own business logic
 At this point you're done with setting up the plugin and you can start developing your business logic. In this case we create a simple physical environment model.
 
 Create a new service class (the default location where business logic is stored in grails) by typing in the command line:
@@ -74,7 +75,7 @@ The result should look like this:
                
 Now it's time to write the plugin's business logic. Before you start your implementation, please make sure that you understand and adhere to the few PowerTAC conventions, particularly the [[**table ownership** and **package naming**|Role-concept]] conventions. Also make sure that you understand and follow the [[PowerTAC Development Policies|Development-policies]]. 
 
-##Step 5: Test your code
+##Step 7: Test your code
 At PowerTAC we favor [[test driven development|http://www.agiledata.org/essays/tdd.html]] or at least production code that is well covered with unit and integration tests. Grails actually [[supports you in writing unit and integration tests|http://www.grails.org/doc/latest/guide/9.%20Testing.html]] with a very [[nice mock framework for unit testing|http://www.grails.org/doc/latest/guide/9.%20Testing.html#9.1%20Unit%20Testing]] and a [[dedicated test database for integration testing|http://www.grails.org/doc/latest/guide/9.%20Testing.html#9.2%20Integration%20Testing]].
 
 When you created the `PhysicalEnvironmentService.groovy`, grails also created a corresponding `PhysicalEnvironmentServiceTests.groovy` class located under `test/unit/org/powertac/physicalenvironmentModel`. Use this test class to check that you business logic is not flawed. Not particularly, that method calls might come with **null values** in the parameter list. Account for that!
@@ -92,7 +93,7 @@ You can also install cobertura code-coverage plugin in order to get a better ide
                       
 All test results are stored under `target/test-reports`
 
-##Step 6: Deploy the plugin
+##Step 8: Deploy the plugin
 Once you've finished writing your plugin it needs to be packaged and made accessible to others. To compile and package the plugin, just execute 
 
 `grails package-plugin`
