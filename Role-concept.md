@@ -13,7 +13,7 @@ added to the PowerTAC server on demand.
 All plugins installed into the server share access
 to a common competition database. Each table in the db is mapped to a specific
 [[domain
-class|https://github.com/powertac-plugins/powertac-common/tree/master/domain/org/powertac/common]]
+class|https://github.com/powertac-plugins/powertac-common/tree/master/grails-app/domain]]
 via [[GORM (grails object relational
 mapping)|http://www.grails.org/doc/latest/]].
 
