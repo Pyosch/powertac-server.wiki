@@ -1,4 +1,4 @@
-#PowerTAC Role & Plugin concept
+#PowerTAC Role and Plugin concept
 
 ##Overview 
 This page describes the core entities defined within the scope of
