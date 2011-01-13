@@ -77,7 +77,7 @@ The result should look like this:
 
 [[/screenshots/screenshot3.jpg]]                
                
-Now it's time to write the plugin's business logic. Before you start your implementation, please make sure that you understand and adhere to the few PowerTAC conventions, particularly the **table ownership** and **package naming** conventions. Also make sure that you understand and follow the [[PowerTAC Development Policies|Development-policies]]. 
+Now it's time to write the plugin's business logic. Before you start your implementation, please make sure that you understand and adhere to the few PowerTAC conventions, particularly the [[**table ownership** and **package naming**|Role-concept]] conventions. Also make sure that you understand and follow the [[PowerTAC Development Policies|Development-policies]]. 
 
 ##Step 5: Test your code
 At PowerTAC we favor [[test driven development|http://www.agiledata.org/essays/tdd.html]] or at least production code that is well covered with unit and integration tests. Grails actually [[supports you in writing unit and integration tests|http://www.grails.org/doc/latest/guide/9.%20Testing.html]] with a very [[nice mock framework for unit testing|http://www.grails.org/doc/latest/guide/9.%20Testing.html#9.1%20Unit%20Testing]] and a [[dedicated test database for integration testing|http://www.grails.org/doc/latest/guide/9.%20Testing.html#9.2%20Integration%20Testing]].
