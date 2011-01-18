@@ -30,7 +30,7 @@ The resulting file should look like this:
 [[/screenshots/screenshot1.jpg]]
 
 ### Step 3: Add .gitignore file to your plugin project
-Add a [[.gitignore file|https://github.com/powertac/powertac-server/blob/master/.gitignore]] to the root folder of your project in order to ignore IDE project files, class files etc.
+Add a [[.gitignore file|https://github.com/powertac/powertac-server/blob/master/.gitignore]] to the root folder of your project in order to ignore class files etc. IDE project files should be committed to make it easy to open your plugin in an IDE.
                           
 ### Step 4: Adjust the plugin build configuration
 Open the file `grails-app\conf\BuildConfig.groovy`
