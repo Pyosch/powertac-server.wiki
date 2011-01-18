@@ -2,4 +2,4 @@
 
 #### Availability
 * John Collins: Preferred: Wednesday after 13:00. Available: Any day but Friday, after 10:00. Prefer to finish by 18:00.
-*James Parker: Mon-after 14:30, Tu&Wed-after 13:20, Thurs-anytime, Fri-after 13:20
+* James Parker: Mon-after 14:30, Tu&Wed-after 13:20, Thurs-anytime, Fri-after 13:20.
