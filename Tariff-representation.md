@@ -19,7 +19,7 @@ This structure allows a number of features within a simple, compact object graph
 * early withdrawal penalties;
 * variable rates with minimum and maximum values, estimated mean values, and notice intervals.
 
-Implementation of this model is being done under Ticket #57.
+Implementation of this model is being done under [[Ticket #57|https://github.com/powertac/powertac-server/issues#issue/57]].
 
 Note that not all of these features need to be implemented immediately. The major feature of the full ontology that is not represented here is the ability to write tariffs that bundle multiple power-types, such as household consumption and electric-vehicle charging. Such bundling is certainly practiced in the real world, but for the time being, the complexity of evaluating bundled tariffs is avoided.
 
