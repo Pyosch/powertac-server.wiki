@@ -1,7 +1,10 @@
 ## General competition timeline 
 
 The timeline is represented by timeslots of an equal duration 
+
 [[figures/timehorizon.png|width=700px]]
+
+*Please explain the difference between an enabled and a disabled timeslot.*
 
 ## Tariff events and constraints
 
