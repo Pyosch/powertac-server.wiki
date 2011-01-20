@@ -23,7 +23,7 @@ Coding/Documentation guidelines, issue tracking, testing and committing code.
 
 ## Development Roadmap
 
-## Game Design
+## [[Game Design|http://www.powertac.org/wiki/index.php/Game_Design]]
 
 ## [[Architecture]]
 
