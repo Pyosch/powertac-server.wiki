@@ -5,6 +5,7 @@ Overall goal/characterization?
 
 ### Server
 * [Ticket #57](https://github.com/powertac/powertac-server/issues#issue/57): _Tariff implementation does not match design_. Assigned to John Collins. Implement and test new Tariff representation, including builder and examiner. Replace/update existing commands that deal with Tariffs.
+
 ### Broker demo/platform
 
 ### Specification and other written assets
