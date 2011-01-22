@@ -23,6 +23,7 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 * [Ticket #71](https://github.com/powertac/powertac-server/issues/#issue/75): _Design and implement simulation clock_. Assigned to Carsten Block
 * [Ticket #7](https://github.com/powertac/powertac-server/issues/#issue/7): Create new competition locally on a simulation server
 * [Ticket #6](https://github.com/powertac/powertac-server/issues/#issue/6): Publish initial competition information to brokers
+* [Ticket #78](https://github.com/powertac/powertac-server/issues/#issue/78): Schedule & execute competitions sequentially
 
 ### Broker demo/platform
 tbd 
