@@ -3,8 +3,8 @@ This page is for building and managing a development schedule that hangs togethe
 Because we will not always accomplish everything we plan, we should feel free to move items down the list as soon as it becomes clear they need to be moved. However, because we need to be able to evaluate and improve our planning, we should keep track of these changes. Is it enough to have the history in git, or should we include a "deferred items" section for each release?
 
 ***
-## 31 January 2011
-Overall goal/characterization?
+## Version 0.9 (31 January 2011)
+Server is feature complete to the outside world correctly accepting / rejecting incoming jms messages for brokers (create / update /delete shout; create / update / delete tariff)
 
 ### Server
 * [Ticket #57](https://github.com/powertac/powertac-server/issues#issue/57): _Tariff implementation does not match design_. Assigned to John Collins. Implement and test new Tariff representation, including builder and examiner. Replace/update existing commands that deal with Tariffs.
@@ -14,7 +14,7 @@ Overall goal/characterization?
 ### Specification and other written assets
 
 ***
-## 14 February 2011
+## Version 1.0 (14 February 2011)
 
 ### Server
 
