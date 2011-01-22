@@ -9,8 +9,9 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 ### Server
 * [Ticket #57](https://github.com/powertac/powertac-server/issues#issue/57): _Tariff implementation does not match design_. Assigned to John Collins. Implement and test new Tariff representation, including builder and examiner. Replace/update existing commands that deal with Tariffs.
 * [Ticket #75](https://github.com/powertac/powertac-server/issues/#issue/75): _TransactionLog validator requires buyer/seller property in case of trade_. Assigned to Daniel Schnurr.
-* [Ticket #71](https://github.com/powertac/powertac-server/issues/#issue/75) : _Design and implement simulation clock_. Assigned to Carsten Block
-* 
+* [Ticket #71](https://github.com/powertac/powertac-server/issues/#issue/75): _Design and implement simulation clock_. Assigned to Carsten Block
+* [Ticket #72](https://github.com/powertac/powertac-server/issues/#issue/75): Timeslot start and end times are incorrect
+
 ### Broker demo/platform
 
 ### Specification and other written assets
