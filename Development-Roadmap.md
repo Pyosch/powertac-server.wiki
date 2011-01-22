@@ -7,23 +7,28 @@ Because we will not always accomplish everything we plan, we should feel free to
 Server is feature complete to the outside world correctly accepting / rejecting incoming jms messages for brokers (create / update / delete shout; create / update / delete tariff). Internally, some functionality (e.g. balancing, taxing) might still consist of "Null" implementations that merely log action requests but do not much else. 
 
 ### Server
-_Bugs:_
+
+**Bugs:**
+
 * [Ticket #57](https://github.com/powertac/powertac-server/issues#issue/57): _Tariff implementation does not match design_. Assigned to John Collins. Implement and test new Tariff representation, including builder and examiner. Replace/update existing commands that deal with Tariffs.
 * [Ticket #77](https://github.com/powertac/powertac-server/issues/#issue/77): XML marshalling / unmarshalling of dates. Assigned to Carsten Block.
 * [Ticket #75](https://github.com/powertac/powertac-server/issues/#issue/75): _TransactionLog validator requires buyer/seller property in case of trade_. Assigned to Daniel Schnurr / Carsten Block.
 
-_Architecture:_
+**Architecture:**
+
 * [Ticket #72](https://github.com/powertac/powertac-server/issues/#issue/75): Timeslot start and end times are incorrect. Assigned to Carsten Block
 
-_Features:_
+**Features:**
+
 * [Ticket #71](https://github.com/powertac/powertac-server/issues/#issue/75): _Design and implement simulation clock_. Assigned to Carsten Block
 * [Ticket #7](https://github.com/powertac/powertac-server/issues/#issue/7): Create new competition locally on a simulation server
 * [Ticket #6](https://github.com/powertac/powertac-server/issues/#issue/6): Publish initial competition information to brokers
 
-
 ### Broker demo/platform
+tbd 
 
 ### Specification and other written assets
+tbd
 
 ***
 ## Version 1.0 (14 February 2011)
