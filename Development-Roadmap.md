@@ -1,4 +1,4 @@
-This page is for building and managing a development schedule that hangs together and helps all of us know what the others are working on. Starting in January 2011, we will run a 2-week cycle, with specific features/issues assigned to each incremental release. For each item, there must be a ticket, linked to this page, and the issue must be assigned to someone by the beginning of a cycle; otherwise we need to re-plan. The assignments must be visible both on this page and on the individual tickets. To begin with, we'll schedule releases on Mondays, to give us weekends to catch up, and because the end of January 2011 falls on a Monday.
+ This page is for building and managing a development schedule that hangs together and helps all of us know what the others are working on. Starting in January 2011, we will run a 2-week cycle, with specific features/issues assigned to each incremental release. For each item, there must be a ticket, linked to this page, and the issue must be assigned to someone by the beginning of a cycle; otherwise we need to re-plan. The assignments must be visible both on this page and on the individual tickets. To begin with, we'll schedule releases on Mondays, to give us weekends to catch up, and because the end of January 2011 falls on a Monday.
 
 Because we will not always accomplish everything we plan, we should feel free to move items down the list as soon as it becomes clear they need to be moved. However, because we need to be able to evaluate and improve our planning, we should keep track of these changes. Is it enough to have the history in git, or should we include a "deferred items" section for each release?
 
@@ -16,7 +16,9 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 
 **Architecture:**
 
-* [Ticket #72](https://github.com/powertac/powertac-server/issues/#issue/75): Timeslot start and end times are incorrect. Assigned to Carsten Block
+* [Ticket #72](https://github.com/powertac/powertac-server/issues/#issue/72): Timeslot start and end times are incorrect. Assigned to Carsten Block
+* [Ticket #73](https://github.com/powertac/powertac-server/issues/#issue/73): Implement Tariff Subscription. Assigned to Carsten Block
+* [Ticket #12](https://github.com/powertac/powertac-server/issues/#issue/12): Update variable tariffs.
 
 **Features:**
 
@@ -24,6 +26,8 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 * [Ticket #7](https://github.com/powertac/powertac-server/issues/#issue/7): Create new competition locally on a simulation server
 * [Ticket #6](https://github.com/powertac/powertac-server/issues/#issue/6): Publish initial competition information to brokers
 * [Ticket #78](https://github.com/powertac/powertac-server/issues/#issue/78): Schedule & execute competitions sequentially
+* [Ticket #79](https://github.com/powertac/powertac-server/issues/#issue/79): Clarify and implement tariff-builder. Assigned to John Collins.
+* [Ticket #80](https://github.com/powertac/powertac-server/issues/#issue/80): Create tariff-examiner to ease the problem of billing against tariffs. Assigned to John Collins.
 
 ### Broker demo/platform
 tbd 
