@@ -16,13 +16,13 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 
 **Architecture:**
 
-* [Ticket #72](https://github.com/powertac/powertac-server/issues/#issue/72): Timeslot start and end times are incorrect. Assigned to Carsten Block
-* [Ticket #73](https://github.com/powertac/powertac-server/issues/#issue/73): Implement Tariff Subscription. Assigned to Carsten Block
-* [Ticket #12](https://github.com/powertac/powertac-server/issues/#issue/12): Update variable tariffs.
+* [Ticket #72](https://github.com/powertac/powertac-server/issues/#issue/72): Timeslot start and end times are incorrect. Assigned to Carsten Block.
+* [Ticket #73](https://github.com/powertac/powertac-server/issues/#issue/73): Implement Tariff Subscription. Assigned to Carsten Block.
+* [Ticket #12](https://github.com/powertac/powertac-server/issues/#issue/12): Update variable tariffs. Assigned to John Collins.
 
 **Features:**
 
-* [Ticket #71](https://github.com/powertac/powertac-server/issues/#issue/75): _Design and implement simulation clock_. Assigned to Carsten Block
+* [Ticket #71](https://github.com/powertac/powertac-server/issues/#issue/71): _Design and implement simulation clock_. Assigned to John Collins.
 * [Ticket #7](https://github.com/powertac/powertac-server/issues/#issue/7): Create new competition locally on a simulation server
 * [Ticket #6](https://github.com/powertac/powertac-server/issues/#issue/6): Publish initial competition information to brokers
 * [Ticket #78](https://github.com/powertac/powertac-server/issues/#issue/78): Schedule & execute competitions sequentially
