@@ -10,7 +10,7 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 
 **Bugs:**
 
-* [Ticket #57](https://github.com/powertac/powertac-server/issues#issue/57): _Tariff implementation does not match design_. Assigned to John Collins. Implement and test new Tariff representation, including builder and examiner. Replace/update existing commands that deal with Tariffs.
+* <strike>[Ticket #57](https://github.com/powertac/powertac-server/issues#issue/57): _Tariff implementation does not match design_. Assigned to John Collins. Implement and test new Tariff representation, including builder and examiner. Replace/update existing commands that deal with Tariffs.</strike>
 * [Ticket #77](https://github.com/powertac/powertac-server/issues/#issue/77): XML marshalling / unmarshalling of dates. Assigned to Carsten Block.
 * <strike>[Ticket #75](https://github.com/powertac/powertac-server/issues/#issue/75): _TransactionLog validator requires buyer/seller property in case of trade_. Assigned to Daniel Schnurr / Carsten Block.</strike>
 
