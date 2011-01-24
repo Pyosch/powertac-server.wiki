@@ -40,6 +40,7 @@ tbd
 
 ***
 ## Version 1.0 (14 February 2011)
+At least one demo broker is implemented and ready to use. Publicly available competition server is running and allows incoming connections from participants to test their brokers. First draft of game specification is written.
 
 ### Server
 
