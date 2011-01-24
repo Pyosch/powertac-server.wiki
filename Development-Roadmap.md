@@ -19,6 +19,7 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 * [Ticket #72](https://github.com/powertac/powertac-server/issues/#issue/72): Timeslot start and end times are incorrect. Assigned to Carsten Block.
 * [Ticket #73](https://github.com/powertac/powertac-server/issues/#issue/73): Implement Tariff Subscription. Assigned to Carsten Block.
 * [Ticket #12](https://github.com/powertac/powertac-server/issues/#issue/12): Update variable tariffs. Assigned to John Collins.
+* <strike>[Ticket #84](https://github.com/powertac/powertac-server/issues/closed#issue/84): Change basic time representation from LocalDateTime to Instant. Assigned to John Collins.</strike>
 
 **Features:**
 
