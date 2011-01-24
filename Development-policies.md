@@ -7,7 +7,7 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
 
 ```java
 /*
- * Copyright 2009-$today.year the original author or authors.
+ * Copyright (c) <current-year>, <original author or authors>.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -22,6 +22,8 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
  * limitations under the License.
  */
 ```
+
+**NOTE:** This may not be correct for work done under grant sponsorship in the U.S. because of University copyright policies. Please check to make sure you can claim copyright personally; otherwise you will need to claim copyright for your institution instead of yourself.
 
 In IntelliJ Idea, go to Settings > Copyright > Copyright Profiles and create a new profile with the copyright text that is **not** wrapped into a Java comment. In Settings > Copyright add a new entry with the scope *All* and save. This will automatically add the copyright information to files you create or are working on.
 
