@@ -23,7 +23,7 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 
 **Features:**
 
-* [Ticket #71](https://github.com/powertac/powertac-server/issues/#issue/71): _Design and implement simulation clock_. Assigned to John Collins.
+* <strike>[Ticket #71](https://github.com/powertac/powertac-server/issues/#issue/71): _Design and implement simulation clock_. Assigned to John Collins.</strike>
 * [Ticket #7](https://github.com/powertac/powertac-server/issues/#issue/7): Create new competition locally on a simulation server
 * [Ticket #6](https://github.com/powertac/powertac-server/issues/#issue/6): Publish initial competition information to brokers
 * [Ticket #78](https://github.com/powertac/powertac-server/issues/#issue/78): Schedule & execute competitions sequentially
