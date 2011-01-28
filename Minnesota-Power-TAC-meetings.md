@@ -1,5 +1,13 @@
 ## Spring semester 2011
 
+#### 28 January 2011, Keller 4-204C
+_Agenda_:
+
+* Update on local and overall development status
+* Review DevelopmentRoadmap and add commitments from the Minnesota group
+* Discuss conceptual and technical issues that impede progress
+* Discuss Tariff status, complexity of building and evaluating Tariffs
+
 #### 21 January 2011, Keller 4-204C
 _Agenda_:
 
