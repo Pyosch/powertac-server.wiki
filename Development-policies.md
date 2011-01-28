@@ -7,7 +7,7 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
 
 ```java
 /*
- * Copyright (c) <current-year>, <original author or authors>.
+ * Copyright (c) <current-year> by the original author or authors.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
