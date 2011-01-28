@@ -5,7 +5,7 @@ When you schedule a meeting, the process is to first create a page to post the a
 ##Power TAC telcos
 * [[3 December 2010]], telco with Carsten, John, Prashant, David, Daniel, Alex and Chris
 
-##[[Minnesota PowerTAC meetings|Minnesota PowerTAC meetings]]
+##[[Minnesota PowerTAC meetings|Minnesota PowerTAC Meetings]]
 
 Agendas and minutes for meetings of the Minnesota group.
 
