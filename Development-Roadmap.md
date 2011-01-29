@@ -45,6 +45,12 @@ At least one demo broker is implemented and ready to use. Publicly available com
 
 ### Server
 
+* [Ticket #89](https://github.com/powertac/powertac-server/issues#issue/89): Default Tariff functionality. Assigned to Chris Flath.
+* [Ticket #79](https://github.com/powertac/powertac-server/issues/#issue/79): Clarify and implement tariff-builder. Assigned to John Collins.
+* [Ticket #85](https://github.com/powertac/powertac-server/issues#issue/85): Update copyright notice headers on all finished code. Assigned to David Dauer, but everyone should do the modules they are working on.
+* [Ticket #88](https://github.com/powertac/powertac-server/issues#issue/88): Tariff validation should check whether there are gaps in the weekly timeline. Assigned to John Collins
+* [Ticket #14](https://github.com/powertac/powertac-server/issues#issue/14): Publishing tariffs. This ticket needs a much more detailed description. Unassigned.
+
 ### Broker demo/platform
 
 ### Specification and other written assets
