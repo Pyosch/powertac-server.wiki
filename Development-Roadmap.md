@@ -35,6 +35,7 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 
 **PDA-Auctioneer-Plugin:**
 
+* Update dependency on powertac-common to version that implements corrected TransactionLog validation.
 * <strike>The pda plugin provides interfaces for the creation, deletion and update of incoming shout command objects. Assigned to Daniel Schnurr.</strike>
 * <strike>[Ticket #45](https://github.com/powertac/powertac-server/issues#issue/45): Implement a matching algorithm that can be triggered by the server in order to clear the market. Assigned to Daniel Schnurr.</strike>
 * <strike>[Ticket #46](https://github.com/powertac/powertac-server/issues#issue/46): Provide order settlement (creation of cash and positionUpdate commands) according to the market clearing. Assigned to Daniel Schnurr.</strike>
