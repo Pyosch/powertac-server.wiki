@@ -28,7 +28,7 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 * [Ticket #6](https://github.com/powertac/powertac-server/issues/#issue/6): Publish initial competition information to brokers
 * [Ticket #78](https://github.com/powertac/powertac-server/issues/#issue/78): Schedule & execute competitions sequentially
 * [Ticket #79](https://github.com/powertac/powertac-server/issues/#issue/79): Clarify and implement tariff-builder. Assigned to John Collins.
-* [Ticket #80](https://github.com/powertac/powertac-server/issues/#issue/80): Create tariff-examiner to ease the problem of billing against tariffs. Assigned to John Collins.
+* <strike>[Ticket #80](https://github.com/powertac/powertac-server/issues/#issue/80): Create tariff-examiner to ease the problem of billing against tariffs. Assigned to John Collins.</strike>
 * [Ticket #81](https://github.com/powertac/powertac-server/issues/#issue/81): Create minimal tax authority plugin. Assigned to Carsten Block.
 * [Ticket #82](https://github.com/powertac/powertac-server/issues/#issue/82): Create a minimal distribution utility plugin. Assigned to Carsten Block.
 * [Ticket #83](https://github.com/powertac/powertac-server/issues/#issue/83): Migrate all command objects to become domain objects. Assigned to Carsten Block.
