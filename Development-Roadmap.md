@@ -33,6 +33,13 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 * [Ticket #82](https://github.com/powertac/powertac-server/issues/#issue/82): Create a minimal distribution utility plugin. Assigned to Carsten Block.
 * [Ticket #83](https://github.com/powertac/powertac-server/issues/#issue/83): Migrate all command objects to become domain objects. Assigned to Carsten Block.
 
+**PDA-Auctioneer-Plugin:**
+
+* <strike>The pda plugin provides interfaces for the creation, deletion and update of incoming shout command objects. Assigned to Daniel Schnurr.</strike>
+* <strike>[Ticket #45](https://github.com/powertac/powertac-server/issues#issue/45): Implement a matching algorithm that can be triggered by the server in order to clear the market. Assigned to Daniel Schnurr.</strike>
+* <strike>[Ticket #46](https://github.com/powertac/powertac-server/issues#issue/46): Provide order settlement (creation of cash and positionUpdate commands) according to the market clearing. Assigned to Daniel Schnurr.</strike>
+* <strike>[Ticket #74](https://github.com/powertac/powertac-server/issues#issue/74)Implement creation and update methods for TransactionLog and Orderbook objects in order to inform brokers about the current market status. Assigned to Daniel Schnurr.</strike>
+
 ### Broker demo/platform
 tbd 
 
@@ -50,6 +57,10 @@ At least one demo broker is implemented and ready to use. Publicly available com
 * [Ticket #85](https://github.com/powertac/powertac-server/issues#issue/85): Update copyright notice headers on all finished code. Assigned to David Dauer, but everyone should do the modules they are working on.
 * [Ticket #88](https://github.com/powertac/powertac-server/issues#issue/88): Tariff validation should check whether there are gaps in the weekly timeline. Assigned to John Collins
 * [Ticket #14](https://github.com/powertac/powertac-server/issues#issue/14): Publishing tariffs. This ticket needs a much more detailed description. Unassigned.
+
+**PDA-Auctioneer-Plugin:**
+
+* Assure testing of matching logic for more complex scenarios.
 
 ### Broker demo/platform
 
