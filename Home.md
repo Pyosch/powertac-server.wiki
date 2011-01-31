@@ -14,6 +14,7 @@ This space is for discussing and communicating design and implementation details
 * **Issues**: Please use the github issue tracker for each specific repository.
 * **Discussions**: Please subscribe to the developers mailing list at [[http://power-tac-developers.975333.n3.nabble.com/]].
 * **Papers**: Can be found at [[http://www.powertac.org]].
+* **Javadoc**: Someone please link in the generated javadocs for all components.
 
 ## [[Getting Started]]
 Find out how to set up a development environment and hook up to the various tools that we use to share and coordinate our work.
