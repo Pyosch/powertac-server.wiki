@@ -5,7 +5,8 @@ For whatever reason, a Broker decides to offer a new Tariff:
 1. Broker, using the org.powertac.common.TariffBuilder service (in the Broker process), creates a new Tariff instance, along with the associated Rates. 
 1. For any Rates that are not fixed, HourlyCharge instances must be included into the future at least as far as the notification interval.
 1. Broker sends serialized Tariff (the serialization process should suck in the Rates and HourlyCharge instances, but somehow we need to make sure it serializes the Broker's ID and not the Broker itself.
-1. Incoming Tariffs are routed to the Accounting service, which creates a TariffExaminer to wrap the Tariff and track its activity (publication date and realized price, for example), and stores both in the database. Does it do anything else with them?
+1. Incoming Tariffs are routed to the Accounting service, which creates a TariffExaminer to wrap the Tariff and track its activity (publication date and realized price, for example), and stores both in the database.
+1. If the new Tariff contains a list of existing Tariffs that are to be superseded, those Tariffs must be updated with the supersededBy field.
 1. Somehow, the Broker issuing the Tariff is charged a fee for publication of the new Tariff. Presumably this is done by Accounting.
 1. New Tariffs are published to all Brokers, by the Accounting Service.
 1. Every 6 hours (sim time), Customers look at the available Tariffs and may decide to switch subscriptions. Note that each Customer (or each individual in a population model) must always have a subscription to some Tariff. This activity can be triggered by posting periodic actions on the TimeService queue, and does not require interaction with the Accounting Service.
