@@ -19,9 +19,9 @@ This structure allows a number of features within a simple, compact object graph
 * early withdrawal penalties;
 * variable rates with minimum and maximum values, estimated mean values, and notice intervals.
 
-Implementation of this model is being done under [[Ticket #57|https://github.com/powertac/powertac-server/issues#issue/57]].
+This model is implemented in the powertac-common plugin, along with a TariffExaminer that remaps the Rates of a Tariff into a 2-D array, indexed by usage tier and hour, and a TariffSubscription that represents an association between a Customer model and a Tariff.
 
-Note that not all of these features need to be implemented immediately. The major feature of the full ontology that is not represented here is the ability to write tariffs that bundle multiple power-types, such as household consumption and electric-vehicle charging. Such bundling is certainly practiced in the real world, but for the time being, the complexity of evaluating bundled tariffs is avoided.
+Note that not all of the features in the ontology need to be implemented immediately. The major feature of the full ontology that is not represented here is the ability to write tariffs that bundle multiple power-types, such as household consumption and electric-vehicle charging. Such bundling is certainly practiced in the real world, but for the time being, the complexity of evaluating bundled tariffs is avoided.
 
 On the other hand, bundling of tariff instances within the scope of a negotiated agreement seems reasonable and easily represented with minor modifications.
 
@@ -31,7 +31,7 @@ Chris Flath has posted [[a nice summary of our discussion of 3 December 2010|htt
 Some clarifications and refinements arising from an ongoing exchange among John, Prashant, and Chris:
 
 * The "supersedes" association would probably be implemented with a brokerId/tariffId pair. It might make more sense to define a composite TariffId type that encapsulates the Broker ID and a tariff ID that is unique for each broker. 
-* The noticeInterval field in the variable rate is the minimum delay between a broker announcing a price change and the price change taking effect. So a noticeInterval of 2 hours would give customers a 2-hour notice of a price change.
+* The noticeInterval field in the variable rate is the delay between a broker announcing a price change and the price change taking effect. So a noticeInterval of 2 hours would give customers a 2-hour notice of a price change. A variable Rate, then, would always show the current price as well as the announced prices for the next two hours. Note that this scheme allows the broker to issue exactly one price update for each of its outstanding variable Rates, contained in its offered Tariffs.
 * This model does not contain information about the source of power (wind vs. coal). If we want customers to express preferences over power source or perhaps carbon content, then we could add an additional field in the Tariff, a number between 0 and 1. We could label it "minimum renewable content" or "maximum carbon emission per kwh" or something like that. 
 * This structure does not allow a feature found in some of the British examples: "Sign-up for a 6-month contract and you get the first month free," or "get 30% off for the first two months" or some other time limited rate specification." Such conditions could be modeled with another kind of rate with an attached time interval, representing a discount applied to the "regular" rate, but the bookkeeping would be nasty if the early-withdrawal penalty involves refunding the discount, possibly pro-rated. It's unclear that this feature has research value, or whether anyone wants to build a customer model that could reason about such terms.
 
