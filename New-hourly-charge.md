@@ -1,0 +1,8 @@
+[_up_](Scenarios)
+
+1. Broker creates a new HourlyCharge instance for a variable Rate r on some Tariff t.
+1. Broker sends new HourlyCharge to the server
+1. Accounting service receives message, looks up Tariff t, and passes message content to t.addHourlyCharge() method.
+1. Tariff inspects HourlyCharge to extract Rate ID, looks up Rate, passes HourlyCharge instance to r.addHourlyCharge().
+
+Open question: Do HourlyCharge notifications get sent to all the Brokers? As individual messages, or bundled?
