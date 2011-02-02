@@ -4,3 +4,6 @@ This page is an index to a set of usage/operational scenarios that should help u
 
 ## [Publish Tariff](Publish-Tariff)
 A broker can publish a new Tariff at any time.
+
+## [Expire Tariff](Expire-Tariff)
+A broker can change the expiration date of an existing Tariff. If the specified date is no later than the current sim time, then no further subscriptions will be allowed, but existing subscriptions will remain valid.
