@@ -1,5 +1,11 @@
 ## Spring semester 2011
 
+#### 4 February 2011, Keller 4-204C
+_Agenda_:
+* Review current open issues and update the [Development Roadmap](Development-Roadmap) with our commitments.
+* Develop responses to some of the recent issues raised in the developer mailing list
+* Develop scenario descriptions for interactions with weather module.
+
 #### 28 January 2011, Keller 4-204C
 _Agenda_:
 
