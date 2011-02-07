@@ -39,7 +39,11 @@ the Accounting Service) which then executes the required transaction. The
 transport of the command object as well as the dissemination of the results
 are transparently handled by the server PowerTAC server (and not by the plugins themselves!). 
 
-Note: Each plugin should use its own Java package name in order to avoid class name conflicts between plugins                                                   
+Note: Each plugin should use its own Java package name in order to avoid class name conflicts between plugins
+
+<strong>Alternative viewpoint:</strong> [JEC](https://github.com/jecollins) The requirement to create command objects and pass them around through JMS is a holdover from an earlier architectural idea. Better to simply call a method on the type that owns the table. This will work if each plugin implements a facade interface provided in powertac-common.
+
+However, this still does not solve the database contention problem, because it does not address issues of sessions and concurrency. Write contention is only eliminated if we can guarantee that the code in a given plugin is only ever executed within a single thread. It is not clear how to manage this, or even if it's a good idea.
 
 ## Defined PowerTAC roles, table ownerships, and Java package name
 * **Accounting Service (As)**
