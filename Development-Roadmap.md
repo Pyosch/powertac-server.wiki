@@ -17,7 +17,7 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 **Architecture:**
 
 * [Ticket #72](https://github.com/powertac/powertac-server/issues/#issue/72): Timeslot start and end times are incorrect. Assigned to Carsten Block.
-* [Ticket #73](https://github.com/powertac/powertac-server/issues/#issue/73): Implement Tariff Subscription. Assigned to Carsten Block.
+* <strike>[Ticket #73](https://github.com/powertac/powertac-server/issues/#issue/73): Implement Tariff Subscription. Assigned to Carsten Block/John Collins.</strike>
 * [Ticket #12](https://github.com/powertac/powertac-server/issues/#issue/12): Update variable tariffs. Assigned to John Collins.
 * <strike>[Ticket #84](https://github.com/powertac/powertac-server/issues/closed#issue/84): Change basic time representation from LocalDateTime to Instant. Assigned to John Collins.</strike>
 
@@ -53,6 +53,7 @@ At least one demo broker is implemented and ready to use. Publicly available com
 
 ### Server
 
+* [Ticket #73](https://github.com/powertac/powertac-server/issues/#issue/73): Implement Tariff Subscription. Assigned to John Collins.
 * [Ticket #89](https://github.com/powertac/powertac-server/issues#issue/89): Default Tariff functionality. Assigned to Chris Flath.
 * [Ticket #79](https://github.com/powertac/powertac-server/issues/#issue/79): Clarify and implement tariff-builder. Assigned to John Collins.
 * [Ticket #85](https://github.com/powertac/powertac-server/issues#issue/85): Update copyright notice headers on all finished code. Assigned to David Dauer, but everyone should do the modules they are working on.
