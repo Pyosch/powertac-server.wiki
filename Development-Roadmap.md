@@ -47,6 +47,10 @@ tbd
 ### Specification and other written assets
 tbd
 
+#### Not closed:
+
+On 6 Feb, the following tickets were not closed or otherwise cleared: 6, 7, 72, 77, 78, 81, 82, 83.
+
 ***
 ## Version 0.10 (14 February 2011)
 At least one demo broker is implemented and ready to use. Publicly available competition server is running and allows incoming connections from participants to test their brokers. First draft of game specification is written.
