@@ -2,9 +2,9 @@
 
 For whatever reason, a Broker decides to offer a new Tariff:
 
-1. Broker, using the org.powertac.common.TariffBuilder service (in the Broker process), creates a new TariffSpecification instance, along with the associated Rates. 
+1. Broker creates a new TariffSpecification instance, along with the associated Rates. 
 1. For any Rates that are not fixed, HourlyCharge instances must be included into the future at least as far as the notification interval.
-1. Broker sends serialized TariffSpecification (the serialization process should suck in the Rates and HourlyCharge instances, along with the Broker's ID.
+1. Broker sends serialized TariffSpecification (the serialization process should suck in the Rates and HourlyCharge instances, along with the Broker's ID) to server.
 1. Incoming TariffSpecifications are routed to the Accounting service, which creates a Tariff to wrap the TariffSpecification and track its activity (publication date and realized price, for example), and stores both in the database.
 1. If the new Tariff contains a list of existing Tariffs that are to be superseded, those Tariffs must be updated with the supersededBy field.
 1. Somehow, the Broker issuing the Tariff is charged a fee for publication of the new Tariff. Presumably this is done by Accounting.
