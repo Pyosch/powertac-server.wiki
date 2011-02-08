@@ -4,15 +4,6 @@ This is a place for team members to identify themselves and describe what they a
 
 Each entry should give name, location, role, and tasks they have committed to. Please sort by last name.
 
-### Carsten Block
-* Location: Karlsruhe, Germany (KIT)
-* Roles: Co-founder of the project, with John Collins and Wolf Ketter.
-* Responsibilities:
-  * Overall architecture (with help from many others)
-  * Technical architecture and lead development of Power TAC Server 
-  * Project management (with Chris, John, and Wolf)
-  * Co-Leader of the Karlsruhe Power TAC group with Chris Flath
-
 ### Antonios Chrysopoulos
 * Location: Thessaloniki, Greece at Aristotle University of Thessaloniki (AUTH)
 * Roles: PhD Candidate in Electrical & Computer Engineering Faculty of Aristotle University of Thessaloniki (AUTH).Part of the implementation team.
@@ -131,3 +122,9 @@ Each entry should give name, location, role, and tasks they have committed to. P
   * Implementation of the household simulation agents.
   * Implementation of the consumers simulation agents.
 
+# Alumnis
+### Carsten Block
+* Location: Freiburg, Germany
+* Roles: Co-founder of the project, with John Collins and Wolf Ketter.
+* Responsibilities:
+  * Committer
