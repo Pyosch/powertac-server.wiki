@@ -11,12 +11,12 @@ Server is feature complete to the outside world correctly accepting / rejecting 
 **Bugs:**
 
 * <strike>[Ticket #57](https://github.com/powertac/powertac-server/issues#issue/57): _Tariff implementation does not match design_. Assigned to John Collins. Implement and test new Tariff representation, including builder and examiner. Replace/update existing commands that deal with Tariffs.</strike>
-* [Ticket #77](https://github.com/powertac/powertac-server/issues/#issue/77): XML marshalling / unmarshalling of dates. Assigned to Carsten Block.
+* <strike>[Ticket #77](https://github.com/powertac/powertac-server/issues/#issue/77): XML marshalling / unmarshalling of dates. Assigned to Carsten Block.</strike>
 * <strike>[Ticket #75](https://github.com/powertac/powertac-server/issues/#issue/75): _TransactionLog validator requires buyer/seller property in case of trade_. Assigned to Daniel Schnurr / Carsten Block.</strike>
 
 **Architecture:**
 
-* [Ticket #72](https://github.com/powertac/powertac-server/issues/#issue/72): Timeslot start and end times are incorrect. Assigned to Carsten Block.
+* <strike>[Ticket #72](https://github.com/powertac/powertac-server/issues/#issue/72): Timeslot start and end times are incorrect. Assigned to Carsten Block.</strike>
 * <strike>[Ticket #73](https://github.com/powertac/powertac-server/issues/#issue/73): Implement Tariff Subscription. Assigned to Carsten Block/John Collins.</strike>
 * <strike>[Ticket #12](https://github.com/powertac/powertac-server/issues/#issue/12): Update variable tariffs. Assigned to John Collins.</strike> (reassigned to Ribeiro, deferred to 0.10)
 * <strike>[Ticket #84](https://github.com/powertac/powertac-server/issues/closed#issue/84): Change basic time representation from LocalDateTime to Instant. Assigned to John Collins.</strike>
@@ -57,13 +57,13 @@ At least one demo broker is implemented and ready to use. Publicly available com
 
 ### Process
 
-* [Ticket #90](https://github.com/powertac/powertac-server/issues#issue/90): Generate and link javadoc for all components in daily build.
+* [Ticket #90](https://github.com/powertac/powertac-server/issues#issue/90): Generate and link javadoc for all components in daily build. This is turning out to be much more difficult than anticipated.
 
 ### Server
 
-* [Ticket #93](https://github.com/powertac/powertac-server/issues#issue/93): Resolve naming conflict between Customer interface and Customer domain type in powertac-common.
-* [Ticket #95](https://github.com/powertac/powertac-server/issues#issue/95): Add descriptive javadoc headers to all undocumented code modules.
-* [Ticket #96](https://github.com/powertac/powertac-server/issues#issue/96): Uses of LocalDate, LocalDateTime, needs to be changed to Date and DateTime in the UTC timezone.
+* <strike>[Ticket #93](https://github.com/powertac/powertac-server/issues#issue/93): Resolve naming conflict between Customer interface and Customer domain type in powertac-common.</strike>
+* <strike>[Ticket #95](https://github.com/powertac/powertac-server/issues#issue/95): Add descriptive javadoc headers to all undocumented code modules.</strike>
+* <strike>[Ticket #96](https://github.com/powertac/powertac-server/issues#issue/96): Uses of LocalDate, LocalDateTime, needs to be changed to Date and DateTime in the UTC timezone.</strike>
 * [Ticket #92](https://github.com/powertac/powertac-server/issues#issue/92): Use Competition references consistently. Assigned to John Collins.
 * [Ticket #94](https://github.com/powertac/powertac-server/issues#issue/94): Customer Tariff processing. Assigned to Dauer.
 * [Ticket #73](https://github.com/powertac/powertac-server/issues#issue/73): Implement Tariff Subscription. Assigned to John Collins.
@@ -71,7 +71,7 @@ At least one demo broker is implemented and ready to use. Publicly available com
 * [Ticket #16](https://github.com/powertac/powertac-server/issues#issue/16): Default Broker implementation. Tentatively assigned to Chris Flath.
 * [Ticket #89](https://github.com/powertac/powertac-server/issues#issue/89): Default Tariff functionality, depends on #16. Assigned to Chris Flath.
 * [Ticket #91](https://github.com/powertac/powertac-server/issues#issue/91): Testing PDA-Auctioneer. Assigned to Dauer.
-* [Ticket #79](https://github.com/powertac/powertac-server/issues/#issue/79): Clarify and implement tariff-builder. Assigned to John Collins.
+* <strike>[Ticket #79](https://github.com/powertac/powertac-server/issues/#issue/79): Clarify and implement tariff-builder. Assigned to John Collins.</strike> - deferred indefinitely
 * [Ticket #85](https://github.com/powertac/powertac-server/issues#issue/85): Update copyright notice headers on all finished code. Assigned to David Dauer, but everyone should do the modules they are working on.
 * [Ticket #88](https://github.com/powertac/powertac-server/issues#issue/88): Tariff validation should check whether there are gaps in the weekly timeline. Assigned to John Collins
 * [Ticket #14](https://github.com/powertac/powertac-server/issues#issue/14): Publishing tariffs. This ticket needs a much more detailed description. Unassigned.
