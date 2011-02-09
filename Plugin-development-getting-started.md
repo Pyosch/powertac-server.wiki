@@ -11,7 +11,7 @@ The PowerTAC server is made up of separate modules. In the next few sections we 
        
 ### Step1: Create a new, empty grails plugin 
 
-```csh
+```sh
   cd /plugin/home/folder
   grails create-plugin powertac-physical-environment
   cd powertac-physical-environment
@@ -20,11 +20,11 @@ The PowerTAC server is made up of separate modules. In the next few sections we 
 ### Step2: Define basic plugin description and dependencies 
 In the file `PowertacPhysicalEnvironmentGrailsPlugin.groovy` add your name, the plugin title and a short description.
 
-Add a plugin dependency for the powertac-common plugin (as of writing of this guide, the latest version of the powertac-common plugin was <strike>0.2.3</strike> 0.3). Note: You have to use CamelCase Notation for the plugin name (i.e. powertacCommon instead of powertac-common otherwise automatic plugin resolution fails). The powertac-common module defines the common database layout as well as helper methods and all plugin interface definitions.         
+Add a plugin dependency for the powertac-common plugin (as of writing of this guide, the latest version of the powertac-common plugin was <strike>0.2.3</strike> 0.9). Note: You have to use CamelCase Notation for the plugin name (i.e. powertacCommon instead of powertac-common otherwise automatic plugin resolution fails). The powertac-common module defines the common database layout as well as helper methods and all plugin interface definitions.         
 
-`def dependsOn = ['powertacCommon': '0.2.3']`
+`def dependsOn = ['powertacCommon': '0.9 > *']`
 
-Note: You can also defined the dependency as `0.2.3 > *` which means "version 0.2.3 or greater of the plugin" but for the time being we recommend to define a specific version of powertac-common as there still might be breaking changes between versions until the plugin reaches 1.0 version status. 
+Note: The above notation says to use powertacCommon 0.9 or later. Once development has stabilized, or if you want to temporarily stick with a particular version, it may make sense to define the dependency as `0.9` which means "only version 0.9."  
                             
 The resulting file should look like this:
 [[/screenshots/screenshot1.jpg]]
@@ -34,18 +34,26 @@ Add a [[.gitignore file|https://github.com/powertac/powertac-server/blob/master/
                           
 ### Step 4: Adjust the plugin build configuration
 Open the file `grails-app\conf\BuildConfig.groovy`
-                             
+
+If you want to depend on local versions of other plugins, rather than a version that was packaged and distributed from the central repository, add lines like 
+
+`grails.plugin.location.PowertacCommon = "../powertac-common"`
+
+`grails.plugin.location.PowertacServerInterface = "../powertac-server-interface"`
+
+near the top of BuildConfig.groovy, above the clause grails.project.dependency.resolution.
+
 Add the PowerTAC central plugin repositories to the dependency resolution section of the file:
 
 `mavenRepo "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-release-local/"`
 
 `mavenRepo "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/libs-release-local/"` 
 
-The result should look like this (note: ask the PowerTAC admins for login credentials if you want to use remote deploy feature):
+The result should look like something like this (old screenshot) (note: ask the PowerTAC admins for login credentials if you want to use remote deploy feature):
 [[/screenshots/screenshot2.jpg]]    
 
 ### Step 5: Locally install plugins and check configuration
-Locally install powertac-common plugin: 
+If you want to download your plugin dependencies rather than depending on plugins in your development environment, then you need to install powertac-common and powertac-server-interface plugins: 
 
 `grails install-plugin powertac-common`
 
@@ -69,7 +77,7 @@ Open the new created file at
 
 Make this class implement the interface `org.powertac.common.interfaces.PhysicalEnvironment` which is provided by the powertac-common plugin and create method stubs for all methods defined in the interface (your favorite IDE will probably do that automatically for you). 
 
-The result should look like this:
+The result should look like this (old screenshot):
 
 [[/screenshots/screenshot3.jpg]]                
                
