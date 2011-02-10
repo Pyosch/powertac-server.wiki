@@ -1,0 +1,23 @@
+[_up_](Scenarios)<br/>
+Once all Customer have run their models and reported results, there should be a report (a MeterReading instance) for each TariffSubscription. At this point, the Accounting Service has to take the following actions, in sequence:
+
+## Compute overall balance
+This is done by adding up all the Broker positions in the wholesale market for the current timeslot, and subtracting the total net consumption represented by the set of MeterReading instances for the current timeslot.
+
+## Run the Balancing Market
+The balancing market must satisfy three goals:
+
+1. The total net power consumption must sum to zero once the market is settled.
+1. Every broker that has a surplus (has a net positive balance) must either have controllable production resources reduced, or must be paid for it surplus at a rate determined by the market settlement process.
+1. Every broker that has a deficit (a net negative balance) must either have controllable loads reduced, or must pay for the additional power needed.
+
+The Balancing Market must be a separate plugin component, because a goal of the project is to test alternative market mechanisms. The result of running the market is a set of financial transactions against the individual Brokers, and a set of balancing actions against individual TariffSubscriptions.
+
+## Run bank transactions
+There are two types of transactions that must be run:
+
+1. For each Broker, there is the financial outcome of the Balancing market for the current timeslot.
+1. For each TariffSubscription, there is the original MeterReading, possibly modified by a balancing action resulting from the Balancing market. This information should be accessible through the TariffSubscription.
+
+## Notify brokers
+Brokers must receive their MeterReadings, Balancing actions, Balancing transactions, and Tariff transactions.
