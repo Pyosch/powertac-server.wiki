@@ -24,7 +24,7 @@ Brokers with variable-rate Tariffs need to publish an HourlyCharge for each time
 ### [Switch subscription](Switch-Subscription)
 A customer can switch some number of its individuals from one Tariff to another. This action may, of course, lead to early-withdrawal penalties and subscription bonuses, an empty subscription (which can presumably be discarded), and a tariff with no remaining subscriptions.
 
-### [Beginning of timeslot](Customer-new-timeslot)
+### [Beginning of timeslot](Customer-start-of-timeslot)
 At the beginning of each timeslot, each Customer model must retrieve data, run its models, and report results.
 
 ## Scenarios initiated by the Accounting Service
