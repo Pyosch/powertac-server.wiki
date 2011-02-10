@@ -13,6 +13,9 @@ This page is an index to a set of usage/operational scenarios that should help u
 ### [Gather and execute daily financial transactions](Daily-Financial-Transactions)
 Customers who consume power must be billed, and Brokers credited, and Customers who produce power must be paid, and Brokers debited, according to their Tariff agreements.
 
+### [Completion of customer modeling actions](AS-new-timeslot)
+During each timeslot, after Customer models have run their models to determine consumption and production, the Accounting Service must settle the balancing market, run bank transactions, and notify brokers of the results.
+
 ## Scenarios initiated by a Broker
 
 ### [Publish Tariff](Publish-Tariff)
@@ -28,3 +31,6 @@ Brokers with variable-rate Tariffs need to publish an HourlyCharge for each time
 
 ### [Switch subscription](Switch-Subscription)
 A customer can switch some number of its individuals from one Tariff to another. This action may, of course, lead to early-withdrawal penalties and subscription bonuses, an empty subscription (which can presumably be discarded), and a tariff with no remaining subscriptions.
+
+### [Beginning of timeslot](Customer-new-timeslot)
+At the beginning of each timeslot, each Customer model must retrieve data, run its models, and report results.
