@@ -32,5 +32,5 @@ At the beginning of each timeslot, each Customer model must retrieve data, run i
 ### [Gather and execute daily financial transactions](Daily-Financial-Transactions)
 Customers who consume power must be billed, and Brokers credited, and Customers who produce power must be paid, and Brokers debited, according to their Tariff agreements.
 
-### [Completion of customer modeling actions](AS-new-timeslot)
+### [Completion of customer modeling actions](Accounting-start-of-timeslot)
 During each timeslot, after Customer models have run their models to determine consumption and production, the Accounting Service must settle the balancing market, run bank transactions, and notify brokers of the results.
