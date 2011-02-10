@@ -15,4 +15,4 @@ Therefore, before running its model, each Customer model must retrieve
 
 With this data in hand, a Customer model will run its model (the results might vary by TariffSubscription because of different prices and balancing actions) and send the results to the Accounting Service. 
 
-Results for each TariffSubscription are packaged as JMS MeterReading messages, which must record the Tariff, the Customer, and the quantity.
+Results for each TariffSubscription are packaged as JMS MeterReading messages, which must record (at least) the TariffSubscription and the quantity. It is important to record the TariffSubscription rather than the Tariff, because that is the information needed by the Accounting Service to determine whether all reports have been received.
