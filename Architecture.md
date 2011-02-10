@@ -1,4 +1,4 @@
-## [Server structure and communication](Role Concept)
+## [Server structure](Role Concept)
 Core entities of the Power TAC environment and their dependency relationships.
 
 ## [[Server Communication]]
