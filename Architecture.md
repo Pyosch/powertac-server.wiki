@@ -1,8 +1,8 @@
-## [[Role Concept]]
-Core entities of the Power TAC environment
+## [Server structure and communication](Role Concept)
+Core entities of the Power TAC environment and their dependency relationships.
 
 ## [[Server Communication]]
-Inter- and intra-communication of the server is conducted by exchanging command objects between the entities. The posible actions of broker agents are defined by the accessible command objects.
+Communication between the Server and Broker agents is by exchange of "command" instances, packaged as payloads in messages transported via ApacheMQ. 
 
 ## Time management
 The CompetitionController sets up the TimeService to keep simulation time. Other entities can retrieve the current time, or can post actions to be executed at a later time. Several convenience constants are also provided, such as HOUR, DAY, and WEEK. Simulation time is derived from system time by a simple formula, so the parameters can be communicated to brokers, who may then keep their own time. This will keep server and brokers synchronized within milliseconds as long as all platforms are running ntp.
