@@ -8,14 +8,6 @@ This page is an index to a set of usage/operational scenarios that should help u
 
 ### [End of Game](End-of-Game)
 
-## Scenarios initiated by the Accounting Service
-
-### [Gather and execute daily financial transactions](Daily-Financial-Transactions)
-Customers who consume power must be billed, and Brokers credited, and Customers who produce power must be paid, and Brokers debited, according to their Tariff agreements.
-
-### [Completion of customer modeling actions](AS-new-timeslot)
-During each timeslot, after Customer models have run their models to determine consumption and production, the Accounting Service must settle the balancing market, run bank transactions, and notify brokers of the results.
-
 ## Scenarios initiated by a Broker
 
 ### [Publish Tariff](Publish-Tariff)
@@ -34,3 +26,11 @@ A customer can switch some number of its individuals from one Tariff to another.
 
 ### [Beginning of timeslot](Customer-new-timeslot)
 At the beginning of each timeslot, each Customer model must retrieve data, run its models, and report results.
+
+## Scenarios initiated by the Accounting Service
+
+### [Gather and execute daily financial transactions](Daily-Financial-Transactions)
+Customers who consume power must be billed, and Brokers credited, and Customers who produce power must be paid, and Brokers debited, according to their Tariff agreements.
+
+### [Completion of customer modeling actions](AS-new-timeslot)
+During each timeslot, after Customer models have run their models to determine consumption and production, the Accounting Service must settle the balancing market, run bank transactions, and notify brokers of the results.
