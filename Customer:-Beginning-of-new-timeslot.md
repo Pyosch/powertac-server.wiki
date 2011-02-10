@@ -1,0 +1,17 @@
+The primary task of each customer model is to run its simulation model once per timeslot, generating power consumption and production quantities.
+
+## Gather inputs
+
+1. Prior to the beginning of a timeslot, each Broker will have updated any variable rates in each of its Tariffs that is currently offered or subscribed.
+1. During the previous timeslot, any balancing actions taken by the Accounting Service (reducing interruptible loads, for example) will have been recorded.
+
+Therefore, before running its model, each Customer model must retrieve
+
+1. From each of its TariffSubscriptions, 
+    1. Price data from its variable-rate Tariffs.
+    1. Results of balancing actions taken during the previous timeslot (for example, if a heater load was interrupted during the previous hour, demand during the current hour might increase to make up the lost heat).
+1. Weather data from the Weather Service (current weather is updated every hour, while a 48-hour forecast is updated every 24 hours).
+
+With this data in hand, a Customer model will run its model (the results might vary by TariffSubscription because of different prices and balancing actions) and send the results to the Accounting Service. 
+
+Results for each TariffSubscription are packaged as JMS MeterReading messages, which must record the Tariff, the Customer, and the quantity.
