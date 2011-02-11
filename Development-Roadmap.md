@@ -64,7 +64,7 @@ At least one demo broker is implemented and ready to use. Publicly available com
 * <strike>[Ticket #93](https://github.com/powertac/powertac-server/issues#issue/93): Resolve naming conflict between Customer interface and Customer domain type in powertac-common.</strike>
 * <strike>[Ticket #95](https://github.com/powertac/powertac-server/issues#issue/95): Add descriptive javadoc headers to all undocumented code modules.</strike>
 * <strike>[Ticket #96](https://github.com/powertac/powertac-server/issues#issue/96): Uses of LocalDate, LocalDateTime, needs to be changed to Date and DateTime in the UTC timezone.</strike>
-* [Ticket #92](https://github.com/powertac/powertac-server/issues#issue/92): Use Competition references consistently. Assigned to John Collins.
+* <strike>[Ticket #92](https://github.com/powertac/powertac-server/issues#issue/92): Use Competition references consistently. Assigned to John Collins.</strike> deferred.
 * [Ticket #94](https://github.com/powertac/powertac-server/issues#issue/94): Customer Tariff processing. Assigned to Dauer.
 * [Ticket #73](https://github.com/powertac/powertac-server/issues#issue/73): Implement Tariff Subscription. Assigned to John Collins.
 * [Ticket #12](https://github.com/powertac/powertac-server/issues#issue/12): Update variable tariffs. Assigned to Phillipe Ribeiro.
