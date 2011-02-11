@@ -1,5 +1,13 @@
 ## Spring semester 2011
 
+#### 11 February 2011, Keller 4-204C
+_Agenda_:
+
+* Review progress on [server scenario detailing](Scenarios). Create and assign tickets as appropriate.
+* Develop detailed scenario(s) for operations of the weather module.
+* Review current open issues due for 0.10 and 0.11, make assignments, work out blocking and design issues. This should include #12 (Ribeiro) and the weather-service work #58-68 (Ross, Finneman, Onarheim). 
+* Discuss ideas for balancing market design. We should read and discuss the [Skytte paper](http://www.cs.umn.edu/~jcollins/Skytte99.pdf) for next week.
+
 #### 4 February 2011, Keller 4-204C
 _Agenda_:
 
