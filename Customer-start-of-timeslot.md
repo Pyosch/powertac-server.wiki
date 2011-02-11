@@ -13,6 +13,8 @@ Therefore, before running its model, each Customer model must retrieve
     1. Results of balancing actions taken during the previous timeslot (for example, if a heater load was interrupted during the previous hour, demand during the current hour might increase to make up the lost heat).
 1. Weather data from the Weather Service (current weather is updated every hour, while a 48-hour forecast is updated every 24 hours).
 
-With this data in hand, a Customer model will run its model (the results might vary by TariffSubscription because of different prices and balancing actions) and send the results to the Accounting Service. 
+With this data in hand, a Customer model will run its model (the results might vary by TariffSubscription because of different prices and balancing actions) and call the consumePower and/or producePower methods on the TariffSubscription instances. The Accounting Service will later retrieve the results from the individual TariffSubscription instances.
 
-Results for each TariffSubscription are packaged as JMS MeterReading messages, which must record (at least) the TariffSubscription and the quantity. It is important to record the TariffSubscription rather than the Tariff, because that is the information needed by the Accounting Service to determine whether all reports have been received.
+<strike>Results for each TariffSubscription are packaged as JMS MeterReading messages, which must record (at least) the TariffSubscription and the quantity. It is important to record the TariffSubscription rather than the Tariff, because that is the information needed by the Accounting Service to determine whether all reports have been received.</strike>
+
+Once the Customer has completed updating its TariffSubscriptions, it must create an instance of CustomerTimeslotComplete and post it to the Accounting Service.
