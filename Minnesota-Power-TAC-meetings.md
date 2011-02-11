@@ -3,6 +3,7 @@
 #### 11 February 2011, Keller 4-204C
 _Agenda_:
 
+* Discuss status of Power TAC in the TAC-2011 competition.
 * Review progress on [server scenario detailing](Scenarios). Create and assign tickets as appropriate.
 * Develop detailed scenario(s) for operations of the weather module.
 * Review current open issues due for 0.10 and 0.11, make assignments, work out blocking and design issues. This should include #12 (Ribeiro) and the weather-service work #58-68 (Ross, Finneman, Onarheim). 
