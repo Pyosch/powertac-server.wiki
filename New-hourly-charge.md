@@ -6,4 +6,4 @@
 1. Tariff inspects HourlyCharge to extract Rate ID, looks up Rate, passes HourlyCharge instance to r.addHourlyCharge().
 
 <strong>Assumption:</strong>Customers do not need to be notified of these updates. Instead, we assume they will autonomously inspect the current and future values for variable rates in the process of running their models.<br/>
-<strong>Open question:</strong> Do HourlyCharge notifications get sent to all the Brokers? As individual messages, or bundled?
+<strong>Open question:</strong> Do HourlyCharge notifications get sent to all the Brokers? As individual messages, or bundled? For the moment we assume they are not notified. This is a market-transparency issue that may need to be revisited.
