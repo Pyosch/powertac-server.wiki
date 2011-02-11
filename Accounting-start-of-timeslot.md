@@ -17,7 +17,7 @@ The Balancing Market must be a separate plugin component, because a goal of the 
 There are two types of transactions that must be run:
 
 1. For each Broker, there is the financial outcome of the Balancing market for the current timeslot.
-1. For each TariffSubscription, there is the original MeterReading(s), possibly modified by a balancing action resulting from the Balancing market. Potentially there will also be signup bonus and withdrawal penalties to process. This information should be accessible through the TariffSubscription.
+1. For each TariffSubscription, there is the original MeterReading(s), possibly modified by a balancing action resulting from the Balancing market. In general, there will also be signup bonus and withdrawal penalties to process. This information is accessible through the TariffSubscription.
 
 ## Notify brokers
 Brokers must receive their MeterReadings, Balancing actions, Balancing transactions, and Tariff transactions.
