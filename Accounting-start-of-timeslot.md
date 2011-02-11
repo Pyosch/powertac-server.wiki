@@ -1,5 +1,5 @@
 [_up_](Scenarios)<br/>
-Once all Customer have run their models and reported results, there should be a report (a MeterReading instance) for each TariffSubscription. At this point, the Accounting Service has to take the following actions, in sequence:
+Once a Customer has run its model and sent its CustomerTimeslotComplete message, the AccountingService can query the TariffSubscription instances for that Customer to retrieve the meter reading data, which will be in the form of a MeterReading instance (could there be more than one per TariffSubscription?). Once all the Customers have finished and reported their results, the Accounting Service has to take the following actions, in sequence:
 
 ## Compute overall balance
 This is done by adding up all the Broker positions in the wholesale market for the current timeslot, and subtracting the total net consumption represented by the set of MeterReading instances for the current timeslot.
