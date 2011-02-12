@@ -1,5 +1,5 @@
 [_up_](Scenarios)<br/>
-When a Broker offers a Tariff (by sending a TariffSpecification), it may specify an expiration date. This is the date beyond which no further subscriptions are allowed. Customers are not automatically unsubscribed, however. They may retain their subscriptions as long as they like, unless the Broker wishes to completely withdraw (or "kill") the Tariff. 
+When a Broker offers a Tariff (by sending a TariffSpecification), it may specify an expiration date. This is the date beyond which no further subscriptions are allowed. Customers are not automatically unsubscribed, however. They may retain their subscriptions as long as they like, unless the Broker wishes to completely withdraw (or "revoke") the Tariff. 
 
 A Broker may change the expiration date on an existing Tariff by sending a TariffDoExpireCmd. It may kill a Tariff by sending a TariffDoRevokeCmd.
 
