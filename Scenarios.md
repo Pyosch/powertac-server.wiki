@@ -19,6 +19,9 @@ A broker can change the expiration date of an existing Tariff. The specified dat
 ### [Publish new HourlyCharge for existing Tariff/Rate](New-Hourly-Charge)
 Brokers with variable-rate Tariffs need to publish an HourlyCharge for each timeslot out to the Rate's notification interval, to cover all timeslots during which that Rate applies.
 
+### Place wholesale market order
+Brokers can submit buy / sell orders to the wholesale market.
+
 ## Scenarios initiated by a Customer
 
 ### [Switch subscription](Switch-Subscription)
