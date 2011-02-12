@@ -13,11 +13,8 @@ This page is an index to a set of usage/operational scenarios that should help u
 ### [Publish Tariff](Publish-Tariff)
 A broker can publish a new Tariff at any time.
 
-### [Expire Tariff](Expire-Tariff)
-A broker can change the expiration date of an existing Tariff. The specified date must be no earlier than the current sim time. Once the expiration date arrives, no further subscriptions will be allowed, but existing subscriptions will remain valid.
-
-### [Revoke Tariff](Revoke-tariff)
-A Broker can "yank" an existing tariff from its customers, at which point all existing subscriptions will be forcibly switched to a superseding tariff. If the Broker has not already posted a superseding Tariff, then all its subscriptions will be moved to the Default Tariff. When this is done, the subscription for the superseding Tariff will be marked as "expired" which means customers may switch to a different Tariff without paying an early-withdrawal penalty.
+### [Expire or Revoke Tariff](Expire-Tariff)
+A broker can change the expiration date of an existing Tariff. The specified date must be no earlier than the current sim time. Once the expiration date arrives, no further subscriptions will be allowed, but existing subscriptions will remain valid. A Broker can also completely revoke an existing tariff, at which point all existing subscriptions will be forcibly switched to a superseding tariff. If the Broker has not already posted a superseding Tariff, then all its subscriptions will be moved to the Default Tariff. When this is done, the subscription for the superseding Tariff will be marked as "expired" which means customers may switch to a different Tariff without paying an early-withdrawal penalty.
 
 ### [Publish new HourlyCharge for existing Tariff/Rate](New-Hourly-Charge)
 Brokers with variable-rate Tariffs need to publish an HourlyCharge for each timeslot out to the Rate's notification interval, to cover all timeslots during which that Rate applies.
