@@ -1,3 +1,4 @@
+[_up_](Architecture)<br/>
 #Server Communication
 
 The Power TAC competition is designed as an event driven, competitive simulation. Two kinds of events drive activity:
