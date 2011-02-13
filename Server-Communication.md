@@ -1,6 +1,4 @@
 [_up_](Architecture)<br/>
-#Server Communication
-
 The Power TAC competition is designed as an event driven, competitive simulation. Two kinds of events drive activity:
 
 * One is the passage of time -- the simulation clock (org.powertac.common.TimeService) maintains a queue of "actions" that will be triggered at specific times. Any object can post an action to be triggered in the future, and actions can re-enter themselves in the queue for later times, leading to repeating events. This type of activity is, of course, restricted to a single process context.
