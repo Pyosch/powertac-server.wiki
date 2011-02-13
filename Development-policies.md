@@ -41,21 +41,20 @@ After cloning the git repository, *always* start a new local branch before you s
 The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages.
 
 ## Third-Party packages
-If your module needs to have access to third-party libraries, please consider the following approaches in their respective order:
+Third-party Grails plugins may be used after careful testing, as long as they are automatically resolvable with the Grails dependency resolution process. If a plugin is going to be used by multiple Power TAC plugins, be sure you test with all of them, and that dependency versions are kept in sync.
 
-1. Use the [[SpringSource Enterprise Bundle Repository|https://ebr.springsource.com/repository/app/]] to download an OSGi-ready version of the library. Place the library in `virgo-server/repository/usr/` and include the library in `powertac.plan`.
-2. With your module project, copy the library to /src/main/resources/ and add the library to a `Bundle-ClassPath` entry within your project's `template.mf` file.
-
-We will provide a separate package with commonly used libraries, including Repast Simphony, so you will not have to include these libraries within your module.
+We will provide a separate package with commonly used libraries, including Repast Simphony, so you will not have to include these libraries within your module. (JEC - I don't know what this means.)
 
 ## Issue Tracking
-Use GitHub's issue tracking system
+Use [GitHub's issue tracking system](https://github.com/powertac/powertac-server/issues).
 
 ## Testing
-Always use unit testing.
+Grails is a dynamic language that does little compile-time code analysis. As a result, careful unit and integration testing is the first line of defense against nasty surprises at the system level.
 
 ## Committing Code
 * Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]
     * Especially make sure you understand how **submodules** work (Submodules on [[Pro Git|http://progit.org/book/ch6-6.html]], [[Git Book|http://book.git-scm.com/5_submodules.html]] or some recent blog posts like [[http://longair.net/blog/2010/06/02/git-submodules-explained/]] or [[http://pacific.mpi-cbg.de/wiki/index.php/Git_submodule_tutorial]])
-* In order to commit code, you should be a collaborator on the repository you are working on. In order to become a collaborator, create an issue and ask for collaboration rights.
-* Be sure you know what you are doing and completely understand the consequences of pushing changes to the server.
+* All substantial work should be done on a branch or fork (forks are generally easier), and preferably merged by someone else, for two reasons: (1) it allows you to commit partially-completed work and share development with a colleague before the work is complete, and (2) it forces someone else to look at your code and run your tests before it becomes generally available.
+* When new work or bugfixes are ready for general consumption, issue a pull request on the fork, and one of the "owner group" will do the inspection, merge, and testing, and commit your changes to the master branch (the development trunk).
+* In order to commit code, you should be a collaborator on the repository you are working on. You can always commit code to your own fork. In order to become a collaborator on one of the shared archives, ask for collaboration rights.
+* If you intend to push changes to a shared master branch rather than your own fork, be sure you know what you are doing and completely understand the consequences.
