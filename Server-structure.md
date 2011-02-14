@@ -32,5 +32,11 @@ Responsible for power distribution (which brokers must pay for) and for running 
 ## forward-market
 Combines day-ahead and intra-day markets for trading power with wholesale providers and customers.
 
-# balancing-market
+## balancing-market
 Models the real-time or ancillary services markets for real-time balancing.
+
+## market-liquidity-service
+Models external players in the wholesale market. In most cases this will be a proxy for an external data source that contains market bid history for some real-world market.
+
+## weather-service
+Provides weather forecasts and current-hour weather conditions. Some customer models will use this information to influence energy consumption (temperature, for example), and production (wind speed, sky cover). Brokers who have subscribed customers that are weather-sensitive will also need this data to predict production and consumption. In most cases, this component will be a proxy for an external data source containing real-world weather and forecast history data.
