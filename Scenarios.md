@@ -37,3 +37,7 @@ At the beginning of each timeslot, each Customer model must retrieve data, run i
 
 ### [Completion of customer modeling actions](Accounting-start-of-timeslot)
 During each timeslot, after Customer models have run their models to determine consumption and production, the Accounting Service must settle the balancing market, run bank transactions, and notify brokers of the results.
+
+## Scenarios initiated by the Visualizer
+
+(Just a placeholder untill I sort out my notes. --Adis)
