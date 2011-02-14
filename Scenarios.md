@@ -29,7 +29,7 @@ A customer can switch some number of its individuals from one Tariff to another.
 
 ### [Beginning of timeslot](Customer-start-of-timeslot)
 
-_CFL: Are these scenarios really initiated by the Customer? I was always imagining the Accounting Service querying each customer for its latest Meter reading, hence the generateMeterReading(.) method._
+_CFL: Are these scenarios really initiated by the Customer? I was always imagining the Accounting Service querying each customer for its latest Meter reading, hence the generateMeterReading(.) method._ ... _JEC: There is not just one MeterReading per Customer. See the [2011-02-14 notes on Nabble](http://power-tac-developers.975333.n3.nabble.com/Server-scenarios-td2403038.html#a2493449) for details.
 
 At the beginning of each timeslot, each Customer model must retrieve data, run its models, and report results.
 
