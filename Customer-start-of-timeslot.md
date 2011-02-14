@@ -1,5 +1,5 @@
 [_up_](Scenarios)<br/>
-The primary task of each customer model is to run its simulation model once per timeslot, generating power consumption and production quantities.
+The primary task of each customer model is to run its simulation model once per timeslot, generating power consumption and production quantities. We assume this process is initiated autonomously (probably by a TimeService trigger) to enable parallel execution of multiple Customer models. If we wait for the Customer to be queried, that necessarily serializes Customer activities, or else requires more complex synchronization.
 
 ## Gather inputs
 
