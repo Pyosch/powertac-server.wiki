@@ -8,8 +8,7 @@ In support of message-driven interaction, the Power TAC server offers a [[messag
 
 [[figures/DemoChannel.png|alt=Source: Spring Integration in Action, Manning|align=center]]
 
-A message is a generic wrapper for any Java object combined with metadata used by the framework while handling that object. It consists of a payload and headers. The payload can be of any type and the headers hold commonly required information such as id, timestamp, correlation id, or return address. By convention, in Power TAC message payloads are either [[command objects|https://github.com/powertac/server/tree/master/common/src/main/java/org/powertac/common/commands/]] or lists of command objects, where a command object is a simple Java Bean that contains all information required for the interaction between two Power TAC entities (say a broker and a customer).  
-Note that messages can be sent between the broker agents and the Power TAC server but also within the server only.
+A message is a generic wrapper for any Java object combined with metadata used by the framework while handling that object. It consists of a payload and headers. The payload can be of any type and the headers hold commonly required information such as id, timestamp, correlation id, or return address. In Power TAC, message payloads are either serializable "value" objects from the domain model, or lists of such serializable value objects. A value object is a simple immutable Java Bean that carries data required for some specific interaction between two Power TAC entities (say a broker and a customer). Examples of such value objects are TariffSpecification and CashUpdate.
 
 In the following sections all communication flows defined between brokers and server as well as within the server are described in detail. 
 
