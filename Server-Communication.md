@@ -21,7 +21,6 @@ For consistency we try to maintain the [[Naming conventions for communication ch
 
 * [[PublishTariffCommand]]
 * [[RevokeTariffCommand]]
-* [[UpdateTariffCommand]]
 * [[SubmitShoutCommand]]
 * [[DeleteShoutCommand]]
 * [[EditShoutCommand]]
