@@ -46,4 +46,6 @@ During each timeslot, after Customer models have run their models to determine c
 
 ## Scenarios initiated by the Visualizer
 
-(Just a placeholder untill I sort out my notes. --Adis)
+### [Initial subscription for clients](Initial-subscription)
+
+### Scenario 2
