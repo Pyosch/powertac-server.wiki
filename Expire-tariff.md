@@ -22,4 +22,4 @@ If a Tariff is revoked, then all existing subscriptions will be switched to diff
 * If the revoked Tariff is superseded by some other Tariff (from the same Broker), then the customer's subscription is switched to the superseding Tariff, with a contract-expiration date on the current day (so the customer may drop the subscription without penalty).
 * If the revoked Tariff is not superseded, then the customer's subscription is switched to the original default Tariff from the default Broker.
 
-**Open question** how do we ensure that the revoke operation does not occur while Customers are evaluating Tariffs? Or does it matter?
+Note that we must ensure that the revoke operation does not occur while Customers are evaluating Tariffs. This could be accomplished by having the AccountingService process the revoke commands after all Customers have finished their daily activities.
