@@ -48,4 +48,4 @@ During each timeslot, after Customer models have run their models to determine c
 
 ### [Initial subscription for clients](Initial-subscription)
 
-### Scenario 2
+### [Visualizer update](Visualizer-update)
