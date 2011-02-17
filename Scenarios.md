@@ -2,6 +2,7 @@
 
 This page is an index to a set of usage/operational scenarios that should help us clarify and understand exactly how the Server works. Each scenario should describe a single interaction, such as a broker publishing a new Tariff, or a Customer subscribing to a Tariff, etc. Descriptions need to be clear about what initiates the interaction, what types are involved, which messages are sent from where to where, etc.
 
+-----
 ## Scenarios initiated by the Competition Controller
 The Competition Controller is responsible for configuring and starting a game, for establishing connections with Brokers, for communicating game parameters to Brokers, for 
 
@@ -14,6 +15,7 @@ During each timeslot, the CC must coordinate the activities of other server comp
 ### [End of Game](End-of-Game)
 At the conclusion of a game, the CC must disconnect the brokers, determine Broker rankings, generate and save game summary data, and dump the game database.
 
+-----
 ## Scenarios initiated by a Broker
 
 ### [Publish Tariff](Publish-Tariff)
@@ -28,6 +30,7 @@ Brokers with variable-rate Tariffs need to publish an HourlyCharge for each time
 ### [Place wholesale market order](Wholesale-market-transactions)
 Brokers can submit buy / sell orders to the wholesale market.
 
+-----
 ## Scenarios initiated by a Customer
 
 ### [Switch subscription](Switch-Subscription)
@@ -37,13 +40,15 @@ A customer can switch some number of its individuals from one Tariff to another.
 
 _CFL: Are these scenarios really initiated by the Customer? I was always imagining the Accounting Service querying each customer for its latest Meter reading, hence the generateMeterReading(.) method._ ... _JEC: There is not just one MeterReading per Customer. See the [2011-02-14 notes on Nabble](http://power-tac-developers.975333.n3.nabble.com/Server-scenarios-td2403038.html#a2493449) for details_.
 
-At the beginning of each timeslot, each Customer model must retrieve data, run its models, and report results.
+At the beginning of each timeslot, when requested by the CompetitionController, each Customer model must retrieve data, run its models, and report results.
 
+-----
 ## Scenarios initiated by the Accounting Service
 
 ### [Completion of customer modeling actions](Accounting-start-of-timeslot)
 During each timeslot, after Customer models have run their models to determine consumption and production, the Accounting Service must settle the balancing market, run bank transactions, and notify brokers of the results.
 
+-----
 ## Scenarios initiated by the Visualizer
 
 ### [Initial subscription for clients](Initial-subscription)
