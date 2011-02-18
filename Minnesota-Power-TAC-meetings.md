@@ -1,5 +1,13 @@
 ## Spring semester 2011
 
+#### 18 February 2011, Keller 4-204C, 16:30
+_Agenda_:
+
+* Discuss the ["Communication and Coordination"](http://power-tac-developers.975333.n3.nabble.com/Communication-and-coordination-within-the-server-tp2512173p2512173.html) note.
+* Discuss the [server logging problem](../issues#issue/98) and ideas for solving it.
+* Develop detailed scenario(s) for operations of the weather module.
+* Progress reports.
+
 #### 11 February 2011, Keller 4-204C
 _Agenda_:
 
