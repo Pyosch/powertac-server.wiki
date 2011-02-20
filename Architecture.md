@@ -4,6 +4,9 @@ Core entities of the Power TAC environment and their dependency relationships.
 ## [[Server Communication]]
 Communication between the Server and Broker agents is by exchange of "command" instances, packaged as payloads in messages transported via ApacheMQ. 
 
+## [Logging and Exception handling](Logging-and-Exception-handling)
+What gets logged, and how are logfiles managed? What exceptions are we using, which ones are recoverable, how does the server recover from exceptions, and where are they raised and handled?
+
 ## [Server roles and database tables](Role Concept)
 Associations between major server roles and database tables.
 
