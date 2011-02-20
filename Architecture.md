@@ -1,3 +1,5 @@
+Overview and general requirements for the Power TAC software components are listed in the [Architecture section of the Power TAC public wiki](http://www.powertac.org/wiki/index.php/Power_TAC_Architecture).
+
 ## [Server structure](Server structure)
 Core entities of the Power TAC environment and their dependency relationships.
 
