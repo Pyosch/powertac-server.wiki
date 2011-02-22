@@ -15,7 +15,9 @@ Contains interface definitions for the replaceable server plugins (AccountingSer
 Responsible for startup, coordination, and shutdown of the server and its components. Coordination responsibilities include sequencing the timeslot cycle, and sequencing the daily tariff-market cycle.
 
 ## customers
-Multiple customer plugins are supported, all of which must implement the Customer interface from server-interface. These are the customer models. In order for this to work, each must use a different package name for its implementation classes. Individual Customer implementations are of two types: individual customers (typically large industrial, institutional, or government entities), and customer populations that have some common characteristics, such as suburban families, or urban apartment-dwellers. Customers must participate in the timeslot cycle by generating their power production and consumption quantities, based on weather and tariff terms, and reporting production and consumption through the corresponding TariffSubscription instances (part of the common component). They participate in the tariff-market cycle by inspecting available tariffs, and potentially switching their subscriptions.
+Multiple customer plugins are supported, all of which must implement the Customer interface from server-interface. These are the customer models. In order for this to work, each must use a different package name for its implementation classes. 
+
+Individual Customer implementations are of two types: individual customers (typically large industrial, institutional, or government entities), and customer populations that have some common characteristics, such as suburban families, or urban apartment-dwellers. Customers must participate in the timeslot cycle by generating their power production and consumption quantities, based on weather and tariff terms, and reporting production and consumption through the corresponding TariffSubscription instances (part of the common component). They participate in the tariff-market cycle by inspecting available tariffs, and potentially switching their subscriptions.
 
 ## accounting-service
 Provides accounting services in support of other components, including customer billing and payments, market settlements, and credits and debits related to taxes and incentives.
@@ -36,7 +38,9 @@ Combines day-ahead and intra-day markets for trading power with wholesale provid
 Models the real-time or ancillary services markets for real-time balancing.
 
 ## market-liquidity-service
-Models external players in the wholesale market. In most cases this will be a proxy for an external data source that contains market bid history for some real-world market.
+Models external players in the wholesale market. In most cases this will be a proxy for an external data source that contains market bid history for some real-world market. Markets will access this information through an API, defined in server-interface.
 
 ## weather-service
 Provides weather forecasts and current-hour weather conditions. Some customer models will use this information to influence energy consumption (temperature, for example), and production (wind speed, sky cover). Brokers who have subscribed customers that are weather-sensitive will also need this data to predict production and consumption. In most cases, this component will be a proxy for an external data source containing real-world weather and forecast history data.
+
+Customer instances will retrieve weather reports and weather forecasts through the WeatherService API, defined in server-interface. The same data will be serialized and sent to Brokers. Forecasts will make predictions for the following 48 hours. Updated forecasts will be sent (or available through the API) every 24 hours, at midnight.
