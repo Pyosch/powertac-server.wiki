@@ -12,19 +12,19 @@ Contains the domain model, including all the serializable types that are exchang
 Contains interface definitions for the replaceable server plugins (AccountingService, Customer, DistributionUtility, etc.) along with a set of exceptions that can be used to communicate failures between server components.
 
 ## competition-controller
-Responsible for startup, coordination, and shutdown of the server and its components.
+Responsible for startup, coordination, and shutdown of the server and its components. Coordination responsibilities include sequencing the timeslot cycle, and sequencing the daily tariff-market cycle.
 
 ## customers
-Multiple customer plugins are supported, all of which must implement the Customer interface from server-interface. These are the customer models. In order for this to work, each must use a different package name for its implementation classes.
+Multiple customer plugins are supported, all of which must implement the Customer interface from server-interface. These are the customer models. In order for this to work, each must use a different package name for its implementation classes. Individual Customer implementations are of two types: individual customers (typically large industrial, institutional, or government entities), and customer populations that have some common characteristics, such as suburban families, or urban apartment-dwellers. Customers must participate in the timeslot cycle by generating their power production and consumption quantities, based on weather and tariff terms, and reporting production and consumption through the corresponding TariffSubscription instances (part of the common component). They participate in the tariff-market cycle by inspecting available tariffs, and potentially switching their subscriptions.
 
 ## accounting-service
 Provides accounting services in support of other components, including customer billing and payments, market settlements, and credits and debits related to taxes and incentives.
 
-## tariff-validator
-Enforces tariff validity rules.
+## tariff-market
+Receives, validates, and stores new tariffs, enforces tariff validity rules. Generates transactions to represent tariff publication fees. Operates asynchronously, does not participate in either the timeslot or daily cycles.
 
 ## tax-authority
-Implements tax and incentive schemes.
+Implements tax and incentive schemes. Participates in server activities only through its API.
 
 ## distribution-utility
 Responsible for power distribution (which brokers must pay for) and for running the balancing process in the current timeslot. Most balancing schemes are expected to make use of a balancing-market.
