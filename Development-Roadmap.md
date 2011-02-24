@@ -70,7 +70,7 @@ At least one demo broker is implemented and ready to use. Publicly available com
 * [Ticket #12](https://github.com/powertac/powertac-server/issues#issue/12): Update variable tariffs. Assigned to Phillipe Ribeiro.
 * [Ticket #16](https://github.com/powertac/powertac-server/issues#issue/16): Default Broker implementation. Tentatively assigned to Chris Flath.
 * [Ticket #89](https://github.com/powertac/powertac-server/issues#issue/89): Default Tariff functionality, depends on #16. Assigned to Chris Flath.
-* [Ticket #91](https://github.com/powertac/powertac-server/issues#issue/91): Testing PDA-Auctioneer. Assigned to Dauer.
+* [Ticket #91](https://github.com/powertac/powertac-server/issues#issue/91): Testing PDA-Auctioneer. Assigned to Schnurr.
 * <strike>[Ticket #79](https://github.com/powertac/powertac-server/issues/#issue/79): Clarify and implement tariff-builder. Assigned to John Collins.</strike> - deferred indefinitely
 * [Ticket #85](https://github.com/powertac/powertac-server/issues#issue/85): Update copyright notice headers on all finished code. Assigned to David Dauer, but everyone should do the modules they are working on.
 * [Ticket #88](https://github.com/powertac/powertac-server/issues#issue/88): Tariff validation should check whether there are gaps in the weekly timeline. Assigned to John Collins
