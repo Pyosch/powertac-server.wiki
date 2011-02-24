@@ -1,5 +1,15 @@
 ## Spring semester 2011
 
+#### 25 February 2011, Keller 4-204C, 16:30
+_Agenda_:
+
+* Read through and discuss the updated [issue-tracking process](Development-policies).
+* Discuss and resolve problems that may be stalling progress.
+* Now that the server runs, make sure everyone knows how to get it running.
+* Nguyen - discuss ideas for getting a minimal server running that we can use to test server functions.
+* Dan and Ryan - if possible, demo and discuss initial weather service components.
+* Discuss the [load forecasting problem](http://power-tac-developers.975333.n3.nabble.com/Brokers-need-demand-supply-forecasts-td2571571.html) and brainstorm ideas for solving it.
+
 #### 18 February 2011, Keller 4-204C, 16:30
 _Agenda_:
 
