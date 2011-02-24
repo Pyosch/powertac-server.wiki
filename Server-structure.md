@@ -23,7 +23,7 @@ Individual Customer implementations are of two types: individual customers (typi
 Provides accounting services in support of other components, including customer billing and payments, market settlements, and credits and debits related to taxes and incentives.
 
 ## tariff-market
-Receives, validates, and stores new tariffs, enforces tariff validity rules. Generates transactions to represent tariff publication fees. Operates asynchronously, does not participate in either the timeslot or daily cycles.
+Receives, validates, and stores new tariffs, enforces tariff validity rules. Generates transactions to represent tariff publication fees. Operates asynchronously, does not participate in either the timeslot or daily cycles. Generates and serves the default tariff(s). 
 
 ## tax-authority
 Implements tax and incentive schemes. Participates in server activities only through its API.
