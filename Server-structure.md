@@ -8,39 +8,62 @@ We now briefly describe the purpose of each of these plugins:
 ## powertac-common
 Contains the domain model, including all the serializable types that are exchanged between broker agents and the server.
 
+*Activation:* Some elements of this plugin have significant behavioral components, such as Tariff and associated classes. All behavior in this plugin is invoked by method calls from other plugins. Some elements of this plugin, such as TariffSubscription, will emit messages that must be routed.
+
 ## server-interface
 Contains interface definitions for the replaceable server plugins (AccountingService, Customer, DistributionUtility, etc.) along with a set of exceptions that can be used to communicate failures between server components.
 
+*Activation:* There are no active components in this plugin, although it may make sense to implement abstract versions of some types here. An example might be Customer. In this case, activation would be through the plugin that extends the abstract type.
+
 ## competition-controller
 Responsible for startup, coordination, and shutdown of the server and its components. Coordination responsibilities include sequencing the timeslot cycle, and sequencing the daily tariff-market cycle.
+
+*Activation:* This is an autonomous component, running in its own thread to start the game. The per-timeslot behaviors may run in threads initiated by the TimeService. The competition-controller will not receive messages, but will certainly emit
+messages, such as the initialization messages needed by Brokers at the beginning of a game.
 
 ## customers
 Multiple customer plugins are supported, all of which must implement the Customer interface from server-interface. These are the customer models. In order for this to work, each must use a different package name for its implementation classes. 
 
 Individual Customer implementations are of two types: individual customers (typically large industrial, institutional, or government entities), and customer populations that have some common characteristics, such as suburban families, or urban apartment-dwellers. Customers must participate in the timeslot cycle by generating their power production and consumption quantities, based on weather and tariff terms, and reporting production and consumption through the corresponding TariffSubscription instances (part of the common component). They participate in the tariff-market cycle by inspecting available tariffs, and potentially switching their subscriptions.
 
+*Activation:* Customer plugins are activated by method calls, presumably originating as part of the per-timeslot activities of the competition-controller. They do not receive messages; but they may originate messages. However, many or all of these messages will be emitted indirectly, for example through TariffSubscriptions.
+
 ## accounting-service
 Provides accounting services in support of other components, including customer billing and payments, market settlements, and credits and debits related to taxes and incentives.
 
+*Activation:* This is a message-driven component. All activation will be driven by incoming transaction messages.
+
 ## tariff-market
-Receives, validates, and stores new tariffs, enforces tariff validity rules. Generates transactions to represent tariff publication fees. Operates asynchronously, does not participate in either the timeslot or daily cycles. Generates and serves the default tariff(s). 
+Receives, validates, and stores new tariffs, enforces tariff validity rules. Generates transactions to represent tariff publication fees. 
+
+*Activation:* Operates asynchronously, driven by incoming message traffic. Does not participate in either the timeslot or daily cycles. Generates and serves the default tariff(s). A small API allows retrieval of the default tariff for a particular PowerType by other components.
 
 ## tax-authority
-Implements tax and incentive schemes. Participates in server activities only through its API.
+Implements tax and incentive schemes. 
+
+*Activation:* Participates in server activities only through its API.
 
 ## distribution-utility
 Responsible for power distribution (which brokers must pay for) and for running the balancing process in the current timeslot. Most balancing schemes are expected to make use of a balancing-market.
 
+*Activation:* This component is activated by the competition-controller as part of the per-timeslot activities.
+
 ## forward-market
 Combines day-ahead and intra-day markets for trading power with wholesale providers and customers.
+
+*Activation:* This plugin is driven by incoming messages, and emits transaction and position update messages to communicate its results.
 
 ## balancing-market
 Models the real-time or ancillary services markets for real-time balancing.
 
+*Activation:* Depending on market structure and rules, may receive incoming bids from brokers. Market clearing is synchronous, driven by an API called by the distribution-utility.
+
 ## market-liquidity-service
-Models external players in the wholesale market. In most cases this will be a proxy for an external data source that contains market bid history for some real-world market. Markets will access this information through an API, defined in server-interface.
+Models external players in the wholesale market. In most cases this will be a proxy for an external data source that contains market bid history for some real-world market. 
+
+*Activation:* Markets will access this information through an API, defined in server-interface.
 
 ## weather-service
 Provides weather forecasts and current-hour weather conditions. Some customer models will use this information to influence energy consumption (temperature, for example), and production (wind speed, sky cover). Brokers who have subscribed customers that are weather-sensitive will also need this data to predict production and consumption. In most cases, this component will be a proxy for an external data source containing real-world weather and forecast history data.
 
-Customer instances will retrieve weather reports and weather forecasts through the WeatherService API, defined in server-interface. The same data will be serialized and sent to Brokers. Forecasts will make predictions for the following 48 hours. Updated forecasts will be sent (or available through the API) every 24 hours, at midnight.
+*Activation:* Customer instances will retrieve weather reports and weather forecasts through the WeatherService API, defined in server-interface. The same data will be serialized and sent to Brokers. Forecasts will make predictions for the following 48 hours. Updated forecasts will be sent (or available through the API) every 24 hours, at midnight.
