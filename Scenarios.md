@@ -43,10 +43,10 @@ _CFL: Are these scenarios really initiated by the Customer? I was always imagini
 At the beginning of each timeslot, when requested by the CompetitionController, each Customer model must retrieve data, run its models, and report results.
 
 -----
-## Scenarios initiated by the Accounting Service
+## Scenarios initiated by the Distribution Utility
 
-### [Completion of customer modeling actions](Accounting-start-of-timeslot)
-During each timeslot, after Customer models have run their models to determine consumption and production, the Accounting Service must settle the balancing market, run bank transactions, and notify brokers of the results.
+### [Completion of customer modeling actions](Distribution-Utility-start-of-timeslot)
+During each timeslot, after Customer models have run their models to determine consumption and production, the Distribution Utility must run its balancing process and settle the balancing market, post bank transactions, and notify brokers of the results.
 
 -----
 ## Scenarios initiated by the Visualizer
