@@ -36,7 +36,7 @@ Provides accounting services in support of other components, including customer 
 ## tariff-market
 Receives, validates, and stores new tariffs, enforces tariff validity rules. Generates transactions to represent tariff publication fees. 
 
-*Activation:* Operates asynchronously, driven by incoming message traffic. Does not participate in either the timeslot or daily cycles. Generates and serves the default tariff(s). A small API allows retrieval of the default tariff for a particular PowerType by other components.
+*Activation:* Operates asynchronously, driven by incoming message traffic. Does not participate in either the timeslot or daily cycles. Generates and serves the default tariff(s). An API allows retrieval of the default tariff for a particular PowerType by other components, as well as standard queries needed by customers to retrieve relevant, non-expired tariffs for evaluation.
 
 ## tax-authority
 Implements tax and incentive schemes. 
