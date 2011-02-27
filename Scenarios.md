@@ -49,7 +49,7 @@ At the beginning of each timeslot, when requested by the CompetitionController, 
 During each timeslot, after Customer models have run their models to determine consumption and production, the Distribution Utility must run its balancing process and settle the balancing market, post bank transactions, and notify brokers of the results.
 
 -----
-## Scenarios initiated by the Visualizer
+## Scenarios initiated by the Web App
 
 ### [Initial subscription for clients](Initial-subscription)
 
