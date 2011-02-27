@@ -1,5 +1,8 @@
 Overview and general requirements for the Power TAC software components are listed in the [Architecture section of the Power TAC public wiki](http://www.powertac.org/wiki/index.php/Power_TAC_Architecture).
 
+## [[Deployment configurations]]
+The server can be operated in two different deployment configurations: a research configuration, and a tournament configuration.
+
 ## [Server structure](Server structure)
 Core entities of the Power TAC environment with their dependency relationships and responsibilities.
 
