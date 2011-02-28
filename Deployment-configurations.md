@@ -11,4 +11,6 @@ The goal of the Research configuration is to support development of agents and s
 [[figures/system-research.png|alt=research configuration|align=center]]
 
 ## Tournament deployment
-The tournament configuration is intended to support 
+The tournament configuration is intended to support multi-round tournaments, with large numbers of visualizers.
+
+[[figures/system-tournament.png|alt=tournament configuration|align=center]]
