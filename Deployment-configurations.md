@@ -8,5 +8,7 @@ The goal of the Research configuration is to support development of agents and s
 * Optionally allow agent login without credentials.
 * Visualizer support for at least one browser.
 
+[[figures/system-research.png|alt=research configuration|align=center]]
+
 ## Tournament deployment
 The tournament configuration is intended to support 
