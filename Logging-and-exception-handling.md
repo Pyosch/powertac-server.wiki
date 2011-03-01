@@ -11,6 +11,15 @@ Grails includes the log4j library, which allows logging at multiple levels of "i
 
 An exception should never be raised unless you know how it is going to be handled. Because Groovy does not insist on throws clauses in method signatures, it is up to the developer to ensure that thrown exceptions are going to be handled correctly, and to ensure that all potentially recoverable but unhandled exception conditions in your code are listed in the method header. 
 
+Many exception types are defined for processes that are likely to be invoked by messages, which means that they will in generally not show up in a catch clause in the caller. [Exceptions can be thrown](http://static.springsource.org/spring-integration/reference/htmlsingle/#namespace-errorhandler) in these cases, but because they cannot be caught, they must be routed as messages and handled somewhere. As a result, every exception raised in message-handling code requires four documented and coordinated elements:
+
+* The exception type itself, and its content.
+* Code that detects the exceptional condition and raises the exception.
+* Configuration of the error channel.
+* Code that sits at the endpoint of the error channel and deals somehow with the exception.
+
+Because of this complexity, and because these four elements are likely to be widely dispersed across plugins in code and configuration files, we need to clearly [document each exception type](Exception-types) that crosses plugin boundaries, whether implemented as a Java exception type or not. Whenever possible, cross-plugin and broker-server exceptional conditions should be handled with error logging and appropriate notifications to brokers, without using Java exceptions and error channels.
+
 ### Principles
 
 _See [the implementation ticket](../issues/110)_.
