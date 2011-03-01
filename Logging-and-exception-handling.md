@@ -23,6 +23,4 @@ Because of this complexity, and because these four elements are likely to be wid
 ### Exceptions and transactions
 One of the side effects of throwing an exception is to cause a transaction to abort. If we do not throw exceptions, then we need another way to roll back the current transaction. One possible answer is to simply throw a _local_ exception to trigger the rollback, and then do the error logging and send the outgoing notification (if needed) in the catch clause.
 
-### Principles
-
 _See [the implementation ticket](../issues/110)_.
