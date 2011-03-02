@@ -63,6 +63,27 @@ Models external players in the wholesale market. In most cases this will be a pr
 
 *Activation:* Markets will access this information through an API, defined in server-interface.
 
+## market-data-service
+Provides brokers with market data at the beginning of the game, and in each timeslot. At initialization, this includes:
+
+* number and identities of brokers;
+* historical consumption and production data;
+* historical weather data;
+* customer population data, including number of households and other customers of various types, amount of solar, wind, EV, etc.;
+* simulation clock parameters
+
+In each timeslot, this includes:
+
+* overall consumption and production;
+* weather reports;
+* weather forecasts, once every 24 hours;
+* published, expired, and withdrawn tariffs from other brokers;
+* clearing prices for each open timeslot in forward market;
+* clearing price for balancing market;
+* final balancing accounting
+
+*Activation:* triggered by Competition Controller once per timeslot.
+
 ## weather-service
 Provides weather forecasts and current-hour weather conditions. Some customer models will use this information to influence energy consumption (temperature, for example), and production (wind speed, sky cover). Brokers who have subscribed customers that are weather-sensitive will also need this data to predict production and consumption. In most cases, this component will be a proxy for an external data source containing real-world weather and forecast history data.
 
