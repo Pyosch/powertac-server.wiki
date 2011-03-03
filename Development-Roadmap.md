@@ -26,6 +26,9 @@ Accounting receives transactions, runs the account updates, and forwards complet
 ### [Power consumption and production](Power-consumption-and-production-story)
 Customers run their simulation model at the beginning of a timeslot, and report the results through their tariff subscriptions.
 
+### [Server initialization](Server-initialization-story)
+The server starts up, creates some number of timeslots and sets other variable parameters, creates and initializes customer models, initializes server components, prepares for broker login.
+
 ### [Weather data publication](Weather-data-publication-story)
 Every hour, a new weather report is sent to all brokers. Every 24 hours, a new 48-hour weather forecast is sent to all brokers.
 
@@ -37,6 +40,9 @@ Customer consumption and production and current-timeslot market positions are su
 
 ### [Market-based balancing](Market-based-balancing-story)
 Customer consumption and production and current-timeslot market positions are summed to determine balance for individual brokers and in aggregate. Brokers submit bids for their available balancing actions, and the Liquidity Provider submits bids for its ancillary services. The market is cleared, balancing actions are taken as determined by the cleared bids, transactions are generated, and interested parties are notified.
+
+### [Game completion](Game-completion-story)
+After the last timeslot, game summary data is generated and stored, including the winner-determination metrics, and the database is dumped before the server shuts down.
 
 ---
 ## Process
