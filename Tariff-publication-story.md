@@ -14,5 +14,4 @@ The tariff-market provides methods for the Customer to interact with tariffs.
 * getActiveTariffList(powerType) returns the unexpired tariffs available for the given PowerType. Customers use this method to find tariffs to evaluate.
 * getRevokedSubscriptionList(customerInfo) returns the customer's TariffSubscriptions that are connected to revoked Tariffs and which have non-zero customer counts. Each Customer must call this method at least once/day, and then call handleRevokedTariff() on each of the returned tariff subscriptions. The result will be a new subscription (assuming the tariff was actually revoked) to the superseding tariff, or to the default tariff if no superseding tariff has been set by the broker.
 * getDefaultTariff(powerType) returns the default tariff for the given PowerType. This is used by the handleRevokedTariff method on TariffSubscription, and may also be used by Customers to compare the terms of the default Tariff with other tariffs.
-
 * setDefaultTariff(tariff) is used by the default Broker to publish the initial default tariffs. There is no reason for a customer to call this.
