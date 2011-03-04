@@ -20,6 +20,9 @@ It's the beginning of the game, before brokers are connected. The customer model
 ### [Weather data publication](Weather-data-publication-story)
 Every hour, a new weather report is sent to all brokers. Every 24 hours, a new 48-hour weather forecast is sent to all brokers.
 
+### [Server log viewer](Server-log-viewer-story)
+The server supports a web page through which the log can be viewed.
+
 ### [Tariff subscription](Tariff-subscription-story)
 Some tariffs have been published. Customers evaluate their options, and some decide to switch subscriptions.
 
