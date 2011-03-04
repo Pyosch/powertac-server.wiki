@@ -1,3 +1,5 @@
+Unfortunately, the groovydoc still does not work. See [issue #90](../issues/#issue/90).
+
 * powertac-server: [main](http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-server/javadoc/?) | [javadoc](http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-server/javadoc/api/index.html) | [groovydoc](http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-accounting-service/javadoc/gapi/index.html)
 * powertac-common-plugin: [main](http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-common-plugin/javadoc/?) | [javadoc](http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-common-plugin/javadoc/api/index.html) | [groovydoc](http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-common-plugin/javadoc/gapi/index.html)
 * powertac-accounting-service: [main](http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-accounting-service/javadoc/?) | [javadoc](http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-accounting-service/javadoc/api/index.html) | [groovydoc](http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-accounting-service/javadoc/gapi/index.html)
