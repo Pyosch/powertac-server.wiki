@@ -17,6 +17,9 @@ It's the beginning of the game. The default tariff is composed and published, pr
 ### [Customer setup](Customer-setup-story)
 It's the beginning of the game, before brokers are connected. The customer models start up, and get subscribed to the initial default tariff.
 
+### [Weather data publication](Weather-data-publication-story)
+Every hour, a new weather report is sent to all brokers. Every 24 hours, a new 48-hour weather forecast is sent to all brokers.
+
 ### [Tariff subscription](Tariff-subscription-story)
 Some tariffs have been published. Customers evaluate their options, and some decide to switch subscriptions.
 
@@ -28,9 +31,6 @@ Customers run their simulation model at the beginning of a timeslot, and report 
 
 ### [Server initialization](Server-initialization-story)
 The server starts up, creates some number of timeslots and sets other variable parameters, creates and initializes customer models, initializes server components, prepares for broker login.
-
-### [Weather data publication](Weather-data-publication-story)
-Every hour, a new weather report is sent to all brokers. Every 24 hours, a new 48-hour weather forecast is sent to all brokers.
 
 ### [Forward market trading](Forward-market-trading-story)
 Brokers and the Liquidity Provider bid in the forward market across multiple timeslots, the market is cleared, transactions are posted, public information is broadcast to all brokers, and updated positions are routed to respective brokers.
