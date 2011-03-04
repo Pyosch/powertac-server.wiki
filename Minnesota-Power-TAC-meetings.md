@@ -1,5 +1,14 @@
 ## Spring semester 2011
 
+#### 4 March 2011, Keller 4-204C, 16:30
+_Agenda:_
+
+* Dan and Ryan -- Look at weather service demo, status update.
+* Read through and discuss a new approach to the [Development roadmap](Development-Roadmap). Look for additional stories. Reorder stories. Perhaps detail the [Weather data publication](Weather-data-publication-story).
+* Discuss and resolve problems that may be stalling progress.
+* Discuss the [revised guidelines for logging and exception handling](Logging-and-exception-handling).
+* Intro to the winner-determination problem.
+
 #### 25 February 2011, Keller 4-204C, 16:30
 _Agenda_:
 
