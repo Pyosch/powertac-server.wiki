@@ -12,11 +12,11 @@ After the creation of a general customer model, implementing a model that can su
 
 The dummy customer model that can only subscribe and react to the competition time clock, now will have to intelligently consume or Produce energy. 
 
-## Customer Tariff Sensitive
+## Tariff Sensitive Customer 
 
 An consuming or producing customer should take advantage of the tariff subscription making as much profit as he can. Price sensitive customers are the source of competiting brokers.
 
-## Customer Shifting Load
+## Shifting Load Customer 
 
 After looking out for their benefit through changing tariff subscriptions, now it's time for some load shifting in order to make profit.
 
