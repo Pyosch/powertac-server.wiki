@@ -3,10 +3,10 @@ A broker may add a new Tariff or modify an existing one at any time. This story 
 
 ## Incoming messages
 
-* TariffSpecification and its associated Rates and HourlyCharges represent new tariffs. Each one is validated, wrapped with a Tariff, and stored in the database.
+* TariffSpecification and its associated Rates and HourlyCharges represent new tariffs. Each one is validated, wrapped with a Tariff, and stored in the database. A TariffTransaction is created to represent the publication fee, and stored in the database. It can be retrieved from there (by Accounting, presumably) by querying its postedTime field, which is the simulation time at which it was created. Finally, if the tariff was successfully published, the original TariffSpecification is broadcast to all brokers.
 * TariffExpire represents a change in the expiration of an existing tariff. If the message is valid, and refers to a valid Tariff, then the expiration date of that Tariff is updated. If the Instant given in the TariffExpire message is null, then the expiration instant is set to the current simulation time.
-* TariffRevoke represents the immediate revocation of a tariff. If the message is valid and refers to a valid Tariff, then that Tariff is revoked immediately. This is done by marking the Tariff as KILLED. Periodically, the Customer must call the getRevokedSubscriptions() method on the TariffMarket, and then call handleRevokedTariff on each returned subscription. This work is delegated to the Customer in order to allow the Customer to know which Tariffs were revoked and respond accordingly.
-* VariableRateUpdate represents setting a price on a future timeslot for a variable Rate on some Tariff. The message is validated, and the rate set.
+* TariffRevoke represents the immediate revocation of a tariff. If the message is valid and refers to a valid Tariff, then that Tariff is revoked immediately. This is done by marking the Tariff as KILLED. Periodically, the Customer must call the getRevokedSubscriptions() method on the TariffMarket, and then call handleRevokedTariff on each returned subscription. This work is delegated to the Customer in order to allow the Customer to know which Tariffs were revoked and respond accordingly. A fee is charged for revoking a tariff that has active subscriptions, by posting a TariffTransaction to the database.
+* VariableRateUpdate represents setting a price on a future timeslot for a variable Rate on some Tariff. The message is validated, and the rate set. 
 
 ## Convenience methods for Customer
 The tariff-market provides methods for the Customer to interact with tariffs.
