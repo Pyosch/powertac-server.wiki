@@ -1,3 +1,5 @@
+__Note:__ as of 7 March 2011, this material is obsolete. We are no longer intending to use Spring Integration.
+
 In support of message-driven interaction, the Power TAC server offers a [[messaging framework|http://www.springsource.org/spring-integration]] that supports light-weight, event-driven interaction between the different [[core entitites|Role-Concept]] of Power TAC. As shown in the figure below,  two different entitites (called [[endpoints|http://static.springsource.org/spring-integration/reference/htmlsingle/#overview-endpoints]]) are connected via [[message channels|http://static.springsource.org/spring-integration/reference/htmlsingle/#overview-components-channel]] which allow them to exchange [[messages|http://static.springsource.org/spring-integration/reference/htmlsingle/#overview-components-message]]. 
 
 [[figures/DemoChannel.png|alt=Source: Spring Integration in Action, Manning|align=center]]
