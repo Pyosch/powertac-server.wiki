@@ -13,4 +13,5 @@ Therefore, before running its model, each Customer model must retrieve
     1. Results of balancing actions taken during the previous timeslot (for example, if a heater load was interrupted during the previous hour, demand during the current hour might increase to make up the lost heat).
 1. Weather data from the Weather Service (current weather is updated every hour, while a 48-hour forecast is updated every 24 hours).
 
+## Use or produce power
 With this data in hand, a Customer model will run its model (the results might vary by TariffSubscription because of different prices and balancing actions) and call the usePower() method on each of its TariffSubscription instances. The result will be a set of TariffTransaction instances (one from each TariffSubscription) for the current timeslot. The Accounting Service will later retrieve these TariffTransaction instances from the database.
