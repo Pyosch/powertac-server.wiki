@@ -1,0 +1,1 @@
+The main activities are covered in the [Customer per-timeslot](Customer-start-of-timeslot) scenario.
