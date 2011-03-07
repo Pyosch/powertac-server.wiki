@@ -1,0 +1,4 @@
+[_up_](Development-Roadmap)<br/>
+Here is a sequence diagram showing the subscription process:
+![tariff subscription](classDiagrams/tariff-subscribe-seq.png "subscribing to a tariff")
+A customer uses the tariffMarketService API to request the current list of active tariffs for a particular PowerType. Having decided to switch some number _n_ of its individual subscribers from some old tariff to a new one, it first unsubscribes from the old one, which may result in an early-withdrawal penalty being posted to the database. It then subscribes to the new one, which (if this customer does not already have some individuals subscribed to this tariff) creates a new TariffSubscription and adds _n_ individuals to it. The subscription posts a transaction for the signup bonus, and the tariff returns the new or updated TariffSubscription to the customer.
