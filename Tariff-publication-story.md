@@ -8,6 +8,10 @@ A broker may add a new Tariff or modify an existing one at any time. This story 
 * TariffRevoke represents the immediate revocation of a tariff. If the message is valid and refers to a valid Tariff, then that Tariff is revoked immediately. This is done by marking the Tariff as KILLED. Periodically, the Customer must call the getRevokedSubscriptions() method on the TariffMarket, and then call handleRevokedTariff on each returned subscription. This work is delegated to the Customer in order to allow the Customer to know which Tariffs were revoked and respond accordingly. A fee is charged for revoking a tariff that has active subscriptions, by posting a TariffTransaction to the database.
 * VariableRateUpdate represents setting a price on a future timeslot for a variable Rate on some Tariff. The message is validated, and the rate set. 
 
+Here is a sequence diagram that outlines the tariff-publication scenario:
+![tariff-publication](classDiagrams/tariff-publish-seq.png "Tariff publication scenario")
+
+The broker-proxy receives a TariffSpecification (with its package of Rates and HourlyCharges), and calls tariffMarketService.processTariff(spec). The tariff-market validates the new tariff, wraps it in a Tariff instance, and stores it in the database. It also stores a TariffTransaction to charge the broker the publication fee. It then asks the broker-proxy to broadcast the new tariff to all brokers, and finally returns a TariffStatus message which the broker-proxy returns to the originating broker.
 ## Convenience methods for Customer
 The tariff-market provides methods for the Customer to interact with tariffs.
 
