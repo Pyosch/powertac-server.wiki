@@ -9,7 +9,7 @@ The Competition Controller is responsible for configuring and starting a game, f
 ### [Start of Game](Start-of-Game)
 At the start of a game, the CC must initialize the database, configure game parameters, establish connections with Brokers, communicate game parameters to Brokers, [communicate historical load profiles](Load profiles) to brokers, create the Timeslot instances, and start the scheduler.
 
-### [Start of timeslot](CC-start-of-timeslot)
+### [Start of timeslot](Competition-controller-timeslot-process)
 During each timeslot, the CC must coordinate the activities of other server components, including the Customers, the markets, and the Accounting Service.
 
 ### [End of Game](End-of-Game)
