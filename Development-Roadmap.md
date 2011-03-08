@@ -2,7 +2,6 @@ This page is for building and managing a development schedule that hangs togethe
 
 Therefore, we will try to manage by targeting individual stories. These represent incremental bits of server functionality that cut across the various server modules, with the goal of getting a working server before the end of March 2011. Each story will be summarized here and expanded on its own page, with a list of tickets and people that implement it. 
 
----
 ## Stories
 
 ### [Broker login](Broker-login-story)
@@ -10,6 +9,8 @@ It's after the server has started, and before the clock starts. Brokers log in a
 
 ### [Tariff publication](Tariff-publication-story)
 It's somewhere after the clock has started. Brokers publish new tariffs, expire existing tariffs, and revoke tariffs.
+
+Complete on 7 March 2011.
 
 ### [Default tariff publication](Default-tariff-publication-story)
 It's the beginning of the game. The default tariff is composed and published, presumably by the default broker.
@@ -47,7 +48,6 @@ Customer consumption and production and current-timeslot market positions are su
 ### [Game completion](Game-completion-story)
 After the last timeslot, game summary data is generated and stored, including the winner-determination metrics, and the database is dumped before the server shuts down.
 
----
 ## Process
 For each item, there must be a ticket, linked to this page, and the issue must be assigned to someone by the beginning of a cycle; otherwise we need to re-plan. The assignments must be visible both on this page and on the individual tickets. To begin with, we'll schedule releases on Mondays, to give us weekends to catch up, and because the end of January 2011 falls on a Monday.
 
