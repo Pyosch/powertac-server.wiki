@@ -29,7 +29,7 @@ Individual Customer implementations are of two types: individual customers (typi
 *Activation:* Customer plugins are activated by method calls, presumably originating as part of the per-timeslot activities of the competition-controller. They do not receive or originate messages directly; all their interactions are through the APIs of other plugins (such as the weather-service) and through Tariffs and TariffSubscriptions.
 
 ## accounting-service
-Provides accounting services in support of other components, including customer billing and payments, market settlements, and credits and debits related to taxes and incentives.
+Provides accounting services in support of other components. Cash accounting including customer billing and payments, tariff publication fees, market settlements, interest on debt, and credits and debits related to taxes and incentives. Market position accounting tracks the current commitments in the forward market for each broker. This is needed by the Distribution Utility to run the balancing process in the current timeslot.
 
 *Activation:* Activated once/timeslot by the competition-controller, at which point it queries the database for unprocessed transactions -- these are transactions with timestamps newer than the last transactions it processed. Once processed, transactions related to specific brokers will be forwarded to brokers through the broker-proxy, along with a bank statement.
 
