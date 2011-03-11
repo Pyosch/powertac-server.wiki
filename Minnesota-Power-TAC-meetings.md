@@ -1,5 +1,12 @@
 ## Spring semester 2011
 
+#### 11 March 2011, Keller 4-204C, 16:30
+_Agenda:_
+
+* Weather service update
+* Refactorings and simplifications
+* Resolve problems
+
 #### 4 March 2011, Keller 4-204C, 16:30
 _Agenda:_
 
