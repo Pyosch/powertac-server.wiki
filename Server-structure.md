@@ -5,6 +5,12 @@ The Power TAC server is built on the Grails application framework, using a minim
 
 We now briefly describe the purpose of each of these plugins:
 
+## competition-control
+Responsible for startup, coordination, and shutdown of the server and its components. Coordination responsibilities include sequencing the timeslot cycle, and sequencing the daily tariff-market cycle. Because this module is central the simulation, and because there is little chance of alternate competition controls being built, this is not packaged as a plugin, but will be part of the base server package.
+
+*Activation:* This is an autonomous component, running in its own thread to start the game. The per-timeslot behaviors may run in threads initiated by the TimeService. The competition-controller will not receive messages, but will certainly send
+messages through the broker-proxy, such as the initialization messages needed by Brokers at the beginning of a game.
+
 ## powertac-common
 Contains the domain model, including all the serializable types that are exchanged between broker agents and the server.
 
@@ -14,12 +20,6 @@ Contains the domain model, including all the serializable types that are exchang
 Contains interface definitions for the replaceable server plugins (AccountingService, Customer, DistributionUtility, etc.) along with a set of exceptions that can be used to communicate failures between server components. However, exceptions can be problematic in a decoupled environment like the server. See the [page on logging and exception handling](Logging-and-exception-handling) for details.
 
 *Activation:* There are no active components in this plugin, although it may make sense to implement abstract versions of some types here. An example might be Customer. In this case, activation would be through the plugin that extends the abstract type.
-
-## competition-controller
-Responsible for startup, coordination, and shutdown of the server and its components. Coordination responsibilities include sequencing the timeslot cycle, and sequencing the daily tariff-market cycle.
-
-*Activation:* This is an autonomous component, running in its own thread to start the game. The per-timeslot behaviors may run in threads initiated by the TimeService. The competition-controller will not receive messages, but will certainly send
-messages through the broker-proxy, such as the initialization messages needed by Brokers at the beginning of a game.
 
 ## customers
 Multiple customer plugins are supported, all of which must implement the Customer interface from server-interface. These are the customer models. In order for this to work, each must use a different package name for its implementation classes. 
