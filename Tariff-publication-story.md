@@ -1,17 +1,23 @@
 [_up_](Development-Roadmap)<br/>
 A broker may add a new Tariff or modify an existing one at any time. This story deals with the TariffMarket and associated server components that deal with the incoming message traffic about tariffs.
 
-## Incoming messages
+## New tariffs
 
-* TariffSpecification and its associated Rates and HourlyCharges represent new tariffs. Each one is validated, wrapped with a Tariff, and stored in the database. A TariffTransaction is created to represent the publication fee, and stored in the database. It can be retrieved from there (by Accounting, presumably) by querying its postedTime field, which is the simulation time at which it was created. Finally, if the tariff was successfully published, the original TariffSpecification is broadcast to all brokers.
-* TariffExpire represents a change in the expiration of an existing tariff. If the message is valid, and refers to a valid Tariff, then the expiration date of that Tariff is updated. If the Instant given in the TariffExpire message is null, then the expiration instant is set to the current simulation time.
-* TariffRevoke represents the immediate revocation of a tariff. If the message is valid and refers to a valid Tariff, then that Tariff is revoked immediately. This is done by marking the Tariff as KILLED. Periodically, the Customer must call the getRevokedSubscriptions() method on the TariffMarket, and then call handleRevokedTariff on each returned subscription. This work is delegated to the Customer in order to allow the Customer to know which Tariffs were revoked and respond accordingly. A fee is charged for revoking a tariff that has active subscriptions, by posting a TariffTransaction to the database.
-* VariableRateUpdate represents setting a price on a future timeslot for a variable Rate on some Tariff. The message is validated, and the rate set. 
+TariffSpecification and its associated Rates and HourlyCharges represent new tariffs. When they arrive from brokers, the broker proxy calls tariffMarketService.processTariff(spec), where each one is validated, wrapped with a Tariff, and stored in the database. A TariffTransaction is created by Accounting to represent the publication fee, and stored in the database. It can be retrieved from there (by Accounting, presumably) by querying its postedTime field, which is the simulation time at which it was created. Finally, TariffMarket returns a TariffStatus message which the broker-proxy returns to the originating broker.
+
+Periodically (nominally 4 times/day), new tariffs are published to any entities (presumably Customer models) that implement the NewTariffListener interface and have registered with the TariffMarket. These entities may, of course, keep their own lists of tariffs, indexed by their own evaluation criteria, or they may request the current list of active tariffs from the TariffMarket. Finally, after new tariffs have been successfully published, the original TariffSpecification objects are broadcast to all brokers.
 
 Here is a sequence diagram that outlines the tariff-publication scenario:
 ![tariff-publication](classDiagrams/tariff-publish-seq.png "Tariff publication scenario")
 
-The broker-proxy receives a TariffSpecification (with its package of Rates and HourlyCharges), and calls tariffMarketService.processTariff(spec). The tariff-market validates the new tariff, wraps it in a Tariff instance, and stores it in the database. It also stores a TariffTransaction to charge the broker the publication fee. It then asks the broker-proxy to broadcast the new tariff to all brokers, and finally returns a TariffStatus message which the broker-proxy returns to the originating broker.
+## Other tariff-related messages
+
+Brokers may send other messages related to Tariffs, which are also handled by the TariffMarket:
+
+* TariffExpire represents a change in the expiration of an existing tariff. If the message is valid, and refers to a valid Tariff, then the expiration date of that Tariff is updated. If the Instant given in the TariffExpire message is null, then the expiration instant is set to the current simulation time.
+* TariffRevoke represents the immediate revocation of a tariff. If the message is valid and refers to a valid Tariff, then that Tariff is revoked immediately. This is done by marking the Tariff as KILLED. Periodically, the Customer must call the getRevokedSubscriptions() method on the TariffMarket, and then call handleRevokedTariff on each returned subscription. This work is delegated to the Customer in order to allow the Customer to know which Tariffs were revoked and respond accordingly. A fee is charged for revoking a tariff that has active subscriptions, by posting a TariffTransaction to the database.
+* VariableRateUpdate represents setting a price on a future timeslot for a variable Rate on some Tariff. The message is validated, and the rate set. 
+
 ## Convenience methods for Customer
 The tariff-market provides methods for the Customer to interact with tariffs.
 
