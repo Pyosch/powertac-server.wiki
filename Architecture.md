@@ -12,6 +12,9 @@ Communication between the Server and Broker agents is by exchange of "command" i
 ## [Logging and Exception handling](Logging-and-Exception-handling)
 What gets logged, and how are logfiles managed? What exceptions are we using, which ones are recoverable, how does the server recover from exceptions, and where are they raised and handled?
 
+## [Visualizer architecture](Visualizer-architecture)
+Game visualizer overview, technology overview and description.
+
 ## [Server roles and database tables](Role Concept)
 Associations between major server roles and database tables.
 
