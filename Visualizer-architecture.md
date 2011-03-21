@@ -30,6 +30,9 @@ General rule of thumb is to choose as little of different technologies as possib
 ### HTML/CSS
 The core of the visualizer will be handled by HTML and CSS, the way any web page is handled these days.
 
+### php
+Php will probably be needed for querying the database, or reading messages sent to the visualizer for information access.
+
 ### Javascript
 The scripting language of Web today. Although the majority of Javascript will be handled by the jQuery and other libraries, there is still a possibility that some elements will rely on Javascript only.
 
