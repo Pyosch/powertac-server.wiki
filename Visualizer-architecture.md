@@ -36,10 +36,10 @@ Php will probably be needed for querying the database, or reading messages sent 
 ### Javascript
 The scripting language of Web today. Although the majority of Javascript will be handled by the jQuery and other libraries, there is still a possibility that some elements will rely on Javascript only.
 
-### jQuery / jQuery UI
+#### jQuery / jQuery UI
 Rich Javascript library with many usable widgets. Most, if not all of the UI elements will be handled with jQuery UI widgets.
 
-### Flot
+#### Flot
 Flot is a Javascript library oriented on graphs and plotting. All of the graphs and charts in the visualizer will be handled by this library.
 
 ### Grails / Groovy
