@@ -1,3 +1,4 @@
+[_up_](Development-Roadmap)<br/>
 The original "Liquidity Provider" basically fed bids in to the wholesale market from a body of historical price data that was correlated with historical consumption data. But we are not using historical consumption data any more, we are using our own customer models. Brokers need to learn about the relationships among weather data, tariff terms, customer behavior, and market prices. If we use historical market prices without the corresponding historical consumption data, there will be nothing to learn, and therefore no way for brokers to formulate competitive yet profitable tariffs, and then trade effectively in the wholesale market to serve their customers. 
 
 Therefore, the Power TAC simulation will use "GenCo" models, and possibly a wholesale buyer, to support the wholesale side of the forward market, and potentially the balancing market as well.
