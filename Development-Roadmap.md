@@ -36,8 +36,11 @@ Customers run their simulation model at the beginning of a timeslot, and report 
 ### [Server initialization](Server-initialization-story)
 The server starts up, creates some number of timeslots and sets other variable parameters, creates and initializes customer models, initializes server components, prepares for broker login.
 
+### [Wholesale power sources](Wholesale-power-story)
+Wholesale buyers and sellers operate in the forward market, and potentially in the balancing market. In the market prototype, this role was called "Liquidity Provider" -- it used historical price data to limit prices in the wholesale market by buying and selling.
+
 ### [Forward market trading](Forward-market-trading-story)
-Brokers and the Liquidity Provider bid in the forward market across multiple timeslots, the market is cleared, transactions are posted, public information is broadcast to all brokers, and updated positions are routed to respective brokers.
+Brokers, along with wholesale power providers (GenCos) (and potentially buyers), bid in the forward market across multiple timeslots, the market is cleared periodically, transactions are posted, public information is broadcast to all brokers, and updated positions are routed to respective brokers.
 
 ### [Simple balancing](Simple-balancing-story)
 Customer consumption and production and current-timeslot market positions are summed to determine balance for individual brokers and in aggregate. A simple penalty is charged for imbalance, transactions are run, and brokers are notified of the outcome.
