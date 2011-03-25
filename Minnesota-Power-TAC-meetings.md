@@ -1,5 +1,16 @@
 ## Spring semester 2011
 
+#### 25 March 2011, Keller 4-204C, 16:30
+_Agenda:_
+
+* Update on [project status](http://power-tac-developers.975333.n3.nabble.com/Project-status-mid-March-2011-td2694443.html)
+* Update on weather service - Erik
+* Update on broker - Nguyen
+* Update on Distribution Utility - Travis
+* Look at new GenCo model and discuss
+* Load forecasting - Joe (if he can make it)
+* Resolve problems, make sure everyone has something to do.
+
 #### 11 March 2011, Keller 4-204C, 16:30
 _Agenda:_
 
