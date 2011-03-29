@@ -10,8 +10,8 @@ On time slot change the CC triggers the forward market to clear all orderbooks. 
 
 After the clearing the following steps are performed:
 
-* Clearing price and volume are publicly broadcast
-* Brokers are informed about executed transactions
-* The necessary updates of cash and positions are performed
+* Clearing price and volume are publicly broadcast (public information)
+* Brokers are informed about their own executed transactions (private information)
+* Market transactions of individual brokers are reported to the accounting service which has to perform the  necessary updates of cash and positions
 * Depending on the market configuration all uncleared orders may be deleted
 * The competition controller is triggered to disable the cleared time slot and enable the time slot 24 hours ahead
