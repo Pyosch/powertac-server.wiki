@@ -106,9 +106,10 @@ Each entry should give name, location, role, and tasks they have committed to. P
 
 ### Daniel Schnurr
 * Location: Karlsruhe, Germany (KIT)
-* Roles: Student at KIT working on the bachelor thesis "Electronic Negotiation in a Multi-Agent Energy Trading Competition"
+* Roles: Student at KIT working on the wholesale market
 * Responsibilities:
-  * Implementation of a first negotiation prototype for Power TAC
+  * Implementation a period market clearing auctioneer-plugin
+  * Bachelor thesis about "Electronic Negotiation in a Multi-Agent Energy Trading Competition"
 
 ### Alexander Schuller
 * Location: Karlsruhe, Germany (KIT)
