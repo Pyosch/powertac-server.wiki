@@ -42,7 +42,7 @@ After downloading additional dependencies and plugins the server will initialize
 
 Browse to [[http://localhost:8080/powertac-server]] to check that your server is up and running correctly. Here you can set up local competitions in order to test your own Power TAC client. 
 
-## Downloading and running the PowerTAC Grails Demo Agent
+## Downloading and running the Power TAC Grails Demo Agent
 
 1. `cd /your/target/checkout/directory`
 2. `git clone https://github.com/powertac/powertac-demo-agent-grails.git`      
