@@ -20,7 +20,7 @@ In order to get familiar with the grails framework we're using and to fully unde
 
 If you're contributing, please read and follow our [[Development Policies|https://github.com/powertac/server/wiki/Development-policies]] completely.
             
-## Downloading and running the PowerTAC Server
+## Downloading and running the Power TAC Server
                                                                          
 1. `cd /your/target/checkout/directory`
 2. `git clone https://github.com/powertac/powertac-server.git`           
@@ -40,9 +40,19 @@ After downloading additional dependencies and plugins the server will initialize
 
 `Server running. Browse to http://localhost:8080/powertac-server`
 
-Browse to [[http://localhost:8080/powertac-server]] to check that your server is up and running correctly. Here you can set up local competitions in order to test your own PowerTAC client. 
+Browse to [[http://localhost:8080/powertac-server]] to check that your server is up and running correctly. Here you can set up local competitions in order to test your own Power TAC client. 
 
-A PowerTAC Client getting started tutorial will be posted here soon.                                       
+## Downloading and running the PowerTAC Grails Demo Agent
+
+1. `cd /your/target/checkout/directory`
+2. `git clone https://github.com/powertac/powertac-demo-agent-grails.git`      
+3. `cd powertac-demo-agent-grails`
+4. `grails run-app` or, if you are running the server and client on the same machine: `grails -Dserver.port=9090 run-app`
+
+Browse to [[http://localhost:9090/powertac-demo-agent-grails]] to check that the demo agent is running correctly. 
+
+1. You will have to enter a valid web-app destination if you're running a tournament configuration. Since you are most likely to run a research configuration, enter the URL of your local Power TAC server [[http://localhost:8080/powertac-server]] if necessary.
+2. On your Power TAC server, you will need to create an account for your Broker or use the "defaultBroker" which is already setup for you. (NOTE: UI for Broker registration coming soon)
 
 ## Developing Custom PowerTAC Plugins (Customer, Auctioneer, Weather, etc.)                                      
 Please refer to the [[plugin development getting started guide|Plugin-development-getting-started]].                      
