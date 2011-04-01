@@ -3,7 +3,7 @@
 ## Prerequisites
 * Required Software
 	* [[JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]]
-	* [[Grails 1.3.6|http://grails.org/Download]]
+	* [[Grails 1.3.7|http://grails.org/Download]]
 * Optional Software
 	* [[Git|http://git-scm.com]] 
 	* Integrated Development Environment. We recommend [[IntelliJ IDEA v10|http://www.jetbrains.com/idea/nextversion/index.html]], [[NetBeans|http://netbeans.org/]], or [[SpringSource ToolSuite|http://www.springsource.com/developer/sts]] (a customized eclipse version with default support for Groovy and Grails)                        
