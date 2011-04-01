@@ -1,5 +1,15 @@
 ## Spring semester 2011
 
+#### 1 April 2011, Keller 4-204C, 16:30
+_Agenda:_
+
+* Update/demo on server status
+* Discussion of time and clock synchronization
+* Distribution Utility - Travis
+* Broker - Nguyen
+* Weather service - Erik, Josh
+* Broker communication process
+
 #### 25 March 2011, Keller 4-204C, 16:30
 _Agenda:_
 
