@@ -44,8 +44,6 @@ The top-level package name for all Power TAC code will be `org.powertac`. Becaus
 ## Third-Party packages
 Third-party Grails plugins may be used after careful testing, as long as they are automatically resolvable with the Grails dependency resolution process. If a plugin is going to be used by multiple Power TAC plugins, be sure you test with all of them, and that dependency versions are kept in sync.
 
-We will provide a separate package with commonly used libraries, including Repast Simphony, so you will not have to include these libraries within your module. (JEC - I don't know what this means.)
-
 -----
 ## Issue Tracking
 We use [GitHub's issue tracking system](https://github.com/powertac/powertac-server/issues).
