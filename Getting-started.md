@@ -18,7 +18,7 @@ In order to get familiar with the grails framework we're using and to fully unde
 	* [[Git|http://gitref.org/]]
 	* [[Github usage|http://help.github.com/]]
 
-If you're contributing, please read and follow our [[Development Policies|https://github.com/powertac/server/wiki/Development-policies]] completely.
+If you're contributing, please read and follow our [[Development Policies|https://github.com/powertac/powertac-server/wiki/Development-policies]] completely.
             
 ## Downloading and running the Power TAC Server
                                                                          
