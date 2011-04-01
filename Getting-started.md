@@ -35,6 +35,7 @@ If you're contributing, please read and follow our [[Development Policies|https:
     7. `git clone https://github.com/powertac-plugins/powertac-physical-environment.git`
 4. `cd powertac-server`
 5. `grails run-app`
+6. Should the process fail because a Spring Security dependency is missing, re-run `grails run-app` and it will download the necessary dependencies.
 
 After downloading additional dependencies and plugins the server will initialize itself, start locally on your computer, and indicate its ready state:
 
