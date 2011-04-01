@@ -48,7 +48,7 @@ Each entry should give name, location, role, and tasks they have committed to. P
 ### Josh Edeen
 * Location: Minneapolis, USA (Minnesota)
 * Roles: UofM student working on Power TAC
-* Responsibilities: Web application
+* Responsibilities: Physical Environment Model
 
 ### Ryan Finneman
 * Location: Minneapolis, USA (Minnesota)
