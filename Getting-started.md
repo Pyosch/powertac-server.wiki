@@ -23,8 +23,16 @@ If you're contributing, please read and follow our [[Development Policies|https:
 ## Downloading and running the PowerTAC Server
                                                                          
 1. `cd /your/target/checkout/directory`
-2. `git clone --recursive https://github.com/powertac/powertac-server.git`           
+2. `git clone https://github.com/powertac/powertac-server.git`           
 3. Alternatively you may [[download the latest source code snapshot|http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-server/]].
+4. Repeat Step 2 or 3 for
+    1. `git clone https://github.com/powertac-plugins/powertac-common.git`
+    2. `git clone https://github.com/powertac-plugins/powertac-server-interface.git`
+    3. `git clone https://github.com/powertac-plugins/powertac-web-app.git`
+    4. `git clone https://github.com/powertac-plugins/powertac-random.git`
+    5. `git clone https://github.com/powertac-plugins/powertac-genco.git`
+    6. `git clone https://github.com/powertac-plugins/powertac-accounting-service.git`
+    7. `git clone https://github.com/powertac-plugins/powertac-physical-environment.git`
 4. `cd powertac-server`
 5. `grails run-app`
 
