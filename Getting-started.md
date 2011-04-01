@@ -54,5 +54,5 @@ Browse to [[http://localhost:9090/powertac-demo-agent-grails]] to check that the
 1. You will have to enter a valid web-app destination if you're running a tournament configuration. Since you are most likely to run a research configuration, enter the URL of your local Power TAC server [[http://localhost:8080/powertac-server]] if necessary.
 2. On your Power TAC server, you will need to create an account for your Broker or use the "defaultBroker" which is already setup for you. (NOTE: UI for Broker registration coming soon)
 
-## Developing Custom PowerTAC Plugins (Customer, Auctioneer, Weather, etc.)                                      
+## Developing Custom Power TAC Plugins (Customer, Auctioneer, Weather, etc.)                                      
 Please refer to the [[plugin development getting started guide|Plugin-development-getting-started]].                      
