@@ -33,6 +33,7 @@ If you're contributing, please read and follow our [[Development Policies|https:
     5. `git clone https://github.com/powertac-plugins/powertac-genco.git`
     6. `git clone https://github.com/powertac-plugins/powertac-accounting-service.git`
     7. `git clone https://github.com/powertac-plugins/powertac-physical-environment.git`
+    7. `git clone https://github.com/powertac-plugins/powertac-broker-default.git`
 4. `cd powertac-server`
 5. `grails run-app`
 6. Should the process fail because a Spring Security dependency is missing, re-run `grails run-app` and it will download the necessary dependencies.
