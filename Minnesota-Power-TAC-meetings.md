@@ -1,5 +1,13 @@
 ## Spring semester 2011
 
+#### 8 April 2011, Keller 4-204C, 16:30
+_Agenda:_
+
+* Update on server status
+* Weather service - Erik and Josh
+* Broker timing and pause-mode - Dan
+* Distribution Utility - Travis
+
 #### 1 April 2011, Keller 4-204C, 16:30
 _Agenda:_
 
