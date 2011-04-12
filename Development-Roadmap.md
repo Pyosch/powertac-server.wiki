@@ -18,8 +18,6 @@ It's the beginning of the game. The default tariff is composed and published, pr
 ### [Customer setup](Customer-setup-story)
 It's the beginning of the game, before brokers are connected. The customer models start up, and get subscribed to the initial default tariff.
 
-Complete on 13 March 2011.
-
 ### [Weather data publication](Weather-data-publication-story)
 Every hour, a new weather report is sent to all brokers. Every 24 hours, a new 48-hour weather forecast is sent to all brokers.
 
