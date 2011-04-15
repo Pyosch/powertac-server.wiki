@@ -1,5 +1,15 @@
 ## Spring semester 2011
 
+#### 15 April 2011, Keller 4-204C, 16:30
+_Agenda:_
+
+* Content and target date for beta release, end of April
+* Weather service update - Erik and Josh
+* Pause-mode status - Dan
+* Distribution Utility - Travis
+* Wind-park GenCo - Ryan
+* Demo broker - Nguyen
+
 #### 8 April 2011, Keller 4-204C, 16:30
 _Agenda:_
 
