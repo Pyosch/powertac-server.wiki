@@ -1,5 +1,16 @@
 ## Spring semester 2011
 
+#### 29 April 2011, Keller 4-204C, 16:30
+_Agenda:_
+
+* Review current status and progress toward beta release
+* Understand the problem of stale objects in Grails and how to avoid them
+* Pause-mode status - Dan
+* Distribution utility - Travis
+* Demo broker - Nguyen/John
+* Wind-part GenCo - Ryan
+* Weather service - Erik and Josh
+
 #### 22 April 2011, Keller 4-204C, 16:30
 _Agenda:_
 
