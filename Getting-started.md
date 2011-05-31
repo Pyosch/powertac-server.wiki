@@ -37,7 +37,7 @@ If you're contributing, please read and follow our [[Development Policies|https:
     7. `git clone https://github.com/powertac-plugins/powertac-household-customer.git`
     7. `git clone https://github.com/powertac-plugins/powertac-physical-environment.git`
     7. `git clone https://github.com/powertac-plugins/powertac-distribution-utility.git`
-    7. `git clone https://github.com/powertac-plugins/powertac-broker-default.git`
+    7. `git clone https://github.com/powertac-plugins/powertac-default-broker.git`
     7. `git clone https://github.com/powertac-plugins/powertac-visualizer.git`
 4. `cd powertac-server`
 5. `grails run-app`
