@@ -40,11 +40,9 @@ After cloning the git repository, *always* start a new local branch before you s
 ### Package (namespace) usage
 The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages.
 
------
 ## Third-Party packages
 Third-party Grails plugins may be used after careful testing, as long as they are automatically resolvable with the Grails dependency resolution process. If a plugin is going to be used by multiple Power TAC plugins, be sure you test with all of them, and that dependency versions are kept in sync.
 
------
 ## Issue Tracking
 We use [GitHub's issue tracking system](https://github.com/powertac/powertac-server/issues).
 
@@ -80,11 +78,9 @@ If you have made a completion estimate and are unable to meet it, please add a c
 ### Resolving an issue
 For all but the most trivial issues, the fix should be confirmed by a second person before the issue is closed. If the fix is the subject of a pull request, then the second person is the one responding to the pull request. In any case, the issue should be closed with a comment describing how the fix was confirmed.
 
------
 ## Testing
 Grails is a dynamic language that does little compile-time code analysis. As a result, careful unit and integration testing is the first line of defense against nasty surprises at the system level.
 
------
 ## Committing Code
 * Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]
     * Especially make sure you understand how **submodules** work (Submodules on [[Pro Git|http://progit.org/book/ch6-6.html]], [[Git Book|http://book.git-scm.com/5_submodules.html]] or some recent blog posts like [[http://longair.net/blog/2010/06/02/git-submodules-explained/]] or [[http://pacific.mpi-cbg.de/wiki/index.php/Git_submodule_tutorial]])
@@ -92,3 +88,34 @@ Grails is a dynamic language that does little compile-time code analysis. As a r
 * When new work or bugfixes are ready for general consumption, issue a pull request on the fork, and one of the "owner group" will do the inspection, merge, and testing, and commit your changes to the master branch (the development trunk).
 * In order to commit code, you should be a collaborator on the repository you are working on. You can always commit code to your own fork. In order to become a collaborator on one of the shared archives, ask for collaboration rights.
 * If you intend to push changes to a shared master branch rather than your own fork, be sure you know what you are doing and completely understand the consequences.
+
+## Creating a release package
+A release package contains packaged versions of the server, the demo broker, and all plugins, along with descriptive documentation in the form of release notes that describe the capabilities of the release and list know outstanding issues.
+
+Here's a step-by-step process for creating a release package:
+
+1. Make sure your master branch is up to date. Because of the need to change the config in the release, you don't what to have to merge from the release back to the master.
+2. Make sure the plugin.xml file is NOT in the master branch. That gets created automatically during the packaging process on the release branch, and does not need to be committed.
+3. On the master branch, update plugin version id in the plugin descriptor for each plugin that has changed since the last release.
+4. Make sure your .grails/settings.groovy contains your repository credentials. Here's an example:
+```groovy
+grails.project.dependency.distribution = {
+  remoteRepository(id: "powertacPlugins", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-release-local/") {
+    authentication username: "actual-username", password: "actual-password"
+  }
+  remoteRepository(id: "powertacPluginSnapshots", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-snapshot-local/") {
+    authentication username: "actual-username", password: "actual-password"
+  }
+}
+```
+5. Install the maven-publisher plugin, even if it's already there.
+6. Once the master branch is in good shape, commit and push it.
+7. For each plugin, sorted topologically by dependency (start with common and random, which have no dependencies):
+    1.  Create a new branch for the release (such as release-0.3) in the server and each plugin (git checkout -b release-0.3).
+    2. test and commit locally.
+    3. in BuildConfig.groovy, remove the grails.project.dependency.distribution clause.
+    4. in server/../BuildConfig.groovy, remove the local plugin dependencies, and replace them with repository dependencies using install-plugin. It's not necessary to do this for the plugins, because they will not be used independently.
+    5. publish as
+       ```
+       grails maven-deploy --repository=powertacPlugins
+       ```
