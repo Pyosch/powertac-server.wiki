@@ -97,7 +97,7 @@ Here's a step-by-step process for creating a release package:
 1. Make sure your master branch is up to date. Because of the need to change the config in the release, you don't what to have to merge from the release back to the master.
 2. Make sure the plugin.xml file is NOT in the master branch. That gets created automatically during the packaging process on the release branch, and does not need to be committed.
 3. On the master branch, update plugin version id in the plugin descriptor for each plugin that has changed since the last release.
-4. Make sure your .grails/settings.groovy contains your repository credentials. Here's an example:
+4. Make sure your .grails/settings.groovy contains your repository credentials (you need an account on the KIT artifactory system). Here's an example:
 ```groovy
 grails.project.dependency.distribution = {
   remoteRepository(id: "powertacPlugins", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-release-local/") {
@@ -113,9 +113,19 @@ grails.project.dependency.distribution = {
 7. For each plugin, sorted topologically by dependency (start with common and random, which have no dependencies):
     1.  Create a new branch for the release (such as release-0.3) in the server and each plugin (git checkout -b release-0.3).
     2. test and commit locally.
-    3. in BuildConfig.groovy, remove the grails.project.dependency.distribution clause.
-    4. in server/../BuildConfig.groovy, remove the local plugin dependencies, and replace them with repository dependencies using install-plugin. It's not necessary to do this for the plugins, because they will not be used independently.
+    3. in BuildConfig.groovy, remove the grails.project.dependency.distribution clause. Note that this step will go away once it has been completed on all plugins.
     5. publish as
        ```
        grails maven-deploy --repository=powertacPlugins
        ```
+    4. in server/../BuildConfig.groovy (and in demo-agent-grails), remove the local plugin dependencies, and replace them with repository dependencies using install-plugin. It's not necessary to do this for the plugins, because they will not be used independently. *Do not commit this change to the master branch.*
+8. The powertac-server and powertac-demo-agent-grails packages are not plugins. Once all the plugins are packaged and installed in the server and demo agent, you package those as
+    ```
+    grails war
+    ```
+which creates a .war file for distribution. This file does not get published in the artifactory, but instead is distributed along with the release notes to users.
+9. Test the distribution by setting up a local install of tomcat6, and deploy the .war file. That should retrieve all the plugins automatically the first time you run it. Note that you may want to adjust the memory limits within tomcat by setting 
+    ```
+    JAVA_OPTS="-XX:MaxPermSize=1024M -Xmx1024M"
+    ```
+in /tomcat/bin/setenv.sh (you may need to create this file if it's not already there).
