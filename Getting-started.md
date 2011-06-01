@@ -29,16 +29,17 @@ If you're contributing, please read and follow our [[Development Policies|https:
     1. `git clone https://github.com/powertac-plugins/powertac-common.git`
     2. `git clone https://github.com/powertac-plugins/powertac-server-interface.git`
     3. `git clone https://github.com/powertac-plugins/powertac-web-app.git`
-    7. `git clone https://github.com/powertac-plugins/powertac-style.git`
-    4. `git clone https://github.com/powertac-plugins/powertac-random.git`
-    5. `git clone https://github.com/powertac-plugins/powertac-genco.git`
-    5. `git clone https://github.com/powertac-plugins/powertac-auctioneer-pda.git`
-    6. `git clone https://github.com/powertac-plugins/powertac-accounting-service.git`
-    7. `git clone https://github.com/powertac-plugins/powertac-household-customer.git`
-    7. `git clone https://github.com/powertac-plugins/powertac-physical-environment.git`
-    7. `git clone https://github.com/powertac-plugins/powertac-distribution-utility.git`
-    7. `git clone https://github.com/powertac-plugins/powertac-default-broker.git`
-    7. `git clone https://github.com/powertac-plugins/powertac-visualizer.git`
+    4. `git clone https://github.com/powertac-plugins/powertac-style.git`
+    5. `git clone https://github.com/powertac-plugins/powertac-random.git`
+    6. `git clone https://github.com/powertac-plugins/powertac-genco.git`
+    7. `git clone https://github.com/powertac-plugins/powertac-auctioneer-pda.git`
+    8. `git clone https://github.com/powertac-plugins/powertac-accounting-service.git`
+    9. `git clone https://github.com/powertac-plugins/powertac-household-customer.git`
+    10. `git clone https://github.com/powertac-plugins/powertac-physical-environment.git`
+    11. `git clone https://github.com/powertac-plugins/powertac-distribution-utility.git`
+    12. `git clone https://github.com/powertac-plugins/powertac-default-broker.git`
+    13. `git clone https://github.com/powertac-plugins/powertac-visualizer.git`
+    14. `git clone https://github.com/powertac-plugins/powertac-db-stuff.git`
 4. `cd powertac-server`
 5. `grails run-app`
 6. Should the process fail because a Spring Security or some other dependency is missing, re-run `grails run-app` and it should download the necessary dependencies.
