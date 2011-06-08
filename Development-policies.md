@@ -94,7 +94,7 @@ A release package contains packaged versions of the server, the demo broker, and
 
 Here's a step-by-step process for creating a release package:
 
-1. Make sure your master branch is up to date. Because of the need to change the config in the release, you don't what to have to merge from the release back to the master.
+1. Make sure your master branch is up to date. Because of the need to change the config in the release, you don't want to have to merge from the release back to the master.
 2. Make sure the plugin.xml file is NOT in the master branch. That gets created automatically during the packaging process on the release branch, and does not need to be committed.
 3. On the master branch, update plugin version id in the plugin descriptor for each plugin that has changed since the last release.
 4. Make sure your .grails/settings.groovy contains your repository credentials (you need an account on the KIT artifactory system). Here's an example:
