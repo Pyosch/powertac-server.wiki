@@ -108,12 +108,12 @@ grails.project.dependency.distribution = {
   }
 }
 ```
+3. In BuildConfig.groovy, remove the grails.project.dependency.distribution clause. Note that this step will go away once it has been completed on all plugins.
 5. Install the maven-publisher plugin, even if it's already there, to get the latest version.
 6. Once the master branch is in good shape, test it, then commit and push it.
 7. For each plugin, sorted topologically by dependency (start with common and random, which have no dependencies):
     1.  Create a new branch for the release (such as release-0.3) in the server and each plugin (git checkout -b release-0.3).
     2. Blow away the directory ~/.grails/1.3.7/projects/plugin-name. Failure to do this will cause build problems because apparently transitive dependencies are expressed differently when using inline (local) dependencies rather than maven dependencies.
-    3. In BuildConfig.groovy, remove the grails.project.dependency.distribution clause. Note that this step will go away once it has been completed on all plugins.
     4. Also in BuildConfig.groovy, remove all inline (local) dependencies specified using grails.plugin.location, and add them back using the plugins clause inside grails.project.dependency.resolution. Do NOT use grails install-plugin. See powertac-server-interface for a working example.
     2. Build, test and commit locally.
     5. publish as
