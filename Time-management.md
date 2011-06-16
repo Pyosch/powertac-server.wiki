@@ -15,7 +15,10 @@ Other entities can retrieve the current time, or can post actions to be executed
 
 Time is represented as milliseconds since epoch in the UTC timezone, as in Unix/Linux. For convenience in representation, we use the joda.org time library. The basic type used to represent absolute time is org.joda.time.Instant. To see some examples of time representation, see org.powertac.common.TimeServiceSchedTest, under test/integration in the powertac-common repo.
 
-### Pausing
+### Pausing the clock
+If we run an aggressive schedule, there will be times when the server does not complete all its actions within the period allotted to a timeslot. Also, for debugging purposes and to support GUI-controlled agents, it may be useful to allow a broker to request a pause in the clock. Here is a scheme that is intended to support both needs:
+
+[[figures/new-timer.png]]
 
 ## General competition timeline 
 
