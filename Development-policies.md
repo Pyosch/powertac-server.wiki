@@ -83,7 +83,7 @@ Grails is a dynamic language that does little compile-time code analysis. As a r
 
 ## Committing Code
 * Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]
-    * Especially make sure you understand how **submodules** work (Submodules on [[Pro Git|http://progit.org/book/ch6-6.html]], [[Git Book|http://book.git-scm.com/5_submodules.html]] or some recent blog posts like [[http://longair.net/blog/2010/06/02/git-submodules-explained/]] or [[http://pacific.mpi-cbg.de/wiki/index.php/Git_submodule_tutorial]])
+    * For now, we are not using submodules, but if you want to know how **submodules** work, see (Submodules on [[Pro Git|http://progit.org/book/ch6-6.html]], [[Git Book|http://book.git-scm.com/5_submodules.html]] or some recent blog posts like [[http://longair.net/blog/2010/06/02/git-submodules-explained/]] or [[http://pacific.mpi-cbg.de/wiki/index.php/Git_submodule_tutorial]])
 * All substantial work should be done on a branch or fork (forks are generally easier), and preferably merged by someone else, for two reasons: (1) it allows you to commit partially-completed work and share development with a colleague before the work is complete, and (2) it forces someone else to look at your code and run your tests before it becomes generally available.
 * When new work or bugfixes are ready for general consumption, issue a pull request on the fork, and one of the "owner group" will do the inspection, merge, and testing, and commit your changes to the master branch (the development trunk).
 * In order to commit code, you should be a collaborator on the repository you are working on. You can always commit code to your own fork. In order to become a collaborator on one of the shared archives, ask for collaboration rights.
@@ -116,16 +116,20 @@ grails.project.dependency.distribution = {
     2. Blow away the directory ~/.grails/1.3.7/projects/plugin-name. Failure to do this will cause build problems because apparently transitive dependencies are expressed differently when using inline (local) dependencies rather than maven dependencies.
     4. Also in BuildConfig.groovy, remove all inline (local) dependencies specified using grails.plugin.location, and add them back using the plugins clause inside grails.project.dependency.resolution. Do NOT use grails install-plugin. See powertac-server-interface for a working example.
     2. Build, test and commit locally.
-    5. publish as
+    5. Publish as
        ```
        grails maven-deploy --repository=powertacPlugins
+       ```
+    6. Push the new release branch back to github as
+       ```
+       git push origin release-0.3
        ```
 8. The powertac-server and powertac-demo-agent-grails packages are not plugins. Once all the plugins are packaged and installed in the server and demo agent, you package those as
     ```
     grails war
     ```
 which creates a .war file for distribution. This file does not get published in the artifactory, but instead is distributed along with the release notes to users.
-9. Test the distribution by setting up a local install of tomcat6, and deploy the .war file. That should retrieve all the plugins automatically the first time you run it. Note that you may want to adjust the memory limits within tomcat by setting 
+10. Test the distribution by setting up a local install of tomcat6, and deploy the .war file. That should retrieve all the plugins automatically the first time you run it. Note that you may want to adjust the memory limits within tomcat by setting 
     ```
     JAVA_OPTS="-XX:MaxPermSize=1024M -Xmx1024M"
     ```
