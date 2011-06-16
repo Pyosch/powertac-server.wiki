@@ -18,7 +18,7 @@ Time is represented as milliseconds since epoch in the UTC timezone, as in Unix/
 ### Pausing the clock
 If we run an aggressive schedule, there will be times when the server does not complete all its actions within the period allotted to a timeslot. Also, for debugging purposes and to support GUI-controlled agents, it may be useful to allow a broker to request a pause in the clock. Here is a scheme that is intended to support both needs:
 
-[[figures/new-timer.png]]
+[[figures/new-timer.png|width=700px]]
 
 ## General competition timeline 
 
