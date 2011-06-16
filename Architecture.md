@@ -18,10 +18,8 @@ Game visualizer overview, technology overview and description.
 ## [Server roles and database tables](Role Concept)
 Associations between major server roles and database tables.
 
-## Time management
-The CompetitionController sets up the TimeService to keep simulation time. Other entities can retrieve the current time, or can post actions to be executed at a later time. Several convenience constants are also provided, such as HOUR, DAY, and WEEK. Simulation time is derived from system time by a simple formula, so the parameters can be communicated to brokers, who may then keep their own time. This will keep server and brokers synchronized within milliseconds as long as all platforms are running ntp.
-
-Time is represented as milliseconds since epoch in the UTC timezone, as in Unix/Linux. For convenience in representation, we use the joda.org time library. The basic type used to represent absolute time is org.joda.time.Instant. To see some examples of time representation, see org.powertac.common.TimeServiceSchedTest, under test/integration in the powertac-common repo.
+## [[Time management]]
+How simulation time is measured and managed.
 
 ##[[Tariffs and Contracts|Tariff-representation]]
 Tariffs are published and revoked by the brokers. Customers can subscribe or negotiate a published tariff. A subscribed tariff is a contract and lasts one or more days. As the accounting service is responsible for storing tariffs and logging contract relationships it acts as an intermediary entity between brokers and customers.
