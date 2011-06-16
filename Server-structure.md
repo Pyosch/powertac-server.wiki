@@ -5,8 +5,8 @@ The Power TAC server is built on the Grails application framework, using a minim
 
 Here is a topological sort of plugin dependencies as of Release 0.3, mid-June 2011:
 
-1. powertac-random-0.2, powertac-common-0.10, powertac-db-stuff-0.3.0
-2. powertac-server-interface-0.2, powertac-demo-agent-grails, powertac-weather-server
+1. powertac-random-0.2, powertac-common-0.10, powertac-db-stuff-0.3.0, powertac-style-0.2
+2. powertac-server-interface-0.2, powertac-web-app-0.1, powertac-demo-agent-grails, powertac-weather-server
 3. powertac-accounting-service-0.4, powertac-genco-0.2, powertac-household-customer-0.2, powertac-visualizer-0.1, powertac-physical-environment-0.1
 4. powertac-auctioneer-pda-0.2, powertac-default-broker-0.2, powertac-distribution-utility-0.1
 5. powertac-server
