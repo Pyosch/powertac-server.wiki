@@ -1,3 +1,20 @@
+## Simulation clock
+The CompetitionController sets up the TimeService to keep simulation time by setting four parameters: 
+* `base` is the start of the simulated time period represented within the simulation.
+* `start` is the wall-clock time at which the simulation starts.
+* `rate` is the ratio of time progress inside the simulation to progress outside. So if rate=600, then time passes 600 times faster in the simulation than in the real world. This rate compresses an hour into 6 seconds.
+* `modulo` is the smallest increment of time represented in the simulation environment. Typically this is the length of a timeslot.
+
+The current simulation time is computed as
+```
+    simTime = (base + (currentTime - start) * rate)
+```
+truncated to the last time when simTime % modulo = 0.
+
+Other entities can retrieve the current time, or can post actions to be executed at a later time. Several convenience constants are also provided, such as HOUR, DAY, and WEEK. Simulation time is derived from system time by a simple formula, so the parameters can be communicated to brokers, who may then keep their own time. This will keep server and brokers synchronized within milliseconds as long as all platforms are running ntp.
+
+Time is represented as milliseconds since epoch in the UTC timezone, as in Unix/Linux. For convenience in representation, we use the joda.org time library. The basic type used to represent absolute time is org.joda.time.Instant. To see some examples of time representation, see org.powertac.common.TimeServiceSchedTest, under test/integration in the powertac-common repo.
+
 ## General competition timeline 
 
 The timeline is represented by timeslots of an equal duration 
