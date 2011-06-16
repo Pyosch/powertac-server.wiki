@@ -14,7 +14,6 @@ During each timeslot, the CC must coordinate the activities of other server comp
 ### [End of Game](End-of-Game)
 At the conclusion of a game, the CC must disconnect the brokers, determine Broker rankings, generate and save game summary data, and dump the game database.
 
------
 ## Scenarios initiated by a Broker
 
 ### [Publish Tariff](Publish-Tariff)
@@ -29,7 +28,6 @@ Brokers with variable-rate Tariffs need to publish an HourlyCharge for each time
 ### [Place wholesale market order](Wholesale-market-transactions)
 Brokers can submit buy / sell orders to the wholesale market.
 
------
 ## Scenarios initiated by a Customer
 
 ### [Switch subscription](Switch-Subscription)
@@ -41,13 +39,11 @@ _CFL: Are these scenarios really initiated by the Customer? I was always imagini
 
 At the beginning of each timeslot, when requested by the CompetitionController, each Customer model must retrieve data, run its models, and report results.
 
------
 ## Scenarios initiated by the Distribution Utility
 
 ### [Completion of customer modeling actions](Distribution-Utility-start-of-timeslot)
 During each timeslot, after Customer models have run their models to determine consumption and production, the Distribution Utility must run its balancing process and settle the balancing market, post bank transactions, and notify brokers of the results.
 
------
 ## Scenarios initiated by the Web App
 
 ### [Initial subscription for clients](Initial-subscription)
