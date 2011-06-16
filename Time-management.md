@@ -1,12 +1,12 @@
 ## Simulation clock
 The CompetitionController sets up the TimeService to keep simulation time by setting four parameters: 
+
 * `base` is the start of the simulated time period represented within the simulation.
 * `start` is the wall-clock time at which the simulation starts.
 * `rate` is the ratio of time progress inside the simulation to progress outside. So if rate=600, then time passes 600 times faster in the simulation than in the real world. This rate compresses an hour into 6 seconds.
 * `modulo` is the smallest increment of time represented in the simulation environment. Typically this is the length of a timeslot.
 
-The current simulation time is computed as
-```
+The current simulation time is computed as ```
     simTime = (base + (currentTime - start) * rate)
 ```
 truncated to the last time when simTime % modulo = 0.
