@@ -4,7 +4,6 @@
 * Required Software
 	* [[JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]]
 	* [[Grails 1.3.7|http://grails.org/Download]]
-* Optional Software
 	* [[Git|http://git-scm.com]] 
 	* Integrated Development Environment. We recommend [[IntelliJ IDEA v10|http://www.jetbrains.com/idea/nextversion/index.html]], [[NetBeans|http://netbeans.org/]], or [[SpringSource ToolSuite|http://www.springsource.com/developer/sts]] (a customized eclipse version with default support for Groovy and Grails)                        
 
@@ -14,7 +13,7 @@ In order to get familiar with the grails framework we're using and to fully unde
 * Grails
 	* [[Grails reference documentation|http://www.grails.org/doc/latest/]]
 	* [[Getting started with Grails, Second Edition|http://www.infoq.com/minibooks/grails-getting-started]]
-* Git (optional)
+* Git
 	* [[Git|http://gitref.org/]]
 	* [[Github usage|http://help.github.com/]]
 
@@ -24,8 +23,7 @@ If you're contributing, please read and follow our [[Development Policies|https:
                                                                          
 1. `cd /your/target/checkout/directory`
 2. `git clone https://github.com/powertac/powertac-server.git`           
-3. Alternatively you may [[download the latest source code snapshot|http://ibwhudson.iw.uni-karlsruhe.de/job/powertac-server/]].
-4. Repeat Step 2 or 3 for
+4. Repeat Step 2 for
     1. `git clone https://github.com/powertac-plugins/powertac-common.git`
     2. `git clone https://github.com/powertac-plugins/powertac-server-interface.git`
     3. `git clone https://github.com/powertac-plugins/powertac-web-app.git`
@@ -60,7 +58,7 @@ Browse to [[http://localhost:8080/powertac-server]] to check that your server is
 Browse to [[http://localhost:9090/powertac-demo-agent-grails]] to check that the demo agent is running correctly. 
 
 1. You will have to enter a valid web-app destination if you're running a tournament configuration. Since you are most likely to run a research configuration, enter the URL of your local Power TAC server [[http://localhost:8080/powertac-server]] if necessary.
-2. On your Power TAC server, you will need to create an account for your Broker or use the "defaultBroker" which is already setup for you. (NOTE: UI for Broker registration coming soon)
+2. In the default "research" mode, there is no need to create an account for your Broker. It should be able to log in without a password.
 
 ## Developing Custom Power TAC Plugins (Customer, Auctioneer, Weather, etc.)                                      
 Please refer to the [[plugin development getting started guide|Plugin-development-getting-started]].                      
