@@ -1,4 +1,4 @@
-# Background
+# Server refactoring
 
 At the time of the pilot competition in July 2011, there is a very strong interest in transitioning the server away from Grails/Groovy to Spring/Java, and in developing an agent platform in straight Java. The reasons for this are many:
 
