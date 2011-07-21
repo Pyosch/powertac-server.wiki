@@ -9,4 +9,14 @@ At the time of the pilot competition in July 2011, there is a very strong intere
 
 # Goal
 
-The goal of this phase of the project, then, is to migrate the existing Power TAC server away from Grails toward a pure Java platform. Ideally this can be done incrementally so the server will remain usable during the transition, we can use the existing server as an integration-testing framework, and the project will not be in jeapordy if some portions are not refactored by some deadline date.
+The goal of this phase of the project, then, is to migrate the existing Power TAC server away from Grails toward a pure Java platform. Ideally this can be done incrementally so the server will remain usable during the transition, we can use the existing server as an integration-testing framework, and the project will not be in jeopardy if some portions are not refactored by some deadline date.
+
+# Principles
+
+1. Extensibility demands a robust, well-supported and well-documented IOC (inversion of control) component framework. An example is Spring, which is also the foundation of Grails.
+1. Each simulation must record enough information about its operation to enable ex post data analysis to reconstruct (relevant) simulation events. Relevant events are those that immediately or eventually produce broker-visible effects, possibly with the exception of clock pauses. Note that this requirement does not imply the need for a relational database.
+1. In order to manage the learning curve, the basic server and all its APIs will be expressed in Java and Java annotations. Other languages (Groovy, Clojure, etc.) can be used in experimental modules for specific research purposes, but all the functionality of the basic server will be implemented in Java.
+1. Dependencies among modules must be strictly controlled, so that "lower-level" modules have no need to know about the structure or even the existence of higher-level modules. This will likely require liberal use of IOC patterns.
+
+# Ideas
+
