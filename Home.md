@@ -17,6 +17,9 @@ Find out how to set up a development environment and hook up to the various tool
 ## [[Development Policies]]
 Coding/Documentation guidelines, issue tracking, testing and committing code.
 
+## [[Server refactoring]]
+Ideas and discussion, leading to policy and process, for refactoring the Power TAC server away from Grails toward a Java/Spring platform.
+
 ## [[Development Roadmap]]
 
 ## [[Game Design|http://www.powertac.org/wiki/index.php/Game_Design]]
