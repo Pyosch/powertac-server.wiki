@@ -19,6 +19,7 @@ The goal of this phase of the project, then, is to migrate the existing Power TA
 1. In order to manage the learning curve, the basic server and all its APIs will be expressed in Java and Java annotations. Other languages (Groovy, Clojure, etc.) can be used in experimental modules for specific research purposes, but all the functionality of the basic server will be implemented in Java.
 1. Dependencies among modules must be strictly controlled, so that "lower-level" modules have no need to know about the structure or even the existence of higher-level modules. This will likely require liberal use of IOC patterns.
 1. The use of xml serialization for broker interaction should be preserved in order to maximize flexibility in technology choices for broker developers.
+1. Structure of domain objects should not be changed unless necessary, to minimize impact on broker developers. When changes are necessary, they need to be clearly documented, with code when feasible.
 
 # Ideas
 
