@@ -5,7 +5,7 @@ When we drop Hibernate, we need to accomodate the need to locate instances of va
 
 Other cases indicate a need for either direct object relationships, or some sort of lookup scheme.
 
-# Instances of `findByXx()`
+## Instances of findByXx()
 
 We will omit cases that appear in test code:
 
