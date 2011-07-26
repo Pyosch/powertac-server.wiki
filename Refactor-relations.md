@@ -1,3 +1,4 @@
+[_up_](Server-refactoring)
 # Refactoring existing relationships
 
 When we drop Hibernate, we need to accomodate the need to locate instances of various types. If we look through the server code, we can discover database queries as calls of the form `findByXx()`, `FindAllByXx()`, and `withCriteria()`. Many of these queries are finding instances by id for the purpose of refreshing an object in a new session/transaction, to avoid stale object problems. In virtually all cases, we can simply drop these.
