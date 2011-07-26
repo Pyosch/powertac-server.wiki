@@ -24,7 +24,8 @@ The goal of this phase of the project, then, is to migrate the existing Power TA
 
 # Ideas
 
-* Server state recording can be a separate process from server event logging, which is primarily intended to support understanding and debugging the server. This means that state recording can be done with binary serialized objects. It also means that some thought must be given to cascade effects in serializable objects.
+* Before we can eliminate the database, we must catalog [existing relations and queries](Refactor-relations) and develop a small number of "standard" refactorings for them.
+* [Server state recording](State-logging) can be a separate process from the existing server logging, which is primarily intended to support understanding and debugging the server. This means that state recording can be done with binary serialized objects. It also means that some thought must be given to cascade effects in serializable objects.
 * It might be easier to convert services (like TariffMarket and Accounting) after the domain types are converted.
 * We could start by changing domain types in grails-app/domain to java objects in src/java within existing modules.
 * Possibly the first task is to work out the state logging process, because it will need to be invoked in all the places where domain objects are created or modified. With that in hand, we can start converting domain objects.
