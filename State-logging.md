@@ -1,5 +1,4 @@
 [_up_](Server-refactoring)
-# Logging state and state change in the Power TAC server
 
 A critical requirement of the Power TAC server is that its state is recorded as it runs, to enable ex post analysis of various sorts.  The original design of the server relies on the relational database to record server state, and the audit-logging plugin is used to record changes to mutable domain objects. Some server state is not recorded in domain objects, due to mapping difficulties, although much of that is derived data, such as the map in TariffRateService used to map clock time to rates, or the expiration map in TariffSubscriptionService. These "services" exist only to keep data around without needing to map it into the database; the server would arguably be simpler and easier to understand if this data were not kept aside in this way.
 
