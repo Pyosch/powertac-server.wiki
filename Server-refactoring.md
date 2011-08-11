@@ -29,3 +29,4 @@ The goal of this phase of the project, then, is to migrate the existing Power TA
 * It might be easier to convert services (like TariffMarket and Accounting) after the domain types are converted.
 * We could start by changing domain types in grails-app/domain to java objects in src/java within existing modules.
 * Possibly the first task is to work out the state logging process, because it will need to be invoked in all the places where domain objects are created or modified. With that in hand, we can start converting domain objects.
+* We may want to specify visaulizer requirements as early as possible to avoid lock-out situations - example: in the current setup we are missing a message type for consumption broadcasting which also needs to be done by customer models
