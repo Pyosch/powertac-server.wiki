@@ -3,7 +3,7 @@
 At the time of the pilot competition in July 2011, there is a very strong interest in transitioning the server away from Grails/Groovy to Spring/Java, and in developing an agent platform in straight Java. The reasons for this are many:
 
 * *Architectural quality* -- Grails is a web-app framework, optimized for webserver interaction patterns. Power TAC is a long-running simulation with a simple web front-end, and a (conceptually) separate visualizer. It's a poor match, and many Grails features have been a clear hindrance to achieving our goals. For example, the breakdown into domain, services, controllers, and views has not been particularly useful for much of what we are doing.
-* *Robustness* -- The Power TAC server is not a prototype at this point, and it needs to become a rock-solid simulation platform that can run for months at a time without getting into trouble. The qualities that make Grails/Groovy a good platform for quick-response Web programming seem to be antithetical to this kind of robustness.
+* *Robustness* -- The Power TAC server is a somewhat flimsy prototype at this point, and it needs to become a rock-solid simulation platform that can run for months at a time without getting into trouble. The qualities that make Grails/Groovy a good platform for quick-response Web programming seem to be antithetical to this kind of robustness.
 * *Accessibility* -- Student developers need to be productive on specific problems with a relatively low learning curve. Most students know Java and can learn a component API, but do not know Groovy or Grails, both of which have significant learning curves, especially on the debugging side. Even experienced Grails developers are often mystified by the error messages they see.
 * *Performance* -- Groovy's casual programming style comes at the cost of a very significant performance penalty. This has already been an issue, and will be a bigger issue as models become more complex.
 
@@ -29,4 +29,10 @@ The goal of this phase of the project, then, is to migrate the existing Power TA
 * It might be easier to convert services (like TariffMarket and Accounting) after the domain types are converted.
 * We could start by changing domain types in grails-app/domain to java objects in src/java within existing modules.
 * Possibly the first task is to work out the state logging process, because it will need to be invoked in all the places where domain objects are created or modified. With that in hand, we can start converting domain objects.
-* We may want to specify visaulizer requirements as early as possible to avoid lock-out situations - example: in the current setup we are missing a message type for consumption broadcasting which also needs to be done by customer models
+* We may want to specify visualizer requirements as early as possible to avoid lock-out situations - for example, in the current setup we are missing a message type for consumption broadcasting which also needs to be done by customer models. (JEC - This info is in the tariff transactions.)
+
+# Practical issues
+
+It's not clear that an incremental refactoring will work. Grails may be built on Spring, but it is not really designed to co-exist with Spring components. If we drop the database, none of the existing services will work without significant change. The directory structure of components is different, and potentially much simpler for the Spring versions. Spring does not support anything quite like Grails plugins. Much of the dependency structure for the existing plugins is really only needed for running tests, and is ignored when running the simulator.
+
+Better, perhaps, to just get a basic Spring framework running with the Clock and CompetitionController, and then start pulling pieces over by converting to Java, replacing the database functionality with an [in-memory repository design](Repository-design), adding the state logging as we go.
