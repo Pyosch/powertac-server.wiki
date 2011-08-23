@@ -6,6 +6,8 @@ This page will record specific decisions, processes, and conventions regarding s
 
 The refactored server will be contained entirely in the github "Powertac" project. The "powertac-plugins" project on github is deprecated.
 
+Within a server component, Spring does not enforce the distinctions among domain objects, services, controllers, etc. as in Grails. These are useful for understanding the system, and therefore we will divide implementation among source directories called domain, services, test, and others that might make sense. A directory called "src" is equivalent to "uncategorized" and therefore there will no directory called "src".
+
 # Use of Spring auto-wiring capabilities
 
 Spring offers two types of code annotation that can greatly simplify the process of finding and injecting object references into a modular system like the Power TAC server:
