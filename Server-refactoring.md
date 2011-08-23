@@ -7,6 +7,8 @@ At the time of the pilot competition in July 2011, there is a very strong intere
 * *Accessibility* -- Student developers need to be productive on specific problems with a relatively low learning curve. Most students know Java and can learn a component API, but do not know Groovy or Grails, both of which have significant learning curves, especially on the debugging side. Even experienced Grails developers are often mystified by the error messages they see.
 * *Performance* -- Groovy's casual programming style comes at the cost of a very significant performance penalty. This has already been an issue, and will be a bigger issue as models become more complex.
 
+[Specific decisions and details on process and conventions](Refactoring-decisions) will be added as they are derived and tested.
+
 # Goal
 
 The goal of this phase of the project, then, is to migrate the existing Power TAC server away from Grails toward a pure Java platform. Ideally this can be done incrementally so the server will remain usable during the transition, we can use the existing server as an integration-testing framework, and the project will not be in jeopardy if some portions are not refactored by some deadline date.
