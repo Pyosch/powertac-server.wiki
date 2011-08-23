@@ -14,6 +14,12 @@ For completeness, we could add outgoing messages to brokers.
 
 Since passage of time is also represented as method calls, and since all incoming and outgoing messages either produce or arise from method calls, it seems enough to just record selected method calls, with their arguments. 
 
+## Format and naming of log files
+
+The SCM server uses a binary format for its .slg files, but it's not serialized objects; instead it's events (method calls in many cases) and their associated data. A typical SCM logfile is 5-6 Mb. There has been some discussion between John and Prashant about the idea of merging the "trace" log and the "data" log, because trace information could be informative in understanding the data. The downside is that we are then potentially stuck with huge logfiles for each game, when all most researchers would need is the data. 
+
+It is important that log files for particular simulations be saved in a predictable location with predictable names. The Grails prototype uses the GUID from the Competition instance to name log and database dump files, but these are opaque tags that convey no information other than uniqueness. The SCM server stores a trace file and a state-log file with fixed names in a directory tree named for the host and competition, and competition names are simply numbers from a sequence kept in a simple on-disk database (along with agent registrations and a few other items). The Power TAC server could keep a sequence number in its file environment, or we could use the current time and hostname as a filename prefix. 
+
 ## Annotation-based logging
 
 So, is there a relatively easy way to record certain method calls? It should be possible to do this with AOP, by annotating selecting method calls, which would then be "wrapped" with event-recording code. In this way, the only intrusion into server code would be annotations on certain methods. For immutable types, the only annotation would be on the constructor. For mutable types, annotations would also be needed for state-changing method calls, and the resulting log output would need to identify the instance being modified.
