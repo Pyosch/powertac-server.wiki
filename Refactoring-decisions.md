@@ -1,0 +1,23 @@
+[_up_](Server-refactoring)
+
+This page will record specific decisions, processes, and conventions regarding server refactoring.
+
+# Project and directory layout
+
+The refactored server will be contained entirely in the github "Powertac" project. The "powertac-plugins" project on github is deprecated.
+
+# Use of Spring auto-wiring capabilities
+
+Spring offers two types of code annotation that can greatly simplify the process of finding and injecting object references into a modular system like the Power TAC server:
+
+* `@Autowired` annotation -- If you label a setter method, constructor, or instance variable with `@Autowired`, the server will attempt to find a matching component (normally a "service"), instantiate it if needed, and inject the reference. 
+
+* Auto-scan -- If you set up the "component-scan" feature in the server's config file, then Spring will attempt to discover autowire candidates by looking for classes that are annotated with `@Service` or one of a few other tags. 
+
+The use of `@Autowired` makes great sense, and reduces the need for detailed coordination between code and configuration. It will be used universally in the Power TAC server to the extent possible. The auto-scan feature is more problematic, because many components are intended to be replaceable, such as the market and customer models. So if there were three market implementations on the classpath annotated with `@Service`, the server would encounter an error on startup. Therefore, the auto-scan feature can be used only for services that are highly unlikely to ever be replaced, such as factory-finder implementations. Replaceable services must be specified in the server's configuration file with `<bean>` clauses.
+
+# Object identifiers
+
+# Component naming
+
+The "powertac" prefix will be dropped from component names. They are already inside a project called "powertac".
