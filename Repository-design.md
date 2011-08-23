@@ -13,7 +13,8 @@ So the requirements for domain object storage (entities and values) are relative
 * Objects in storage can be created, updated (in the case of Entity types) or deleted.
 * Retrieval service is visible or easily accessible from relevant services; typically this implies either static methods on domain object classes, or one or more Repository services. 
 * Query methods must be available as needed, but a general query language facility is not needed.
-* Creating, updating, and deleting of domain objects must be logged in a way that allows complete reconstruction of server scenarios.
+* Creating, updating, and deleting of domain objects must be logged in a way that allows complete reconstruction of server scenarios. Note that it is _not_ required that the database be dumped at the end of a scenario, as long as all the objects in it have already been logged.
+* At the end of a scenario, there must be a simple, reliable way to clear out the database in preparation for the next run.
 
 # Alternatives to relational database storage
 
@@ -22,3 +23,9 @@ The relational database used in the original PowerTAC server has been a source o
 * Static methods on domain classes. Several domain classes already have static retrieval methods that use the database; these would be easy to convert.
 * Centralized repository, to more or less mimic the architecture with a single database.
 * Modular repositories, focused on major domain concepts. Evans calls these "aggregates".
+
+It's hard to see the value or applicability in the centralized approach for a modular server. The need for a simple way to clear out the database argues against the static approach, unless we couple each such class with an InitializationService. Therefore, it seems that the best option is modular repositories, each of which is also an InitializationService.
+
+# Factory-finder convention
+
+Another name for a modular repository is "factory-finder". With a simple abstract class and a set of naming conventions, the refactoring process can be relatively painless. The abstract class would be called Repository, and would implement InitializationService, along with methods `add()`, `list()`, and `findById()`. Because ID values can be either int or String, we will need polymorphic versions of `add()` and `findbyId()`. The concrete Repository types would be named after their base types with a suffix `Repo` for brevity. Each would be annotated as a Spring service.
