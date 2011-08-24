@@ -8,7 +8,7 @@ The refactored server will be contained entirely in the github "Powertac" projec
 
 Within a server component, Spring does not enforce the distinctions among domain objects, services, controllers, etc. as in Grails. These are useful for understanding the system, and therefore we will divide implementation among source directories called domain, services, test, and others that might make sense. A directory called "src" is equivalent to "uncategorized" and therefore there will no directory called "src".
 
-In powertac-common, we have two packages `org.powertac.common.command` and `org.powertac.common.msg`. The types in ..msg are domain types, but the types in ..command are just messages. We will merge these into `domain/org/powertac/common/msg`.
+In powertac-common, we have two packages `org.powertac.common.command` and `org.powertac.common.msg`. The types in ..msg are domain types (they are stored in the database), but the types in ..command are just messages. We will merge these into `domain/org/powertac/common/msg`.
 
 # Use of Spring auto-wiring capabilities
 
