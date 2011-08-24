@@ -24,4 +24,4 @@ The use of `@Autowired` makes great sense, and reduces the need for detailed coo
 
 # Component naming
 
-The "powertac" prefix will be dropped from component names. They are already inside a project called "powertac".
+The "powertac" prefix will be dropped from component names (these are also github repo names). They are already inside a project called "powertac".
