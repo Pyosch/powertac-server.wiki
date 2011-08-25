@@ -26,6 +26,8 @@ The use of `@Autowired` makes great sense, and reduces the need for detailed coo
 
 ## Object identifiers
 
+John and Prashant discussed this issue on 8/23. Both of us are not thrilled with the use of GUIDs, because they convey no useful information, and they are long. We don't need GUIDs. 
+
 ## Component naming
 
 The "powertac" prefix will be dropped from component names (these are also github repo names). They are already inside a project called "powertac".
