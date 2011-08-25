@@ -2,7 +2,7 @@
 
 This page will record specific decisions, processes, and conventions regarding server refactoring.
 
-# Project and directory layout
+## Project and directory layout
 
 The refactored server will be contained entirely in the github "Powertac" project. The "powertac-plugins" project on github is deprecated.
 
@@ -10,7 +10,7 @@ Within a server component, Spring does not enforce the distinctions among domain
 
 In powertac-common, we have two packages `org.powertac.common.command` and `org.powertac.common.msg`. The types in ..msg are domain types (they are stored in the database), but the types in ..command are just messages. We will merge these into `domain/org/powertac/common/msg`.
 
-# Use of Spring auto-wiring capabilities
+## Use of Spring auto-wiring capabilities
 
 Spring offers two types of code annotation that can greatly simplify the process of finding and injecting object references into a modular system like the Power TAC server:
 
@@ -20,8 +20,12 @@ Spring offers two types of code annotation that can greatly simplify the process
 
 The use of `@Autowired` makes great sense, and reduces the need for detailed coordination between code and configuration. It will be used universally in the Power TAC server to the extent possible. The auto-scan feature is more problematic, because many components are intended to be replaceable, such as the market and customer models. So if there were three market implementations on the classpath annotated with `@Service`, the server would encounter an error on startup. Therefore, the auto-scan feature can be used only for services that are highly unlikely to ever be replaced, such as factory-finder implementations. Replaceable services must be specified in the server's configuration file with `<bean>` clauses.
 
-# Object identifiers
+## Factory-finder implementations
 
-# Component naming
+**Location of factory-finders** -- Most domain types are in common, because they are shared between server and broker. However, it's not clear that the storage needs for broker and server are the same at all. Therefore, the factory-finder implementations will not be in common, but rather in server-interface.
+
+## Object identifiers
+
+## Component naming
 
 The "powertac" prefix will be dropped from component names (these are also github repo names). They are already inside a project called "powertac".
