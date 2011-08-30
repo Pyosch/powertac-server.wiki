@@ -26,7 +26,7 @@ The use of `@Autowired` makes great sense, and reduces the need for detailed coo
 
 ## Numeric types
 
-The grails version makes considerable use of BigDecimal, Long, and Integer types. In general, these will be converted to the corresponding primitive types, except that Big Decimal will continue to be used for money types.
+The grails version makes considerable use of BigDecimal, Long, and Integer types. These will be converted to the corresponding primitive types, except that the float type will not be used at all.
 
 ## Object identifiers
 
