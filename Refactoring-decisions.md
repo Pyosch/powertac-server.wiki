@@ -22,7 +22,7 @@ The use of `@Autowired` makes great sense, and reduces the need for detailed coo
 
 ## Factory-finder implementations
 
-**Location of factory-finders** -- Most domain types are in common, because they are shared between server and broker. However, it's not clear that the storage needs for broker and server are the same at all. Therefore, the factory-finder implementations will not be in common, but rather in server-interface.
+**Location of factory-finders** -- Most domain types are in common, because they are shared between server and broker. However, it's not clear that the storage needs for broker and server are the same at all. Unfortunately, there are several cases where xml deserialization depends on looking up implementations from identifiers. This would seem to demand that the factory-finder implementations be bundled with the domain types, and not in server-interface.
 
 ## Object identifiers
 
