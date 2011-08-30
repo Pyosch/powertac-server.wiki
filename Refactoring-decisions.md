@@ -24,6 +24,10 @@ The use of `@Autowired` makes great sense, and reduces the need for detailed coo
 
 **Location of factory-finders** -- Most domain types are in common, because they are shared between server and broker. However, it's not clear that the storage needs for broker and server are the same at all. Unfortunately, there are several cases where xml deserialization depends on looking up implementations from identifiers. This would seem to demand that the factory-finder implementations be bundled with the domain types, and not in server-interface.
 
+## Numeric types
+
+The grails version makes considerable use of BigDecimal, Long, and Integer types. In general, these will be converted to the corresponding primitive types, except that Big Decimal will continue to be used for money types.
+
 ## Object identifiers
 
 John and Prashant discussed this issue on 8/23. Both of us are not thrilled with the use of GUIDs, because they convey no useful information, and they are long. We don't need GUIDs. 
