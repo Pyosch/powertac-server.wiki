@@ -2,7 +2,32 @@ This page is for building and managing a development schedule that hangs togethe
 
 Therefore, we will try to manage by targeting individual stories. These represent incremental bits of server functionality that cut across the various server modules, with the goal of getting a working server before the end of March 2011. Each story will be summarized here and expanded on its own page, with a list of tickets and people that implement it. 
 
-## Stories
+## Pending Stories
+
+### Porting to Spring/Java
+
+### Complete state recording
+
+### Game viewer for recorded state
+
+### Web app for tournament scheduling
+
+Example is the SCM tournament scheduler. Must include agent registration.
+
+### Generation and display of tournament results
+
+### Web app for experiment scheduling
+
+Example is the MinneTAC experiment manager
+
+### Web app for access to game data
+
+Usable for both long-term access to tournament results, and for experimental data
+
+### Backend server controller for tournaments and experiments
+
+Example is the MinneTAC experiment manager
+## Completed Stories
 
 ### [Broker login](Broker-login-story)
 It's after the server has started, and before the clock starts. Brokers log in and get their initial game data.
