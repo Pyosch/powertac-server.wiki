@@ -27,3 +27,4 @@ Each class needs a copyright statementat the top, and a class header comment jus
 ## State recording
 
 ## Testing
+* XML serialization testing is moved to individual domain type tests.
