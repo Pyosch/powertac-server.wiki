@@ -12,7 +12,7 @@ In powertac-common, we have two packages `org.powertac.common.command` and `org.
 
 ## Converting from Groovy to Java
 
-Process, experiences and tips on the process of [converting code from Groovy to Java]{Groovy-to-Java-conversion).
+Process, experiences and tips on the process of [converting code from Groovy to Java](Groovy-to-Java-conversion).
 
 ## Use of Spring auto-wiring capabilities
 
