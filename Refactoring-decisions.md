@@ -10,6 +10,10 @@ Within a server component, Spring does not enforce the distinctions among domain
 
 In powertac-common, we have two packages `org.powertac.common.command` and `org.powertac.common.msg`. The types in ..msg are domain types (they are stored in the database), but the types in ..command are just messages. We will merge these into `domain/org/powertac/common/msg`.
 
+## Converting from Groovy to Java
+
+Process, experiences and tips on the process of [converting code from Groovy to Java]{Groovy-to-Java-conversion).
+
 ## Use of Spring auto-wiring capabilities
 
 Spring offers two types of code annotation that can greatly simplify the process of finding and injecting object references into a modular system like the Power TAC server:
