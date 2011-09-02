@@ -17,6 +17,8 @@ This is a place to develop and share a process for converting code from Groovy/G
 * We are using log4j explicitly instead of the Groovy logger; each class that uses a logger needs a declaration at the top like<br>
 `  static private Logger log = Logger.getLogger(ClassName.class.getName());`
 
+## Documentation
+Each class needs a copyright statementat the top, and a class header comment just above the class declaration as a minimum. We will be generating and publishing Javadoc -- please make sure it's readable and helpful.
 
 ## Data queries
 
