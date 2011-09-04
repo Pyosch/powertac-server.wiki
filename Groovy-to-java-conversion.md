@@ -13,6 +13,8 @@ This is a place to develop and share a process for converting code from Groovy/G
 * ID values are long, and are filled in with `IdGenerator.createId()`. All domain types should have ID values to simplify state logging.
 * There are many places that need template specifications (such as `List<Rate>` rather than just `List` or []), and occasional places where casts must be added. Collection types need to be initialized in constructors in many cases.
 * Explicit constructors need to be written for most types, and Groovy constructor calls that use `attribute: value` notation need to be changed to match the constructors. For some types (most transaction types, for example), the constructor can take all attributes as arguments. Other types (`Rate` is a good example), need a simple constructor combined with a set of "builder-style" setters that return `this` rather than void. See common/test/../RateTests.java for a good example of how these work.
+* Groovy auto-generates getters and setters. These need to be explicit in Java. Eclipse will generate them for you if you ask.
+* Direct field access code in Groovy needs to be replaced with calls to getters and setters.
 * Groovy closures need to be replaced with valid Java. In many cases this can be done with a simple for loop; in other cases, it will take some restructuring.
 * Groovy allows method calls without the parentheses around the arguments. This needs to be fixed. There are lots of examples in `log.info` calls.
 * We are using log4j explicitly instead of the Groovy logger; each class that uses a logger needs a declaration at the top like<br>
