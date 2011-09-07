@@ -10,6 +10,8 @@ This is a place to develop and share a process for converting code from Groovy/G
 * virtually all instance variables are `private`.
 * `BigDecimal` types are `double`.
 * `Integer` and `Double` are `int` and `double` respectively.
+* Groovy allows strings to be delimited by double-quotes, single-quotes, or slashes. Java allows only double-quotes.
+* Groove allows variable substitution in strings with the $ notation. Java does not.
 * ID values are long, and are filled in with `IdGenerator.createId()`. All domain types should have ID values to simplify state logging.
 * There are many places that need template specifications (such as `List<Rate>` rather than just `List` or []), and occasional places where casts must be added. Collection types need to be initialized in constructors in many cases.
 * Explicit constructors need to be written for most types, and Groovy constructor calls that use `attribute: value` notation need to be changed to match the constructors. For some types (most transaction types, for example), the constructor can take all attributes as arguments. Other types (`Rate` is a good example), need a simple constructor combined with a set of "builder-style" setters that return `this` rather than void. See common/test/../RateTests.java for a good example of how these work.
