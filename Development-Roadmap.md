@@ -31,6 +31,11 @@ Usable for both long-term access to tournament results, and for experimental dat
 ### Backend server controller for tournaments and experiments
 
 Example is the MinneTAC experiment manager
+
+### Bilateral negotiation between brokers and large customers
+
+### Long-term procurement contracts between brokers and gencos
+
 ## Completed Stories
 
 ### [Broker login](Broker-login-story)
