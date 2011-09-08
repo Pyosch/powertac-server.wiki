@@ -12,6 +12,8 @@ Therefore, we will try to manage by targeting individual stories. These represen
 
 ### Game viewer for recorded state
 
+### Controllable loads/sources in customer models and balancing market (DU)
+
 ### Web app for tournament scheduling
 
 Example is the SCM tournament scheduler. Must include agent registration.
