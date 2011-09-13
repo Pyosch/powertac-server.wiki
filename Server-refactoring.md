@@ -38,3 +38,5 @@ The goal of this phase of the project, then, is to migrate the existing Power TA
 It's not clear that an incremental refactoring will work. Grails may be built on Spring, but it is not really designed to co-exist with Spring components. If we drop the database, none of the existing services will work without significant change. The directory structure of components is different, and potentially much simpler for the Spring versions. Spring does not support anything quite like Grails plugins. Much of the dependency structure for the existing plugins is really only needed for running tests, and is ignored when running the simulator.
 
 Better, perhaps, to just get a basic Spring framework running with the Clock and CompetitionController, and then start pulling pieces over by converting to Java, replacing the database functionality with an [in-memory repository design](Repository-design), adding the state logging as we go.
+
+[Testing in the Spring/Java environment](Spring-testing) is a bit different from Grails, partly because the "integration tests" are not automated to the same extent, and partly because dependency relationships are more rigid.
