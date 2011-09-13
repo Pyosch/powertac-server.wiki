@@ -22,7 +22,11 @@ Spring offers two types of code annotation that can greatly simplify the process
 
 * Auto-scan -- If you set up the "component-scan" feature in the server's config file, then Spring will attempt to discover autowire candidates by looking for classes that are annotated with `@Service` or one of a few other tags. 
 
+### Core vs. replaceable modules
 The use of `@Autowired` makes great sense, and reduces the need for detailed coordination between code and configuration. It will be used universally in the Power TAC server to the extent possible. The auto-scan feature is more problematic, because many components are intended to be replaceable, such as the market and customer models. So if there were three market implementations on the classpath annotated with `@Service`, the server would encounter an error on startup. Therefore, the auto-scan feature can be used only for services that are highly unlikely to ever be replaced, such as factory-finder implementations. Replaceable services must be specified in the server's configuration file with `<bean>` clauses.
+
+### Autowiring and domain types
+Autowiring only works for classes that are listed as "beans" in the Spring config file, or for classes that are annotated as `@Service`, `@Repository`, etc. Usually these are singletons, and are created by the platform. On the other hand, most domain types (Tariffs, Tariff Subscriptions, Orderbooks, etc.) are not services and are definitely not singletons. Therefore, they do not get autowired by Spring. In Grails they did, sometimes, so we had code to access the application context. This is not so easy in Spring/Java. So I have created a service `common/services/../SpringApplicationContext` that includes a static method for retrieving service references. You can see a usage example in `common/domain/../Tariff`, and another one in `server-interface/domain/../TariffSubscription`.
 
 ## Factory-finder implementations
 
