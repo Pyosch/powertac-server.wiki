@@ -10,6 +10,8 @@ Within a server component, Spring does not enforce the distinctions among domain
 
 In powertac-common, we have two packages `org.powertac.common.command` and `org.powertac.common.msg`. The types in ..msg are domain types (they are stored in the database), but the types in ..command are just messages. We will merge these into `domain/org/powertac/common/msg`.
 
+The functionality of the grails plugin `powertac-random` will be folded into the new module `server-interface`. There is no strong justification for keeping this separate, since it's unlikely to be replaced for research purposes.
+
 ## Converting from Groovy to Java
 
 Process, experiences and tips on the process of [converting code from Groovy to Java](Groovy-to-Java-conversion).
