@@ -32,4 +32,11 @@ Each class needs a copyright statementat the top, and a class header comment jus
 ## State recording
 
 ## Testing
-* XML serialization testing is moved to individual domain type tests.
+
+* We are using JUnit4, which uses an annotation scheme rather than the inheritance-based scheme of JUnit 3. See `common/test/../BalancingTransactionTests` for a fairly straightforward example.
+* XML serialization testing is moved to individual domain type tests, as we can see in `BalancingTransactionTests`.
+* The logger must be set up in the `@BeforeClass` method for most tests, otherwise log4j complains bitterly about not being initialized properly.
+* Some tests depend on Spring dependency injection, either for the test script itself, or because the unit under test has `@Autowired` dependencies. Good examples of this situation are `common/test/../TariffTests` and `accounting/test/../AccountingServiceTests`. To handle these cases three elements are needed:
+   * You need to get Spring involved in running the test. You do this by annotating the test class with `@RunWith(SpringJUnit4ClassRunner.class)` as seen in `accounting/test/../AccountingServiceTests`.
+   * You need to configure Spring, to tell it how to find the autowire resources, and to specify mock implementations of the ones that you want to mock, or that not in the current dependency tree. For example, the BrokerProxyService and CompetitionControlService are in powertac-server, which is at the top of the dependency tree. If you are testing a unit that depends on these services, you will need to mock them. You do that using [mockito](http://code.google.com/p/mockito/), and by recording the mocks in your test configuration file. Note that the mocks must appear in the file before any "normal" bean definitions, or they don't get created correctly.
+   * You must let the Spring test-runner know where to find the config file wiht another annotation on the test class, for example `@ContextConfiguration(locations = {"file :test/test-config.xml"})`.
