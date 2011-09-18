@@ -36,7 +36,7 @@ Autowiring only works for classes that are listed as "beans" in the Spring confi
 
 ## Numeric types
 
-The grails version makes considerable use of BigDecimal, Long, and Integer types. These will be converted to the corresponding primitive types, except that the float type will not be used at all.
+The grails version makes considerable use of BigDecimal, Long, and Integer types. BigDecimal will be replaced by double, and the others will be converted to the corresponding primitive types, except that the float type will not be used at all. Because of numeric precision issues with double, there are a few cases where an epsilon parameter must be added to `assertEquals` tests in test cases, that were not needed in the BigDecimal case.
 
 ## Object identifiers
 
