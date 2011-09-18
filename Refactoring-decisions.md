@@ -40,7 +40,7 @@ The grails version makes considerable use of BigDecimal, Long, and Integer types
 
 ## Object identifiers
 
-John and Prashant discussed this issue on 8/23. Both of us are not thrilled with the use of GUIDs, because they convey no useful information, and they are long. We don't need GUIDs. 
+John and Prashant discussed this issue on 8/23. Both of us are not thrilled with the use of UUIDs, because they convey no useful information, and they are long. We don't need UUIDs; we need identifiers that are unique within the context of a game, not universally. Therefore, ID values will be longs, the sum of a prefix and a sequence number. Each process entity in a game environment that could potentially generate domain entities (server, brokers, possibly remote customer models) will be assigned a prefix by the server. The new IdGenerator in common implements this scheme.
 
 ## Component naming
 
