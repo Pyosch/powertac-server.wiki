@@ -28,9 +28,9 @@ where r is a timestamp, c is the classname, method is the method name or "new" f
 
 ## Annotation-based logging
 
-There a relatively easy way to record certain method calls using AOP, by annotating selected classes and method calls, which would then be "wrapped" with event-recording code. In this way, the only intrusion into server code would be the annotations. For immutable types, the only annotation is be on the class. For mutable types, annotations are also be needed for state-changing method calls.
+There a relatively easy way to record certain method calls using AOP, by annotating selected classes and method calls, which are then "wrapped" with state-recording code. In this way, the only intrusion into server code is the annotations. For immutable types, the only annotation is on the class. For mutable types, annotations are also needed for state-changing method calls.
 
-This is be far simpler than the current method, which requires mapping cleverness and Hibernate session and transaction management, and the resulting difficulties with stale objects.
+This is far simpler than the current method, which requires mapping cleverness and Hibernate session and transaction management, and the resulting difficulties with stale objects.
 
 ## Process
 
