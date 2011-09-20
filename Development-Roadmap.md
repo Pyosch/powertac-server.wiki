@@ -12,6 +12,10 @@ As of 19 September, with the introduction of annotation-based logging, this may 
 
 ### Repast agent framework
 
+### Java agent framework
+
+### Update Grails agent framework
+
 ### Game viewer for recorded state
 
 ### Controllable loads/sources in customer models and balancing market (DU)
