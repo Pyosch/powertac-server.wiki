@@ -5,6 +5,7 @@ Therefore, we will try to manage by targeting individual stories. These represen
 ## Pending Stories
 
 ### [Porting to Spring/Java](Server-refactoring)
+The goal is to complete this work by the end of October 2011.
 
 ### [Complete state recording](State-logging)
 As of 19 September, with the introduction of annotation-based logging, this may be a solved problem. All that remains is to ensure that new state-changing code is annotated correctly.
