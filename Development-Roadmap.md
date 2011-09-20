@@ -6,7 +6,8 @@ Therefore, we will try to manage by targeting individual stories. These represen
 
 ### [Porting to Spring/Java](Server-refactoring)
 
-### Complete state recording
+### [Complete state recording](State-logging)
+As of 19 September, with the introduction of annotation-based logging, this may be a solved problem. All that remains is to ensure that new state-changing code is annotated correctly.
 
 ### Repast agent framework
 
