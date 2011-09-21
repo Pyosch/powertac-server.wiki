@@ -20,6 +20,8 @@ As of 19 September, with the introduction of annotation-based logging, this may 
 
 ### Controllable loads/sources in customer models and balancing market (DU)
 
+### Enhanced customer behavior (preference model)
+
 ### Web app for tournament scheduling
 
 Example is the SCM tournament scheduler. Must include agent registration.
