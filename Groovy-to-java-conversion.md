@@ -32,6 +32,8 @@ In Grails, most data queries are done by calls to (automatically generated) stat
 
 ## State recording
 
+The Grails implementation used "auditable" domain types to generate change records in the database. This worked to some extent, but it had the major disadvantage that the data was lost if the server crashed. The [new scheme](State-logging) depends on generating log messages when the state of the server is changed. These messages are generated automatically, based on source code annotations. A class annotated with `@Domain` will have its constructor calls logged, and a method annotated with `@StateChange` will be logged when it returns.
+
 ## Testing
 
 * We are using JUnit4, which uses an annotation scheme rather than the inheritance-based scheme of JUnit 3. See `common/test/../BalancingTransactionTests` for a fairly straightforward example.
