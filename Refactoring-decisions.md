@@ -45,3 +45,11 @@ John and Prashant discussed this issue on 8/23. Both of us are not thrilled with
 ## Component naming
 
 The "powertac" prefix will be dropped from component names (these are also github repo names). They are already inside a project called "powertac".
+
+## Random number sequences
+
+The generation and use of `RandomSeed` instances has been greatly simplified:
+
+* The powertac-random module is eliminated; its functionality is now folded into server-interface.
+* `RandomSeed` is now a subclass of `java.util.Random` so there is no longer a need to acquire a new Random instance using the seed value. Just call `nextLong()` or `nextDouble()` or `nextGaussian()` or whatever directly on the RandomSeed instance.
+* `RandomSeedService` is eliminated, replaced by the new `org.powertac.common.repo.RandomSeedRepo`. The renaming is an indication that the functionality is fairly different. New RandomSeed instances are acquired through `RandomSeedRepo.getRandomSeed()`. Because this is a 'normal' repo, it will be recycled at the end of a game. RandomSeed instances are logged in the state log, and an existing state log can be read to re-load the random seeds from an old game by calling `RandomSeedRepo.loadSeeds()`. In this case, calls to `getRandomSeed()` will return the seeds from that game.
