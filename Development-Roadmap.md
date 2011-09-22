@@ -10,6 +10,9 @@ The goal is to complete this work by the end of October 2011.
 ### [Complete state recording](State-logging)
 As of 19 September, with the introduction of annotation-based logging, this may be a solved problem. All that remains is to ensure that new state-changing code is annotated correctly.
 
+### Automated build/test process
+Presumably this will be done using a Jenkins installation currently being set up at Minnesota.
+
 ### Repast agent framework
 
 ### Java agent framework
