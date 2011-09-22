@@ -25,6 +25,8 @@ Presumably this will be done using a Jenkins installation currently being set up
 
 ### Enhanced customer behavior (preference model)
 
+### Electric vehicle models
+
 ### Web app for tournament scheduling
 
 Example is the SCM tournament scheduler. Must include agent registration.
