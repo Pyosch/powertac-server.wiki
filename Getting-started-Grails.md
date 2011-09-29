@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started with the Grails-based Power TAC simulation server
 
 ## Prerequisites
 * Required Software
