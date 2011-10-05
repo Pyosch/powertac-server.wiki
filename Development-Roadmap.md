@@ -21,9 +21,8 @@ Presumably this will be done using a Jenkins installation currently being set up
 
 ### Game viewer for recorded state
 
-### Controllable loads/sources in customer models and balancing market (DU)
-
-### Enhanced customer behavior (preference model)
+### [New and updated customer models](Customer-models)
+This needs to be a major thrust of our preparation for the 2012 competition.
 
 ### Electric vehicle models
 
