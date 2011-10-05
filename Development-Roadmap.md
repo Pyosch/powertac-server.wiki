@@ -24,8 +24,6 @@ Presumably this will be done using a Jenkins installation currently being set up
 ### [New and updated customer models](Customer-models)
 This needs to be a major thrust of our preparation for the 2012 competition.
 
-### Electric vehicle models
-
 ### Web app for tournament scheduling
 
 Example is the SCM tournament scheduler. Must include agent registration.
@@ -34,7 +32,7 @@ Example is the SCM tournament scheduler. Must include agent registration.
 
 ### Web app for experiment scheduling
 
-Example is the MinneTAC experiment manager
+Example is the MinneTAC experiment manager. This could probably be constructed as a stripped-down version of the tournament scheduler.
 
 ### Web app for access to game data
 
