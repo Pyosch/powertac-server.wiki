@@ -6,3 +6,5 @@
 * **auctioneer**: completed before 1 October.
 * **default-broker**: See [issue #369](../issues/369).
 * **demo-agent**: The Grails demo agent should be updated to work with the new server. See [issue #370](../issues/370).
+* **distribution-utility**: For balancing market scenario 1. See [issue #371](../issues/371).
+* **factored-customer**: See [issue #372](../issues/372).
