@@ -9,6 +9,8 @@ At the time of the pilot competition in July 2011, there is a very strong intere
 
 [Specific decisions and details on process and conventions](Refactoring-decisions) will be added as they are derived and tested.
 
+[Tasks and assignments](Refactoring-tasks) for getting the refactoring finished.
+
 # Goal
 
 The goal of this phase of the project, then, is to migrate the existing Power TAC server away from Grails toward a pure Java platform. Ideally this can be done incrementally so the server will remain usable during the transition, we can use the existing server as an integration-testing framework, and the project will not be in jeopardy if some portions are not refactored by some deadline date.
