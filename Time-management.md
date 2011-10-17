@@ -31,7 +31,7 @@ The timeline is represented by timeslots of an equal duration (nominally one hou
 
 In the server, each timeslot begins with a "tick" of the simulation clock. Following the tick, the server divides processing into a sequence of "phases". Services that implement the TimeslotPhaseProcessor interface can be notified of these phases. In the original server, phase 1 was devoted to running the customer models, phase 2 was clearing the wholesale and balancing markets, and phase 3 was accounting and weather reports. Typically, the whole process takes 2-3 seconds, so there is some idle time in each timeslot. This is depicted graphically in the figure below.
 
-[[figures/timeslot-timeline.png|width=800px]]
+[[figures/timeslot-timeline.png|width=750px]]
 
 Brokers can submit bids and asks to the market at any time. They are simply added to a "pending" list when they arrive. At the beginning of the clearing process, the pending list is copied into a submitted list, and the pending list cleared, within a synchronized method. The submitted list is then used to clear the market.
 
@@ -39,4 +39,4 @@ From the broker's standpoint, there is a significant problem here. The customer 
 
 So it seems that the ideal situation would be to have the market for timeslots [n+1 ... n+23] clear at the very end of timeslot n. That way, information about customer behavior in timeslot n can affect broker decisions about timeslot n+1. It would also make sense to send out the TimeslotUpdate message before the market clears, rather than afterward. Since it's not feasible to run a process step at the end of a timeslot, perhaps running the market clearing as the first activity in the new timeslot would be very nearly equivalent. This scheme is shown in the figure below. Note that this will require four phases instead of three, since balancing must come after the customer model but before accounting.
 
-[[figures/timeslot-timeline-new.png|width=800px]]
+[[figures/timeslot-timeline-new.png|width=750px]]
