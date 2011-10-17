@@ -22,25 +22,21 @@ If we run an aggressive schedule, there will be times when the server does not c
 
 ## General competition timeline 
 
-The timeline is represented by timeslots of an equal duration 
+The timeline is represented by timeslots of an equal duration (nominally one hour sim time, 5 seconds or less real time).
 
 [[figures/timehorizon.png|width=700px]]
 
-*Please explain the difference between an enabled and a disabled timeslot.*
 
-## Tariff events and constraints
+## Timeslot event sequence
 
-[[figures/tariffTimeline.png|width=700px]]
+In the server, each timeslot begins with a "tick" of the simulation clock. Following the tick, the server divides processing into a sequence of "phases". Services that implement the TimeslotPhaseProcessor interface can be notified of these phases. In the original server, phase 1 was devoted to running the customer models, phase 2 was clearing the wholesale and balancing markets, and phase 3 was accounting and weather reports. Typically, the whole process takes 2-3 seconds, so there is some idle time in each timeslot. This is depicted graphically in the figure below.
 
-###Publishing tariff offers
-Brokers can send tariffs to the server until 24 hours prior to the possible start date of the tariff.
+[[figures/timeslot-timeline.png|width=800px]]
 
-###Sending tariffList to Customers
-Published tariffs are stored by the accounting service. Each day at a specified time t (0:00) the accounting service sends a tariffList to the customers. The tariffList comprises all tariffs that will be available for the day starting at t+1d. 
+Brokers can submit bids and asks to the market at any time. They are simply added to a "pending" list when they arrive. At the beginning of the clearing process, the pending list is copied into a submitted list, and the pending list cleared, within a synchronized method. The submitted list is then used to clear the market.
 
-###Customer subscription and negotiation
-After receiving the tariffList customers can subscribe or negotiate a particular tariff available in the tariffList within the following 24hours.
-The subscription duration has to be one day or a multiple of a day. Intraday tariffs are therefore currently not possible.
+From the broker's standpoint, there is a significant problem here. The customer model runs before the market is cleared, but brokers don't get any feedback on the customer's production and consumption behavior until after the market has cleared. This means that brokers cannot use information from the current timeslot n to inform bidding for the following timeslot n+1; there is instead a delay of an extra timeslot imposed, and information from timeslot n can at best be used to inform bidding for timeslot n+2. In addition, there is a delay between the time bids/asks for timeslot n+1 are invalid (because the market clearing process has already started) and the time when the timeslot update is sent to indicate that timeslot n+1 is closed.
 
-###Publishing contracts
-If a customer decides to subscribe a particular tariff the respective broker is informed with the beginning of the contract. (24 hours after the submission deadline for the tariff.)
+So it seems that the ideal situation would be to have the market for timeslots [n+1 ... n+23] clear at the very end of timeslot n. That way, information about customer behavior in timeslot n can affect broker decisions about timeslot n+1. It would also make sense to send out the TimeslotUpdate message before the market clears, rather than afterward. Since it's not feasible to run a process step at the end of a timeslot, perhaps running the market clearing as the first activity in the new timeslot would be very nearly equivalent. This scheme is shown in the figure below. Note that this will require four phases instead of three, since balancing must come after the customer model but before accounting.
+
+[[figures/timeslot-timeline-new.png|width=800px]]
