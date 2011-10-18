@@ -102,6 +102,34 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective5727"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective5727-3"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective5765"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective5787"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
   </defs>
   <sodipodi:namedview
      id="base"
@@ -111,8 +139,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1"
-     inkscape:cx="366"
-     inkscape:cy="519.28571"
+     inkscape:cx="364.5"
+     inkscape:cy="507.28571"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -138,69 +166,69 @@
      inkscape:groupmode="layer"
      id="layer1">
     <rect
-       style="fill:#fbfc70;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.40725222;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect2910-7-8-8"
-       width="43.092747"
-       height="136.09274"
-       x="535.57861"
-       y="450.81583"
-       ry="1.6048166" />
+       style="fill:#fbfc70;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.43009222;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2910-7-8-4"
+       width="48.069908"
+       height="136.0699"
+       x="551.59009"
+       y="451.82721"
+       ry="1.6045471" />
     <rect
-       style="fill:#edc8b9;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.5;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect2910-6-4"
-       width="65"
-       height="136"
-       x="582.125"
-       y="451.86218"
-       ry="1.6037228" />
+       style="fill:#edc8b9;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.43009219;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2910-6-7"
+       width="48.069908"
+       height="136.0699"
+       x="603.09003"
+       y="452.32718"
+       ry="1.6045471" />
     <rect
-       style="fill:#eff068;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.34078261;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect2910-7-1"
-       width="30.159218"
-       height="136.15921"
-       x="446.79538"
-       y="451.78259"
-       ry="1.6056004" />
+       style="fill:#eff068;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.43230984;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2910-7-9"
+       width="48.567688"
+       height="136.06769"
+       x="446.84116"
+       y="452.82834"
+       ry="1.6045209" />
     <rect
-       style="fill:#c9f068;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.4475255;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect2910-9"
-       width="52.052475"
-       height="136.05247"
-       x="479.59875"
-       y="451.83594"
-       ry="1.6043416" />
+       style="fill:#c9f068;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.43009222;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2910-0"
+       width="48.069908"
+       height="136.06992"
+       x="499.59006"
+       y="452.82718"
+       ry="1.6045473" />
     <rect
-       style="fill:#fbfc70;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.40725222;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       style="fill:#fbfc70;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.43009222;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect2910-7-8"
-       width="43.092747"
-       height="136.09274"
-       x="225.95363"
-       y="452.31583"
-       ry="1.6048166" />
+       width="48.069908"
+       height="136.0699"
+       x="241.96504"
+       y="452.32724"
+       ry="1.6045471" />
     <rect
-       style="fill:#edc8b9;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.5;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       style="fill:#edc8b9;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.43009219;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect2910-6"
-       width="65"
-       height="136"
-       x="272.5"
-       y="453.36218"
-       ry="1.6037228" />
+       width="48.069908"
+       height="136.0699"
+       x="293.46503"
+       y="452.82721"
+       ry="1.6045471" />
     <rect
-       style="fill:#eff068;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.34078261;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       style="fill:#eff068;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.43230984;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect2910-7"
-       width="30.159218"
-       height="136.15921"
-       x="137.17039"
-       y="453.28259"
-       ry="1.6056004" />
+       width="48.567688"
+       height="136.06769"
+       x="137.21616"
+       y="453.32837"
+       ry="1.6045209" />
     <rect
-       style="fill:#c9f068;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.4475255;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       style="fill:#c9f068;fill-opacity:1;stroke:#4a5ce4;stroke-width:0.43009222;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect2910"
-       width="52.052475"
-       height="136.05247"
-       x="169.97377"
-       y="453.33594"
-       ry="1.6043416" />
+       width="48.069908"
+       height="136.06992"
+       x="189.96504"
+       y="453.32721"
+       ry="1.6045473" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 66,566.36218 618,0"
@@ -248,89 +276,85 @@
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
        x="-546.67224"
-       y="193.12793"
+       y="209.12793"
        id="text2862"
        transform="matrix(0,-1,1,0,0,0)"><tspan
          sodipodi:role="line"
          id="tspan2864"
          x="-546.67224"
-         y="193.12793">customer</tspan><tspan
+         y="209.12793">customer</tspan><tspan
          sodipodi:role="line"
          x="-546.67224"
-         y="206.87793"
+         y="222.87793"
          id="tspan2866">model</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
-       x="-556.60095"
+       x="-560.60095"
        y="149.30811"
        id="text2868"
        transform="matrix(0,-1,1,0,0,0)"><tspan
          sodipodi:role="line"
-         x="-556.60095"
+         x="-560.60095"
          y="149.30811"
          id="tspan2874">wholesale market</tspan><tspan
          sodipodi:role="line"
-         x="-556.60095"
+         x="-560.60095"
          y="163.05811"
          id="tspan3710">clearing</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
        x="-549.11853"
-       y="240.82568"
+       y="256.82568"
        id="text2876"
        transform="matrix(0,-1,1,0,0,0)"><tspan
          sodipodi:role="line"
          id="tspan2878"
          x="-549.11853"
-         y="240.82568">balancing</tspan></text>
+         y="256.82568">balancing</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
-       x="-552.60168"
-       y="285.30884"
+       x="-552.10168"
+       y="316.30884"
        id="text2880"
        transform="matrix(0,-1,1,0,0,0)"><tspan
          sodipodi:role="line"
          id="tspan2882"
-         x="-552.60168"
-         y="285.30884">accounting</tspan></text>
+         x="-552.10168"
+         y="316.30884">accounting</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
-       x="-513.98669"
-       y="312.94385"
+       x="-544.98669"
+       y="177.94385"
        id="text2884"
        transform="matrix(0,-1,1,0,0,0)"><tspan
          sodipodi:role="line"
-         id="tspan2886"
-         x="-513.98669"
-         y="312.94385">weather</tspan><tspan
-         sodipodi:role="line"
-         x="-513.98669"
-         y="326.69385"
-         id="tspan2888">reports</tspan></text>
+         x="-544.98669"
+         y="177.94385"
+         id="tspan2888">weather reports</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
-       x="174"
+       x="192"
        y="578.36218"
        id="text2890"><tspan
          sodipodi:role="line"
          id="tspan2892"
-         x="174"
+         x="192"
          y="578.36218">phase 2</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
-       x="280"
-       y="578.36218"
+       x="295"
+       y="577.86218"
        id="text2898"><tspan
          sodipodi:role="line"
          id="tspan2900"
-         x="280"
-         y="578.36218">phase 4</tspan></text>
+         x="295"
+         y="577.86218">phase 4</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
@@ -403,7 +427,7 @@
          id="tspan4802">for timeslot n</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 296,480.36218 21,-51"
+       d="m 314,480.36218 21,-51"
        id="path4804"
        sodipodi:nodetypes="cc" />
     <text
@@ -432,12 +456,32 @@
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
        x="-536.68201"
-       y="261.52148"
+       y="277.52148"
        id="text5684"
        transform="matrix(0,-1,1,0,0,0)"><tspan
          sodipodi:role="line"
          id="tspan5686"
          x="-536.68201"
-         y="261.52148">tariff market</tspan></text>
+         y="277.52148">tariff market</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
+       x="243.95166"
+       y="578.36218"
+       id="text2898-6"><tspan
+         sodipodi:role="line"
+         id="tspan2900-0"
+         x="243.95166"
+         y="578.36218">phase 3</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
+       x="140.95166"
+       y="578.36218"
+       id="text2898-2"><tspan
+         sodipodi:role="line"
+         id="tspan2900-9"
+         x="140.95166"
+         y="578.36218">phase 1</tspan></text>
   </g>
 </svg>
