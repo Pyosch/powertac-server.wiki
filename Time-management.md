@@ -1,3 +1,5 @@
+[_up_](Architecture)
+
 ## Simulation clock
 The CompetitionController sets up the TimeService to keep simulation time by setting four parameters: 
 
