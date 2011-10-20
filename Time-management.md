@@ -4,7 +4,7 @@
 
 The simulation proceeds in a sequence of timeslots of an equal duration (nominally one hour sim time, 5 seconds or less real time). Each timeslot has a sequence number that starts from 0, a start time, and an end time. At any given time, a set of future timeslots is "enabled," which means that they are open for trading in the wholesale market. The current timeslot and all past timeslots are always closed.
 
-[[figures/timehorizon.png|width=700px]]
+[[figures/timeslot-sequence.png|width=700px]]
 
 ## Simulation clock
 The CompetitionController sets up the TimeService to keep simulation time by setting four parameters: 
