@@ -6,6 +6,8 @@ The simulation proceeds in a sequence of timeslots of an equal duration (nominal
 
 [[figures/timeslot-sequence.png|width=600px]]
 
+In the figure, we see the situation at a particular time. Two parameters define the set of timeslots open for trading at a given time: `timeslotsOpen` is the number of timeslots open for trading; `deactivateTimeslotsAhead` is the number of close timeslots between the current time and the first open timeslot.
+
 ## Simulation clock
 The CompetitionController sets up the TimeService to keep simulation time by setting four parameters: 
 
