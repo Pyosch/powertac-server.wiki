@@ -1,5 +1,11 @@
 [_up_](Architecture)
 
+## General competition timeline 
+
+The simulation proceeds in a sequence of timeslots of an equal duration (nominally one hour sim time, 5 seconds or less real time). Each timeslot has a sequence number that starts from 0, a start time, and an end time. At any given time, a set of future timeslots is "enabled," which means that they are open for trading in the wholesale market. The current timeslot and all past timeslots are always closed.
+
+[[figures/timehorizon.png|width=700px]]
+
 ## Simulation clock
 The CompetitionController sets up the TimeService to keep simulation time by setting four parameters: 
 
@@ -21,13 +27,6 @@ Time is represented as milliseconds since epoch in the UTC timezone, as in Unix/
 If we run an aggressive schedule, there will be times when the server does not complete all its actions within the period allotted to a timeslot. Also, for debugging purposes and to support GUI-controlled agents, it may be useful to allow a broker to request a pause in the clock. Here is a scheme that is intended to support both needs:
 
 [[figures/new-timer.png|width=800px]]
-
-## General competition timeline 
-
-The timeline is represented by timeslots of an equal duration (nominally one hour sim time, 5 seconds or less real time).
-
-[[figures/timehorizon.png|width=700px]]
-
 
 ## Timeslot event sequence
 
