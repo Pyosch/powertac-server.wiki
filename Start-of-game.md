@@ -22,6 +22,20 @@ Assuming we generate bootstrap data by running the simulator with the default br
 * How is the data stored between the bootstrap simulation and the start of a game?
 * Given a collection of several bootstrap datasets, how do we identify them?
 
+### Content of a bootstrap dataset
+
+There are several kinds of data needed in a bootstrap dataset. For Brokers, we need
+
+* List of Customer models, with population, capabilities (consumption, production, electric vehicles, parameters for controllable loads/sources).
+* For each model, production/consumption history for each timeslot in the bootstrap period.
+* Weather reports for the bootstrap period, since weather may affect both production and consumption.
+* Wholesale market prices for the net power supplied to the customers in each timeslot.
+
+To enable the server to start a game that is a credible continuation of the bootstrap period, the CompetitionController will need
+
+* The Competition instance, which includes the number of timeslots in the bootstrap period, and clock parameters including the simulation time at which the bootstrap period started.
+* Some way to confirm that specific aspects of the current configuration are identical to the configuration that generated the bootstrap data. At a minimum, this includes the customer model configuration, the weather dataset being used, and the configuration of the gencos supplying the wholesale market. If all of this is determined by the content of PluginConfig instances, then that would be enough, with the exception of the specific set of customer model modules installed in the server.
+
 ## Load bootstrap data
 
 ## Log in brokers
