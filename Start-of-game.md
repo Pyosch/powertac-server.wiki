@@ -14,7 +14,7 @@ Once a server has started, or after the completion of a previous game, a new gam
 ## Generate bootstrap data
 The need for and format of bootstrap data has been discussed several times, including [a discussion of load profiles](Load profiles), a [Nabble discussion on initial conditions](http://power-tac-developers.975333.n3.nabble.com/Initial-conditions-for-Power-TAC-simulation-td3396641.html), and a [more detailed writeup on initial conditions on the participant wiki](http://www.powertac.org/wiki/index.php/Game_Design). The primary complication is the need to generate bootstrap data once, offline, and then run multiple games with that same initialization. This initialization data would presumably include the random number generators as well as the load profiles, market prices, and weather data. Also, if it is being generated in a different process context from the actual game, the server configuration must be the same. We will assume that the bootstrap data is stored in a file.
 
-There are several subproblems here:
+Assuming we generate bootstrap data by running the simulator with the default broker as the only broker, there remain several subproblems:
 
 * How does the simulator know that it is starting a bootstrap-generation process rather than a real simulation? It seems that this distinction must be made in CompetitionControlService, since that is where simulations are started.
 * What, exactly, needs to be collected and stored as part of the bootstrap process?
