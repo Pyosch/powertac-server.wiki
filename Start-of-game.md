@@ -1,4 +1,5 @@
 [_up_](Scenarios)
+
 From a Broker's standpoint, a game starts when it has its [bootstrap data](Bootstrap-data) and [clock parameters](Time-management). This discussion describes a plan to get to that point.
 
 ## Overview
