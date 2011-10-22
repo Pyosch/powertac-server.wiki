@@ -23,7 +23,6 @@ Assuming we generate bootstrap data by running the simulator with the default br
 * Given a collection of several bootstrap datasets, how do we identify them?
 
 ### Content of a bootstrap dataset
-
 There are several kinds of data needed in a bootstrap dataset. For Brokers, we need
 
 * List of Customer models, with population, capabilities (consumption, production, electric vehicles, parameters for controllable loads/sources).
@@ -34,10 +33,16 @@ There are several kinds of data needed in a bootstrap dataset. For Brokers, we n
 To enable the server to start a game that is a credible continuation of the bootstrap period, the CompetitionController will need
 
 * The Competition instance, which includes the number of timeslots in the bootstrap period, and clock parameters including the simulation time at which the bootstrap period started.
-* Some way to confirm that specific aspects of the current configuration are identical to the configuration that generated the bootstrap data. At a minimum, this includes the customer model configuration, the weather dataset being used, and the configuration of the gencos supplying the wholesale market. If all of this is determined by the content of PluginConfig instances, then that would be enough, with the exception of the specific set of customer model modules installed in the server.
+* Some way to confirm that specific aspects of the current configuration are identical to the configuration that generated the bootstrap data. At a minimum, this includes the customer model configuration, the weather dataset being used, and the configuration of the gencos supplying the wholesale market. If all of this is determined by the content of PluginConfig instances, then that would be enough, as long as the PluginConfig instances of the various customer models that might be installed in the server are distinguishable.
 
 ## Load bootstrap data
+We assume for the sake of simplicity that the complete set of bootstrap data can be loaded from a single file, or perhaps as the content of a single http PUT. It seems large for a single JMS message. So either the server needs to be given a reference to a file that it can find in its process environment, or it needs to be given the complete dataset as some sort of control message from the web-app.
+
+Given the data, the server must first confirm that the current configuration is identical to the bootstrap config. This cannot be done simply by instantiating all the PluginConfig instances, because this will not guarantee that the server config is the same as the one that generated the bootstrap. Instead, it must first run the initialization process on all the InitializationService instances, and ensure that the set of PluginConfigs in the repo matches the set in the bootstrap data. The match must determine that the set of customer models and gencos in the repo is identical to the set in the bootstrap data. Once that determination is made, the instances in the repo can be replaced by the instances in the bootstrap data.
 
 ## Log in brokers
+Once the server environment has been validated, brokers can be allowed to log in. In a tournament environment, it may make sense to do a simple handshake with the web-app after validation. The response from the web-app would then be the credentials of the brokers who are to be included in the upcoming simulation.
+
+Given a set of broker credentials, or alternatively given the promiscuous login flag, brokers can be allowed to log in. But how do brokers know it's time?
 
 ## Start game
