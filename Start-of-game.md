@@ -43,6 +43,14 @@ Given the data, the server must first confirm that the current configuration is 
 ## Log in brokers
 Once the server environment has been validated, brokers can be allowed to log in. In a tournament environment, it may make sense to do a simple handshake with the web-app after validation. The response from the web-app would then be the credentials of the brokers who are to be included in the upcoming simulation.
 
-Given a set of broker credentials, or alternatively given the promiscuous login flag, brokers can be allowed to log in. But how do brokers know it's time?
+Given a set of broker credentials, or alternatively given the promiscuous login flag, brokers can be allowed to log in. But how do brokers know it's time? In SCM, agents are configured to log in to a particular server when they start. If the server cannot accept logins, because it's already running a simulation, or because it's not ready to accept logins, it replies with a login rejection and a time to retry. The server has a short window during which it will accept logins - usually it's just 15 seconds or so. In a tournament situation, SCM agents are running all the time; they attempt to log in when they start, and the server rejects the login with a message to retry later. When a server is set up for a game with a specific set of agents, it rejects the login attempts of other agents and gives them a time after the completion of the game to try again. So each agent simply keeps trying until it gets in.
+
+In Power TAC, we want to accept logins during a short window between the loading of bootstrap data and the start of a game. But in a tournament setup, it's the web-app that actually knows which brokers are supposed to play on which servers at specific times, and so it's the web-app that brokers should be logging in to. In a research setting with promiscuous login, it should still be the web-app that accepts broker logins. So here's a rough outline of a possible broker login process:
+
+* Broker sends credentials to web-app using http PUT.
+* Web-app responds with one of [rejected, retry(n), redirect(server-url, game-token)]. A retry tells the broker how long to wait before trying again. A redirect would be issued only after the server had validated its bootstrap data and notified the web-app. It tells the broker where to find a server, and gives it a token (the game-token) by which the server can verify the broker. Presumably the token is a hash of some combination of the broker ID and some "secret" shared between the web-app and the server. 
+* Broker logs into sim server using the game-token given in the redirect.
+* Server validates the login and either rejects it, or logs the broker in and sets up the JMS channel to the broker.
 
 ## Start game
+After all the brokers have logged in (or some timeout period has passed), the web-app instructs the server to start. This could be a result of a user poking a button in a standalone research/development deployment, or could be an action taken by the tournament or experiment scheduler. At this point, the server sends bootstrap data to all brokers, and starts the sim.
