@@ -28,6 +28,7 @@ There are n git modules that are needed to run the server. The read-only URLs li
 * accounting: `git clone git://github.com/powertac/accounting.git`
 * auctioneer: `git clone git://github.com/powertac/auctioneer.git`
 * default-broker: `git://github.com/powertac/default-broker.git`
+* genco: `git://github.com/powertac/genco.git`
 * household-customer: `git://github.com/powertac/household-customer.git` - note that this is not available as of 2011-10-25.
 * powertac-server: `git://github.com/powertac/powertac-server.git`
 
@@ -35,6 +36,8 @@ Once you have downloaded them to a directory of your choice, you need to go into
 
 ## Building the server
 If you have "Build Automatically" set in your STS projects, the server will already be built at this point. Otherwise you just have to tell STS to do the build. Alternatively, you can use maven to do the build - just run mvn compile in the powertac-server directory.
+
+There have been some problems recently (as of late October 2011) with AspectJ errors when building with STS. If that happens, try building common outside of STS, using maven -- cd to common, do `mvn compile`.
 
 ## Running the server
 As of 2011-10-25, we are a few days away from having a fully-integrated running server. 
