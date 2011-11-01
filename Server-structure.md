@@ -5,7 +5,7 @@ The Power TAC server is built as a set of relatively independent components on t
 
 The arrows indicate dependency relationships. Note that the core modules depend only on `common` and `server-interface`. This includes `powertac-server`, except that it also includes the application configuration file, an xml file that depends on all the other modules only to the extent that it must load them.
 
-We now briefly describe the purpose of each module, starting with the bottom, then the top, and finally the middle pieces:
+We now briefly describe the purpose of each module, starting at the bottom:
 
 ## common
 This module contains the domain model, including all the serializable types that are exchanged between broker agents and the server. The intent is that this module would be incorporated in an agent framework as well as in the server. It also includes:
