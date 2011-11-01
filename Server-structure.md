@@ -1,7 +1,7 @@
 [_up_](Architecture)<br/>
 The Power TAC server is built as a set of relatively independent components on the Spring IOC framework. The minimal set of components and their dependencies is shown below.
 
-[[figures/server-structure.png|alt=server components|align=center]]
+[[figures/server-structure.png|alt=server components|align=center|width=600]]
 
 The arrows indicate dependency relationships. Note that the core modules depend only on `common` and `server-interface`. This includes `powertac-server`, except that it also includes the application configuration file, an xml file that depends on all the other modules only to the extent that it must load them.
 
