@@ -1,111 +1,84 @@
 [_up_](Architecture)<br/>
-The Power TAC server is built on the Grails application framework, using a minimal skeleton application that delegates virtually all activities to a set of plugins. The set of plugins and their dependencies is shown below.
+The Power TAC server is built as a set of relatively independent components on the Spring IOC framework. The minimal set of components and their dependencies is shown below.
 
-[[classDiagrams/ServerComponents.png|alt=server components|align=center]]
+[[figures/server-structure.png|alt=server components|align=center]]
 
-Here is a topological sort of plugin dependencies as of Release 0.3, mid-June 2011:
+The arrows indicate dependency relationships. Note that the core modules depend only on `common` and `server-interface`. This includes `powertac-server`, except that it also includes the application configuration file, an xml file that depends on all the other modules only to the extent that it must load them.
 
-1. powertac-random-0.2, powertac-common-0.10, powertac-db-stuff-0.3.0, powertac-style-0.2
-2. powertac-server-interface-0.2, powertac-web-app-0.1, powertac-demo-agent-grails, powertac-weather-server
-3. powertac-accounting-service-0.4, powertac-genco-0.2, powertac-household-customer-0.2, powertac-visualizer-0.1, powertac-physical-environment-0.1
-4. powertac-auctioneer-pda-0.2, powertac-default-broker-0.2, powertac-distribution-utility-0.1
-5. powertac-server
+We now briefly describe the purpose of each module, starting with the bottom, then the top, and finally the middle pieces:
 
-We now briefly describe the purpose of each of these plugins:
+## common
+This module contains the domain model, including all the serializable types that are exchanged between broker agents and the server. The intent is that this module would be incorporated in an agent framework as well as in the server. It also includes:
 
-## competition-control
-Responsible for startup, coordination, and shutdown of the server and its components. Coordination responsibilities include sequencing the timeslot cycle, and sequencing the daily tariff-market cycle. Because this module is central the simulation, and because there is little chance of alternate competition controls being built, this is not packaged as a plugin, but will be part of the base server package.
+* a message converter to marshal and unmarshal messages between server and agent,
+* a set of "aspects" that can be used to generate a consistent record of state changes,
+* the basic simulation clock, and
+* a set of message types that can ensure that agent and server clocks are synchronized.
 
-*Activation:* This is an autonomous component, running in its own thread to start the game. The per-timeslot behaviors may run in threads initiated by the TimeService. The competition-controller will not receive messages, but will certainly send
-messages through the broker-proxy, such as the initialization messages needed by Brokers at the beginning of a game.
-
-## powertac-common
-Contains the domain model, including all the serializable types that are exchanged between broker agents and the server.
-
-*Activation:* Some elements of this plugin have significant behavioral components, such as Tariff and associated classes. All behavior in this plugin is invoked by method calls from other plugins. Some elements of this plugin, such as TariffSubscription, do database insertions and updates.
+*Activation:* Aside from the clock, all behavior in this component is invoked by method calls from other components.
 
 ## server-interface
-Contains interface definitions for the replaceable server plugins (AccountingService, Customer, DistributionUtility, etc.) along with a set of exceptions that can be used to communicate failures between server components. However, exceptions can be problematic in a decoupled environment like the server. See the [page on logging and exception handling](Logging-and-exception-handling) for details.
+Contains interface definitions for the core server components, including Accounting, Auctioneer, TariffMarket, BrokerProxy, and a number of listener and marker interfaces that are used to control server activity. Also contains a few domain types that are not shared with brokers, including  AbstractCustomer, TariffSubscription, and RandomSeed.
 
-*Activation:* There are no active components in this plugin, although it may make sense to implement abstract versions of some types here. An example might be Customer. In this case, activation would be through the plugin that extends the abstract type.
+## accounting
+Provides accounting services in support of other components, and the tariff market. Cash accounting includes customer billing and payments, tariff publication fees, market settlements, interest on debt, and credits and debits related to taxes and incentives. Market position accounting tracks the current commitments in the wholesale market for each broker. This is needed by the distribution-utility to run the balancing process in the current timeslot. The tariff market receives and validates tariff offerings from brokers, assesses fees for publication and revocation of tariffs, handles tariff subscriptions from customers, and publishes tariffs to customers and brokers.
 
-## customers
-Multiple customer plugins are supported, all of which must implement the Customer interface from server-interface. These are the customer models. In order for this to work, each must use a different package name for its implementation classes. 
-
-Individual Customer implementations are of two types: individual customers (typically large industrial, institutional, or government entities), and customer populations that have some common characteristics, such as suburban families, or urban apartment-dwellers. Customers must participate in the timeslot cycle by generating their power production and consumption quantities, based on weather and tariff terms, and reporting production and consumption through the corresponding TariffSubscription instances (part of the common component). They participate in the tariff-market cycle by inspecting available tariffs, and potentially switching their subscriptions.
-
-*Activation:* Customer plugins are activated by method calls, presumably originating as part of the per-timeslot activities of the competition-controller. They do not receive or originate messages directly; all their interactions are through the APIs of other plugins (such as the weather-service) and through Tariffs and TariffSubscriptions.
-
-## accounting-service
-Provides accounting services in support of other components. Cash accounting including customer billing and payments, tariff publication fees, market settlements, interest on debt, and credits and debits related to taxes and incentives. Market position accounting tracks the current commitments in the wholesale market for each broker. This is needed by the Distribution Utility to run the balancing process in the current timeslot.
-
-*Activation:* Activated once/timeslot by the competition-controller, at which point it queries the database for unprocessed transactions -- these are transactions with timestamps newer than the last transactions it processed. Once processed, transactions related to specific brokers will be forwarded to brokers through the broker-proxy, along with a bank statement.
-
-<strike>This is a message-driven component. All activation will be driven by incoming transaction messages.</strike>
-
-## tariff-market
-Receives, validates, and stores new tariffs, enforces tariff validity rules. Generates transactions to represent tariff publication and other fees. Broadcasts new tariff offerings to all brokers. Receives and processes rate updates for variable-rate tariffs.
-
-*Activation:* Operates synchronously, driven by calls on its API, primarily from the broker proxy and customer models. Does not participate in either the timeslot or daily cycles. Serves the default tariff(s). API allows retrieval of the default tariff for a particular PowerType by other components, as well as standard queries needed by customers to retrieve relevant, non-expired tariffs for evaluation.
-
-## tax-authority
-Implements tax and incentive schemes. 
-
-*Activation:* Participates in server activities only through its API.
-
-## distribution-utility
-Responsible for power distribution (which brokers must pay for) and for running the balancing process in the current timeslot. Most balancing schemes are expected to make use of a balancing-market.
-
-*Activation:* This component is activated by the competition-controller as part of the per-timeslot activities.
+*Activation:* Both the accounting service and tariff market are activated once/timeslot (as [described in the time management discussion](Time-management) by the competition-control, at which point they work through their respectives queues of unprocessed transactions. Once processed, transactions related to specific brokers will be forwarded to brokers through the broker-proxy, along with a bank statement.
 
 ## wholesale-market
-Combines day-ahead and intra-day markets for trading power with wholesale providers and customers. Opens and closes timeslots for trading. 
+Operates a day-ahead market for trading power between wholesale providers (gencos) and customers. 
 
-*Activation:* This plugin is driven by incoming messages on its API, primarily from the broker-proxy. The resulting transactions are posted to accounting through its API. Timeslot open/close notifications are sent through the broker-proxy. Position update messages are generated by accounting and sent to the broker-proxy.
+*Activation:* The market receives incoming messages called "shouts" through the broker proxy. Each shout represents a sell or buy order for a specific amount of energy in a specific timeslot for a maximum (for buy orders) or minimum (for sell orders) price. [Once in each timeslot](Time-management) the market is cleared, and the resulting transactions are posted to accounting through its API.
 
-## balancing-market
-Models the real-time or ancillary services markets for real-time balancing.
+## distribution-utility
+Responsible for power distribution (which brokers must pay for) and for running the balancing process in the current timeslot. Depending on implementation, the balancing process may involve activation of controls on controllable loads and sources, and buying excess power (at a reduced rate) and selling power to clear deficits (at an inflated rate) from/to brokers in each timeslot to achieve overall balance between supply and demand.
 
-*Activation:* Depending on market structure and rules, may receive incoming bids from brokers. Market clearing is synchronous, driven by an API called by the distribution-utility. Resulting transactions are posted to the database, and balancing actions are posted to the database (where customers may retrieve them) and forwarded to brokers through the broker-proxy.
+*Activation:* This component is activated by the competition-control as part of the per-timeslot activities. Transactions are forwarded to accounting to update bank balances, and then forwarded to brokers.
 
-## market-data-service
-Provides brokers with market data at the beginning of the game, and in each timeslot. At initialization, this includes:
+## default-broker
+Models a function of a distribution utility in a market that is being liberalized to include competitive brokers. It does this by offering default tariffs that are presumably relatively unattractive to customers. At the beginning of a simulation, all customers are subscribed to these default tariffs. One of the primary responsibilities of competing brokers is to attract customers away from these default tariffs.
 
-* number and identities of brokers;
-* historical consumption and production data;
-* historical weather data;
-* customer population data, including number of households and other customers of various types, amount of solar, wind, EV, etc.;
-* simulation clock parameters
+A secondary function of the default broker is to [collect bootstrap data during a bootstrap simulation](Start-of-game). During a bootstrap run, the default broker is the only broker available. It collects the customer usage data, market price data, and weather data during the bootstrap period and saves it to a file. This file can then be pulled in at the beginning of a normal simulation and sent to all brokers to bootstrap their models.
 
-In each timeslot, this includes:
+*Activation:* The default broker acts as a normal broker, receiving and sending messages through the broker-proxy. Therefore, it depends primarily on common; its dependence on server-interface is limited to the broker-proxy API.
 
-* overall consumption and production;
-* weather reports;
-* weather forecasts, once every 24 hours;
-* published, expired, and withdrawn tariffs from other brokers;
-* clearing prices for each open timeslot in wholesale market;
-* uncleared bids for each open timeslot in wholesale market (optional?)
-* clearing price for balancing market;
-* final balancing accounting
+## customer models
+Multiple customer model components may be configured. Each of them must implement the `AbstractCustomer` interface from server-interface. These are the customer models. In order for this to work, each must use a different package name for its implementation classes, because the configuration file in powertac-server must be able to distinguish them using fully-qualified classnames.
 
-*Activation:* triggered by Competition Controller once per timeslot.
+Individual customer-models may be one of two types (although only tariff customers are supported as of November 2011):
 
-## market-liquidity-service
-Models external players in the wholesale market. In most cases this will be a proxy for an external data source that contains market bid history for some real-world market. 
+* contract customers represent large industrial, institutional, or government entities. They may negotiate custom contracts with brokers, and the models usually represent individual entities.
+* tariff customers represent populations that have some common characteristics, such as suburban families, or urban apartment-dwellers. They cannot negotiate individual contracts, but must accept an offered tariff. Customer models participate in the [timeslot cycle](Time-management) by generating their power production and consumption quantities, based on weather and tariff terms, and reporting production and consumption through the corresponding TariffSubscription instances (provided by the server-interface component). They participate in the tariff-market cycle by inspecting available tariffs, and potentially switching their subscriptions.
 
-*Activation:* Markets will access this information through an API, defined in server-interface.
+*Activation:* Customer plugins are activated by competition-controller once/timeslot. They do not receive or originate messages directly; all their interactions are through the APIs of other plugins (such as the weather-service) and through Tariffs and TariffSubscriptions.
 
-## weather-service
-Provides weather forecasts and current-hour weather conditions. Some customer models will use this information to influence energy consumption (temperature, for example), and production (wind speed, sky cover). Brokers who have subscribed customers that are weather-sensitive will also need this data to predict production and consumption. In most cases, this component will be a proxy for an external data source containing real-world weather and forecast history data.
+## genco models
+These represent external players in the wholesale market, such as large power plants or wind farms. They may be simple simulation models, or they may be conduits for real-world bid data collected from existing wholesale markets.
 
-*Activation:* Customer instances will retrieve weather reports and weather forecasts through the WeatherService API, defined in server-interface. The same data will be serialized and sent to Brokers as messages by the broker-proxy, in response to an API call from the competition-controller. Forecasts will make predictions for the following 48 hours. Updated forecasts will be sent (or available through the API) every 24 hours, at midnight.
+*Activation:* Gencos are special kinds of brokers. They send and receive messages through the broker-proxy.
 
-## broker-proxy
-Receives messages from brokers and forwards them to server elements through API calls. Receives messages from server elements through its API (sendToBroker and broadcast) and forwards them to brokers.
+## powertac-server
+This is the top-level of the simulation server. It contains the `main` method, structures the overall simulation scenario through competition-control, and manages the simulation clock through its clock-control. It manages external connections and provides logging and message-routing services. It also provides several smaller services, including the broker-proxy and weather-service.
 
-*Activation:* A thread receives incoming messages and forwards them into the server. Outgoing messages arrive by API calls, but the API need not block waiting for the messages to be sent.
+A few of the individual elements of powertac-server deserve a more thorough discussion:
 
-## visualizer-proxy
-Gathers data for the visualizer through database queries and API calls, forwards results to the visualizer.
+### competition-control
+Structures the simulation, through three different mechanisms:
 
-*Activation:* TBD, possibly responds to REST calls from the visualizer.
+* Controls startup and shutdown of individual simulations. Each simulation starts up in two phases, called "pre-game" and "game". During the pre-game cycle, the logger is started, all the parameters for the simulation are determined (simulation length and speed, time period being simulated, and the setup parameters for all the components. Once the pre-game cycle is complete, brokers can log in, and a web interface could potentially be used to examine and adjust these parameters. The game is started after brokers have logged in; the specifics depend on whether the server is running in bootstrap mode. 
+* Handles virtually all behavior specific to bootstrap and sim modes of operation, although the actual data collection for bootstrap mode is delegated to the default-broker. In bootstrap mode, broker login is not allowed, the number of timeslots is fixed, and the bootstrap-data file is written at the completion of the simulation. In sim mode, the bootstrap data file is read. During pre-game the server environment is checked for consistency with the bootstrap environment (because the bootstrap file may be old, or from a different machine), and the configuration is updated to match the bootstrap environment. When the game is started, the bootstrap data is sent to brokers.
+* Implements the basic [time-management](Time-management) scheme. This behavior depends on the individual components registering for activation in specific phases. Because the mapping of components to phases is outside the purview of the components, the number of phases and the mapping of components to phases is specified in the server configuration file.
+
+### clock-control
+Provides the "ticks" that drive the simulation forward, ensures that the server always completes its work in each timeslot before starting the next, and allows external brokers to pause the clock. The pause feature is included to allow human decision-makers to participate in a competition. The details are described in the ["Simulation clock" section of the time management discussion](Time-management).
+
+### broker-proxy
+Receives messages from brokers and forwards them to server elements that have registered as listeners. Receives messages from server elements through its routing API and forwards them to brokers (which may be remote or local to the server, such as the default broker and the gencos).
+
+### visualizer-proxy
+Gathers all incoming and outgoing messages from the broker-proxy and forwards them to an internal or external visualizer to allow browser-based viewing of a game in progress.
+
+### weather-service
+Provides weather forecasts and current-hour weather conditions during each timeslot. Some customer models will use this information to influence energy consumption (temperature, for example), and production (wind speed, sky cover). Brokers who have subscribed customers that are weather-sensitive will also need this data to predict production and consumption. In most cases, this component will be a proxy for an external data source containing real-world weather and forecast history data.
+
+*Activation:* This module is activated during timeslot phase processing. Customer instances must retrieve weather reports and weather forecasts through the WeatherService API, defined in server-interface. The same data will be serialized and sent to brokers as messages through the broker-proxy.
