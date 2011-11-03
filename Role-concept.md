@@ -1,4 +1,7 @@
+[_up_](Architecture)
+
 #PowerTAC Role and Plugin concept
+**Note:** This page describes details of the original Grails prototype, and is largely irrelevant to the Spring/Java version. In particular, there is no longer a database, and the specific set of "plugin" modules is somewhat different.
 
 ##Overview 
 This page describes the core entities defined within the scope of
