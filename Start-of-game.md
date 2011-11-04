@@ -52,5 +52,10 @@ In Power TAC, we want to accept logins during a short window between the loading
 * Broker logs into sim server using the game-token given in the redirect.
 * Server validates the login and either rejects it, or logs the broker in and sets up the JMS channel to the broker.
 
+### Broker login inside the server
+Here is an approach for handling broker login inside the server. Brokers may be remote or local -- a local broker is a broker running as a server component, which may be a very nice way to do broker development.
+
+[[figures/broker-login.png|alt="broker login"|align="center"]]
+
 ## Start game
 After all the brokers have logged in (or some timeout period has passed), the web-app instructs the server to start. This could be a result of a user poking a button in a standalone research/development deployment, or could be an action taken by the tournament or experiment scheduler. At this point, the server sends bootstrap data to all brokers, and starts the sim.
