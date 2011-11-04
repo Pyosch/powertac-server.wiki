@@ -57,5 +57,14 @@ Here is an approach for handling broker login inside the server. Brokers may be 
 
 [[figures/broker-login.png|alt="broker login"|align="center"]]
 
+A broker can attempt to log in any time after the start of the pre-game phase in a simulation.
+
+* The pre-game phase is initialized with a list of brokers that are to be included, and possibly a time limit that allow a sim to proceed if some broker cannot make it in time.
+* Any attempt to log in before the broker list is initialized or after the sim starts would be rejected. It is up to the tournament scheduler to let remote brokers know when it's time to log in.
+* A local broker would implement InitializationService and do its login in the initialize() method. The local broker would need to provide its Broker implementation, because it might be a subclass of Broker and therefore it would not work for the broker-proxy or competition-control to create the Broker instance.
+* After initialization, but before starting the clock, the competition-control would wait for all brokers to log in. This will work as long as remote broker logins are processed in a separate thread, which should be the case.
+
+One unanswered question is where in this process the JMS queues get created for the remote brokers.
+
 ## Start game
 After all the brokers have logged in (or some timeout period has passed), the web-app instructs the server to start. This could be a result of a user poking a button in a standalone research/development deployment, or could be an action taken by the tournament or experiment scheduler. At this point, the server sends bootstrap data to all brokers, and starts the sim.
