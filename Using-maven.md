@@ -10,3 +10,7 @@ Maven expects multi-module `.jar` projects to "nest" into a master `pom` project
 * `server` is a single project, packaged as `pom`, composed of the rest of the modules.
 
 We'll still have to figure out how to get git to do the right thing with the nested project. It's important to keep the various modules separate for a variety of reasons, including testability and ability to replace them in a server config.
+
+## Observations
+
+I'm not sure it works to not include .project and .classpath, or perhaps Eclipse is not using maven to build server-interface. It did not correctly infer the classpath.
