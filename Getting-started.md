@@ -6,8 +6,8 @@ Setup information is also available for the older [Grails version of the server]
 
 * Required software
    * JDK 1.6 or higher
-   * Maven 2
-   * git
+   * Maven 2 (most of us are using maven 3.0.3)
+   * git (1.7.0.0 or later)
 * Optional software
    * A decent IDE, preferably one that knows how to work with Spring, AspectJ, and Maven. Most of us use the [Springsource tool suite STS](http://www.springsource.com/developer/sts), a packaged version of Eclipse.
 
@@ -15,15 +15,24 @@ Setup information is also available for the older [Grails version of the server]
 
 * Walls, _Spring in Action_, 3rd edition, Manning, 2011.
 * [Git book](http://book.git-scm.com/)
+* [O'Brien et al., _Maven by Example_](http://www.sonatype.com/books/mvnex-book/reference/index.html)
 * [Mockito documentation](http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html)
 * [Power TAC development standards and policies](Development-policies)
 
 ## Downloading the server
-Note that this is for a development setup. In the near future the entire process will be automated with Maven for a user setup.
+Note that this is for a development setup. The entire process is mostly automated with Maven and a shell script for a user setup. So far there is no Windows script for the final step.
 
-There are n git modules that are needed to run the server. The read-only URLs listed in dependency order; if you have a github account and want a read-write URL, it is an easy translation. For each one, you can download the code with `git clone url`.
+There are 9 git modules that are needed to run the server, but you only need to actually pull down the server if you just want to run the server. You only need to pull down common if you want to edit something in it. These are read-only URLs; if you have a github account and want a read-write URL, it is an easy translation. For each one, you can download the code with `git clone url`.
 
-* common: `git clone git://github.com/powertac/common.git`
+* powertac-server: `git clone git://github.com/powertac/powertac-server.git` - this is the server and all its modules other than common.
+* common: `git clone git://github.com/powertac/common.git` - you don't need this unless you want to look at the code or you need to make changes. Maven will download it for you when you build the server, or when you compile an agent that depends on it.
+
+The powertac-server project is a git archive that contains submodules. If you look in the accounting, auctioneer, etc. directories, you will see that they are empty. The git commands to populate them will pull in the exact versions that were in the development environment the last time someone saved them; they are not necessarily the most recent. If you run the script `src/main/scripts/submodule-setup.sh` you will get read-only copies of the latest versions of each of the projects. You can get read-write versions of all of them by first copying `rw.gitmodules` into `.gitmodules`. You can get a read-write version of one of them later by simply deleting the directory and cloning in a read-write version.
+
+Once you have downloaded the projects to a directory of your choice, you need to go into your ide and import the projects. In STS, it's simply `File->import->Maven->Existing Maven Projects`. When you import the server, it will create a number of additional projects for you. After everything settles down, it seems to be necessary to select powertac-server and then do `right-button->Maven->UpdateProjectConfiguration`. Let it do all of them.
+
+Other modules are automatically pulled down by the script. These are the URLs if you need them.
+
 * server-interface: `git clone git://github.com/powertac/server-interface.git`
 * accounting: `git clone git://github.com/powertac/accounting.git`
 * auctioneer: `git clone git://github.com/powertac/auctioneer.git`
@@ -31,14 +40,9 @@ There are n git modules that are needed to run the server. The read-only URLs li
 * distribution-utility: `git://github.com/powertac/distribution-utility.git`
 * genco: `git://github.com/powertac/genco.git`
 * household-customer: `git://github.com/powertac/household-customer.git` - note that this is not available as of 2011-10-25.
-* powertac-server: `git://github.com/powertac/powertac-server.git` - make sure you get the `spring-master` branch, not the `master` branch. The spring-master branch is set as the default on github, but your fancy git gui may try to retrieve the master branch anyway. You can tell which branch you are using with `git branch` on the command line.
-
-Once you have downloaded them to a directory of your choice, you need to go into your ide and import the projects. In STS, it's simply File->import.
 
 ## Building the server
-If you have "Build Automatically" set in your STS projects, the server will already be built at this point. Otherwise you just have to tell STS to do the build. Alternatively, you can use maven to do the build - just run mvn compile in the powertac-server directory.
-
-There have been some problems recently (as of late October 2011) with AspectJ errors when building with STS. If that happens, try building common outside of STS, using maven -- cd to common, do `mvn compile`.
+If you have "Build Automatically" set in STS, the server will already be built at this point. Otherwise you just have to tell STS to do the build. Alternatively, you can use maven to do the build - just run mvn compile in the powertac-server directory, or do `right-button->Run as->Maven build`.
 
 ## Running the server
 The server runs the Power TAC simulation in two modes:
@@ -46,4 +50,4 @@ The server runs the Power TAC simulation in two modes:
 1. In "bootstrap" mode, the model runs for a period of time with only the default broker, and collects data on customer power usage, market prices, and weather. This data is saved to a file at the end of the bootstrap period.
 2. In "sim" mode, the model loads a bootstrap data file and restores the model to its state at the end of the bootstrap period, then allows brokers to log in and sends them the bootstrap data before starting a simulation. The simulation literally starts at the end of the bootstrap period, so for example the first timeslot is not number 0, but the number of timeslots in the bootstrap period. Note that not all of the timeslot-related data is carried over from the bootstrap sim - for example, you cannot see the orderbooks from timeslots that completed in the bootstrap period.
 
-Until we have a web-based gui to control the server, you can run it from the command line. The main class is `org.powertac.server.PowerTacServer`. It takes one command line argument, the name of a file containing a sequence of simulation specifications. See the javadoc on PowerTacServer for details on the format of this file. Two example control files are included - `config/bootstrap.txt` runs a single bootstrap sim and saves the bootstrap dump in `boot-data.xml`, while `config/sim.txt` runs a normal sim using the data from `boot-data.xml`.
+Until we have a web-based gui to control the server, you can run it from the command line. The main class is `org.powertac.server.PowerTacServer` in the server-main project. It takes one command line argument, the name of a file containing a sequence of simulation specifications. See the javadoc on PowerTacServer for details on the format of this file. Two example control files are included in powertac-server/src/main/resources - `bootstrap.txt` runs a single bootstrap sim and saves the bootstrap dump in `boot-data.xml`, while `sim.txt` runs a normal sim using the data from `boot-data.xml`.
