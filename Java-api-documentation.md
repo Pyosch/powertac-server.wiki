@@ -1,4 +1,4 @@
-As of November 2011, javadoc is generated on the [Minnesota jenkins Ci server](http://tac04.cs.umn.edu:8080/). Here's the list broken down by module:
+As of November 2011, javadoc is generated on the [Minnesota Jenkins CI server](http://tac04.cs.umn.edu:8080/). Here's the list broken down by module:
 
 * [common](http://tac04.cs.umn.edu:8080/job/common/ws/target/site/apidocs/index.html)
 * [server-interface](http://tac04.cs.umn.edu:8080/job/server-master/ws/server-interface/target/site/apidocs/index.html)
