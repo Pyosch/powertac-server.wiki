@@ -1,6 +1,6 @@
 **Gather Weather Data**
               1) Access the HDSS Access System via the web address:
-              [http://has.ncdc.noaa.gov](http://has.ncdc.noaa.gov)\n
+              [http://has.ncdc.noaa.gov](http://has.ncdc.noaa.gov)
               2) Scan down the category boxes on the left side of the page to the "Surface and Marine" box.
               3) Select the "SRRS Text" link.   Takes me to this page:
                  [http://has.ncdc.noaa.gov/pls/plhas/HAS.FileAppSelect?datasetname=9957ANX](http://has.ncdc.noaa.gov/pls/plhas/HAS.FileAppSelect?datasetname=9957ANX)
@@ -10,6 +10,8 @@
               6) Leave output as FTP.
               7) Enter your e-mail address.
               8) Done
+***
+
 
 **Gather Forecast Weather Data**
               1) Goto [http://has.ncdc.noaa.gov/pls/plhas/HAS.FileAppSelect?datasetname=9957ANX](http://has.ncdc.noaa.gov/pls/plhas/HAS.FileAppSelect?datasetname=9957ANX)
