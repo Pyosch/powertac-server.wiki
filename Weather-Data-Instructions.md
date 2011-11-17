@@ -1,6 +1,6 @@
 **Gather Weather Data**
               1) Access the HDSS Access System via the web address:
-              [http://has.ncdc.noaa.gov](http://has.ncdc.noaa.gov)
+              [http://has.ncdc.noaa.gov](http://has.ncdc.noaa.gov)\n
               2) Scan down the category boxes on the left side of the page to the "Surface and Marine" box.
               3) Select the "SRRS Text" link.   Takes me to this page:
                  [http://has.ncdc.noaa.gov/pls/plhas/HAS.FileAppSelect?datasetname=9957ANX](http://has.ncdc.noaa.gov/pls/plhas/HAS.FileAppSelect?datasetname=9957ANX)
