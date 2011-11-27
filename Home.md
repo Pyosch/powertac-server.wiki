@@ -11,8 +11,8 @@ This space is for discussing and communicating design and implementation details
 * **Papers**: Can be found at [[http://www.powertac.org]].
 * **Javadoc**: As of November 2011, javadoc is generated on the Minnesota Jenkins CI server. Since the common module is built separately (so brokers can depend on it without sucking in server code), it's in two pieces.
 
-    * common
-    * server
+    * [common](http://tac04.cs.umn.edu:8080/job/common/ws/target/site/apidocs/index.html)
+    * [server](http://tac04.cs.umn.edu:8080/job/powertac-server/ws/target/site/apidocs/index.html)
 
 ## [[Getting Started]]
 Find out how to set up a development environment and hook up to the various tools that we use to share and coordinate our work.
