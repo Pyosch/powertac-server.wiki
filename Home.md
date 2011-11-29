@@ -11,7 +11,7 @@ This space is for discussing and communicating design and implementation details
 * **Papers**: Can be found at [[http://www.powertac.org]].
 * **Javadoc**: We are now using Doxygen to generate documentation on the Minnesota Jenkins CI server. Since the common module is built separately (so brokers can depend on it without sucking in server code), it's in two pieces, although the also contains common to ease navigation.
 
-    * [common](http://tac04.cs.umn.edu:8080/job/common/ws/target/site/api/html/index.html)
+    * [common](http://tac04.cs.umn.edu:8080/job/common/ws/target/site/apidocs/index.html)
     * [server](http://tac04.cs.umn.edu:8080/job/powertac-server/ws/target/site/api/html/index.html)
 
 ## [[Getting Started]]
