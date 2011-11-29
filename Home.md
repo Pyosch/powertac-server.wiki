@@ -9,10 +9,10 @@ This space is for discussing and communicating design and implementation details
 * **Issues**: Please use the github issue tracker for each specific repository.
 * **Discussions**: Please subscribe to the developers mailing list at [[http://power-tac-developers.975333.n3.nabble.com/]].
 * **Papers**: Can be found at [[http://www.powertac.org]].
-* **Javadoc**: As of November 2011, javadoc is generated on the Minnesota Jenkins CI server. Since the common module is built separately (so brokers can depend on it without sucking in server code), it's in two pieces.
+* **Javadoc**: We are now using Doxygen to generate documentation on the Minnesota Jenkins CI server. Since the common module is built separately (so brokers can depend on it without sucking in server code), it's in two pieces, although the also contains common to ease navigation.
 
-    * [common](http://tac04.cs.umn.edu:8080/job/common/ws/target/site/apidocs/index.html)
-    * server: [javadoc](http://tac04.cs.umn.edu:8080/job/powertac-server/ws/target/site/apidocs/index.html), [doxygen](http://tac04.cs.umn.edu:8080/job/powertac-server/ws/target/site/api/html/index.html)
+    * [common](http://tac04.cs.umn.edu:8080/job/common/ws/target/site/api/html/index.html)
+    * [server](http://tac04.cs.umn.edu:8080/job/powertac-server/ws/target/site/api/html/index.html)
 
 ## [[Getting Started]]
 Find out how to set up a development environment and hook up to the various tools that we use to share and coordinate our work.
