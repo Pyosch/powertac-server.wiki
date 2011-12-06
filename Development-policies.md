@@ -27,8 +27,10 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
 
 In IntelliJ Idea, go to Settings > Copyright > Copyright Profiles and create a new profile with the copyright text that is **not** wrapped into a Java comment. In Settings > Copyright add a new entry with the scope *All* and save. This will automatically add the copyright information to files you create or are working on.
 
+In Eclipse, simply load powerac-server/powertac-style.xml.
+
 ### Version Control
-After cloning the git repository, *always* start a new local branch before you start working. When you're done with your work you may pull the latest changes from the server into your master branch, then merge your working branch with the master branch and finally commit and push the master branch.
+After cloning the git repository, it's a good idea to start a new local branch before you start working. When you're done with your work you may pull the latest changes from the server into your master branch, then merge your working branch with the master branch and finally commit and push the master branch.
 
 ### Coding Guidelines
 
@@ -38,13 +40,13 @@ After cloning the git repository, *always* start a new local branch before you s
 * For all other code, include a header comment that explains what the code is, what role it plays, and how to use it. 
 
 ### Package (namespace) usage
-The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages.
+The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages, and the project owns the powertac.org url.
 
 ### Dependency management
 We are using [Apache Maven](http://maven.apache.org/) for dependency management and build automation. One place to start learning it is [Maven by Example](http://www.sonatype.com/books/mvnex-book/reference/public-book.html). Specific tips and procedures for its use are at [[Using Maven]].
 
 ## Third-Party packages
-Third-party Grails plugins may be used after careful testing, as long as they are automatically resolvable with the Grails dependency resolution process. If a plugin is going to be used by multiple Power TAC plugins, be sure you test with all of them, and that dependency versions are kept in sync.
+Third-party components may be used after careful testing and after consideration of architectural impact, as long as they are automatically resolvable with the maven dependency resolution process. If a component is going to be used by multiple Power TAC components, be sure you test with all of them, and that dependency versions are kept in sync.
 
 ## Issue Tracking
 We use [GitHub's issue tracking system](https://github.com/powertac/powertac-server/issues).
@@ -82,7 +84,7 @@ If you have made a completion estimate and are unable to meet it, please add a c
 For all but the most trivial issues, the fix should be confirmed by a second person before the issue is closed. If the fix is the subject of a pull request, then the second person is the one responding to the pull request. In any case, the issue should be closed with a comment describing how the fix was confirmed.
 
 ## Testing
-Grails is a dynamic language that does little compile-time code analysis. As a result, careful unit and integration testing is the first line of defense against nasty surprises at the system level.
+Thoughtful design and careful implementation is the first line of defense against defects. Next is attention to compiler errors and warnings. Careful unit and integration testing is also a strong defense against nasty surprises at the system level.
 
 ## Committing Code
 * Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]
@@ -93,47 +95,6 @@ Grails is a dynamic language that does little compile-time code analysis. As a r
 * If you intend to push changes to a shared master branch rather than your own fork, be sure you know what you are doing and completely understand the consequences.
 
 ## Creating a release package
-A release package contains packaged versions of the server, the demo broker, and all plugins, along with descriptive documentation in the form of release notes that describe the capabilities of the release and list know outstanding issues.
+A release package contains packaged versions of the server with its components, the broker framework, and the common package, along with descriptive documentation in the form of release notes that describe the capabilities of the release and list known outstanding issues.
 
-Here's a step-by-step process for creating a release package:
-
-1. Make sure your master branch is up to date. Because of the need to change the config in the release, you don't want to have to merge from the release back to the master.
-2. Make sure the plugin.xml file is NOT in the master branch. That gets created automatically during the packaging process on the release branch, and does not need to be committed.
-3. On the master branch, update plugin version id in the plugin descriptor for each plugin that has changed since the last release.
-4. Make sure your .grails/settings.groovy contains your repository credentials (you need an account on the KIT artifactory system). Here's an example:
-```groovy
-grails.project.dependency.distribution = {
-  remoteRepository(id: "powertacPlugins", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-release-local/") {
-    authentication username: "actual-username", password: "actual-password"
-  }
-  remoteRepository(id: "powertacPluginSnapshots", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-snapshot-local/") {
-    authentication username: "actual-username", password: "actual-password"
-  }
-}
-```
-3. In BuildConfig.groovy, remove the grails.project.dependency.distribution clause. Note that this step will go away once it has been completed on all plugins.
-5. Install the maven-publisher plugin, even if it's already there, to get the latest version.
-6. Once the master branch is in good shape, test it, then commit and push it.
-7. For each plugin, sorted topologically by dependency (start with common and random, which have no dependencies):
-    1.  Create a new branch for the release (such as release-0.3) in the server and each plugin (git checkout -b release-0.3).
-    2. Blow away the directory ~/.grails/1.3.7/projects/plugin-name. Failure to do this will cause build problems because apparently transitive dependencies are expressed differently when using inline (local) dependencies rather than maven dependencies.
-    4. Also in BuildConfig.groovy, remove all inline (local) dependencies specified using grails.plugin.location, and add them back using the plugins clause inside grails.project.dependency.resolution. Do NOT use grails install-plugin. See powertac-server-interface for a working example.
-    2. Build, test and commit locally.
-    5. Publish as
-       ```
-       grails maven-deploy --repository=powertacPlugins
-       ```
-    6. Push the new release branch back to github as
-       ```
-       git push origin release-0.3
-       ```
-8. The powertac-server and powertac-demo-agent-grails packages are not plugins. Once all the plugins are packaged and installed in the server and demo agent, you package those as
-    ```
-    grails war
-    ```
-which creates a .war file for distribution. This file does not get published in the artifactory, but instead is distributed along with the release notes to users.
-10. Test the distribution by setting up a local install of tomcat6, and deploy the .war file. That should retrieve all the plugins automatically the first time you run it. Note that you may want to adjust the memory limits within tomcat by setting 
-    ```
-    JAVA_OPTS="-XX:MaxPermSize=1024M -Xmx1024M"
-    ```
-in /tomcat/bin/setenv.sh (you may need to create this file if it's not already there).
+We use the Sonatype maven repo for snapshot artifacts, and Maven Central for release artifacts. The process of posting snapshots and releases is [described in detail on the Sonatype site](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). If you need access to post snapshots and release packages, please contact John.
