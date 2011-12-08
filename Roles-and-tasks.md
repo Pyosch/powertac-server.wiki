@@ -124,6 +124,12 @@ Each entry should give name, location, role, and tasks they have committed to. P
   * Implementation of the household simulation agents.
   * Implementation of the consumers simulation agents.
 
+### Zoheb Borbora
+* Location: Minneapolis, USA (Minnesota)
+* Roles: PhD Candidate in Dept. of Computer Science and Engineering, University of Minnesota.
+* Responsibilities:
+  * Evaluation and implementation of trust and reputation metrics in the PowerTAC system
+
 # Alumnis
 ### Carsten Block
 * Location: Freiburg, Germany
