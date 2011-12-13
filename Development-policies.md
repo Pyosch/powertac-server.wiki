@@ -109,6 +109,6 @@ A release is a stable foundation on which our stakeholders can base their work. 
 ### Creating a release package
 A release package contains packaged versions of the server with its components, the broker framework, and the common package, along with descriptive documentation in the form of release notes that describe the capabilities of the release and list known outstanding issues.
 
-For the code, the maven-release-plugin takes care of generating the 
+For the code, the [maven-release-plugin](http://maven.apache.org/plugins/maven-release-plugin/index.html) takes care of generating many of the artifacts required for a release. So far, it does not generate the distribution package for the server.
 
 We use the Sonatype maven repo for snapshot artifacts, and Maven Central for release artifacts. The process of posting snapshots and releases is [described in detail on the Sonatype site](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). If you need access to post snapshots and release packages, please contact John.
