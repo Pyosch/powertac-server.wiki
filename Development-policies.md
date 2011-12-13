@@ -94,7 +94,21 @@ Thoughtful design and careful implementation is the first line of defense agains
 * In order to commit code, you should be a collaborator on the repository you are working on. You can always commit code to your own fork. In order to become a collaborator on one of the shared archives, ask for collaboration rights.
 * If you intend to push changes to a shared master branch rather than your own fork, be sure you know what you are doing and completely understand the consequences.
 
-## Creating a release package
+## Releasing code and other artifacts
+A release is a stable foundation on which our stakeholders can base their work. A particular release may contain all or many of these elements:
+
+* A release identifier, typically of the form a.b.c, where a is incremented for major releases, b for minor releases, and c for bugfix releases. The first release of the Java/Spring version is 0.1.0. The version for the 2012 competition should be 1.0.x.
+* A compatible set of versions of a number of code modules. At least the top-level modules must be labeled with the release identifier.
+* A written description of the release, ([here's an example](http://www.powertac.org/wiki/index.php/Getting_Started#Release_notes_for_Power_TAC_server_version_0.1.0.2C_December_2011)) with a list of features and known issues. The issues should all be in the github issue tracker, and the release notes should link to the individual issues. The feature list in most cases should concentrate on differences from the previous release.
+* A tag, with the name of the release, in the git repos of all modules included in the release.
+* For all major and minor releases, a new branch, with the name of the release in the git repos of all included modules. This is the branch on which maintenance of the release will take place, from where bugfix releases will originate.
+* A set of jars, including binary, source, and javadoc, as required for promotion to Maven Central.
+* A distribution package, generated from the directory server-master/server-distribution in the released version of powertac-server. This package must be named for the release, and packaged into a compressed tar and uploaded as a "download package" on the [powertac-server download page](https://github.com/powertac/powertac-server/downloads).
+* An update of the game specification that matches the code.
+
+### Creating a release package
 A release package contains packaged versions of the server with its components, the broker framework, and the common package, along with descriptive documentation in the form of release notes that describe the capabilities of the release and list known outstanding issues.
+
+For the code, the maven-release-plugin takes care of generating the 
 
 We use the Sonatype maven repo for snapshot artifacts, and Maven Central for release artifacts. The process of posting snapshots and releases is [described in detail on the Sonatype site](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). If you need access to post snapshots and release packages, please contact John.
