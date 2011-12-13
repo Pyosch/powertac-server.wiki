@@ -1,5 +1,9 @@
 # Getting started with the Java/Spring server
 
+The instructions on this page are for those who wish to operate the Power TAC server in a source environment, either because you wish to modify or add on to the server, or you intend to develop a broker in the server environment (more on that soon), or you simply want to have access to the source. Keep in mind, though, that the source is [linked into the online documentation](http://tac04.cs.umn.edu:8080/job/powertac-server/ws/target/site/api/html/index.html). This may be more convenient than viewing it in Eclipse.
+
+If you do not need source, you can operate the server from a [binary release or snapshot distribution](http://www.powertac.org/wiki/index.php/Getting_Started).
+
 Setup information is also available for the older [Grails version of the server](Getting-started-Grails).
 
 ## Prerequisites
@@ -50,4 +54,15 @@ The server runs the Power TAC simulation in two modes:
 1. In "bootstrap" mode, the model runs for a period of time with only the default broker, and collects data on customer power usage, market prices, and weather. This data is saved to a file at the end of the bootstrap period.
 2. In "sim" mode, the model loads a bootstrap data file and restores the model to its state at the end of the bootstrap period, then allows brokers to log in and sends them the bootstrap data before starting a simulation. The simulation literally starts at the end of the bootstrap period, so for example the first timeslot is not number 0, but the number of timeslots in the bootstrap period. Note that not all of the timeslot-related data is carried over from the bootstrap sim - for example, you cannot see the orderbooks from timeslots that completed in the bootstrap period.
 
-Until we have a web-based gui to control the server, you can run it from the command line. The main class is `org.powertac.server.PowerTacServer` in the server-main project. It takes one command line argument, the name of a file containing a sequence of simulation specifications. See the javadoc on PowerTacServer for details on the format of this file. Two example control files are included in powertac-server/src/main/resources - `bootstrap.txt` runs a single bootstrap sim and saves the bootstrap dump in `boot-data.xml`, while `sim.txt` runs a normal sim using the data from `boot-data.xml`. Each of these examples runs a single simulation and exits, but you can run multiple simulations back-to-back by simply adding lines to the file.
+Until we have a web-based gui to control the server, you can run it from the command line. The main class is `org.powertac.server.PowerTacServer` in the server-main project. It takes one command line argument, the name of a file containing a sequence of simulation specifications. See the javadoc on PowerTacServer for details on the format of this file. Two example control files are included in powertac-server/server-master/server-distribution/config - `bootstrap.txt` runs a single bootstrap sim and saves the bootstrap dump in `boot-data.xml`, while `sim.txt` runs a normal sim using the data from `boot-data.xml`. Each of these examples runs a single simulation and exits, but you can run multiple simulations back-to-back by simply adding lines to the file.
+
+### Setting up a run configuration in Eclipse/STS
+
+Some folks have had trouble figuring this out. Here is the step-by-step:
+
+* In STS, poke Run->Run Configurations.
+* In the dialog, choose Aspect/Java application in the left-hand panel, then poke "new".
+* Give the run configuration a name, like "server bootstrap".
+* The project is server-main, the main class is org.powertac.server.PowerTacServer.
+* Under the arguments tab, you need to specify a script file. The sample that comes with the distribution is in ../server-master/server-distribution/config/bootstrap.txt. If you create your own script file, you can put it anywhere you want.
+* Finally, under the Common tab, you can choose to have the new run configuration show up in the debug and run menus. It should also allocate a console and run in the background, but those should be the default settings. 
