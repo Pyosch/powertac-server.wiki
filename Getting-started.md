@@ -45,6 +45,10 @@ Other modules are automatically pulled down by the script. These are the (read-o
 * genco: `git://github.com/powertac/genco.git`
 * household-customer: `git://github.com/powertac/household-customer.git`
 
+### Updating the server
+
+Once you have a source setup and have been using it, you may want to periodically pull down updates from github. You have to pull updates for common separately from the rest of the server. For the server, pull powertac-server, then run `src/main/scripts/gitAll pull origin master` to get updates to all the modules. If git complains about local changes, you may need to stash or revert those changes (use `git checkout -- filename` to revert an individual file) before git will pull down an update.
+
 ## Building the server
 If you have "Build Automatically" set in STS, the server will already be built at this point. Otherwise you just have to tell STS to do the build. Alternatively, you can use maven to do the build - just run `mvn compile` in the powertac-server directory, or do `right-button->Run as->Maven build`.
 
