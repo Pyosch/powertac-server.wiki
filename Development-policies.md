@@ -109,6 +109,7 @@ A release is a stable foundation on which our stakeholders can base their work. 
 ### Creating a release package
 A release package contains packaged versions of the server with its components, the broker framework, and the common package, along with descriptive documentation in the form of release notes that describe the capabilities of the release and list known outstanding issues.
 
+We use the Sonatype maven repo for snapshot artifacts, and Maven Central for release artifacts. The process of posting snapshots and releases is [described in detail on the Sonatype site](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). If you need access to post snapshots and release packages, please contact John.
 For the code, the [maven-release-plugin](http://maven.apache.org/plugins/maven-release-plugin/index.html) takes care of generating many of the artifacts required for a release. So far, it does not generate the distribution package for the server.
 
 Released artifacts cannot depend on SNAPSHOT artifacts. In order to satisfy dependencies at each stage of the release process, the server must be released in three stages:
@@ -117,4 +118,4 @@ Released artifacts cannot depend on SNAPSHOT artifacts. In order to satisfy depe
 2. server-master is next. It depends on common, and the rest of the server components depend on it. It cannot be staged using the release plugin, as long as it lives in the same github repo with powertac-server. This is because the release:perform process seems to get confused at the point where it tries to checkout the tagged version from git. It ends up trying to find all the server component poms in empty directories. To release server-master, simply edit out the SNAPSHOT from the version number, commit and tag it, then sign it and create a bundle. Then stage and release the bundle using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
 3. last is powertac-server.
 
-We use the Sonatype maven repo for snapshot artifacts, and Maven Central for release artifacts. The process of posting snapshots and releases is [described in detail on the Sonatype site](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). If you need access to post snapshots and release packages, please contact John.
+Once all the components are available on [Maven Central](http://search.maven.org), you can create and post the actual release package. That is simply the updated content of powertac-server/server-master/server-distribution, as a .tgz, posted to [the powertac-server download page](https://github.com/powertac/powertac-server/downloads).
