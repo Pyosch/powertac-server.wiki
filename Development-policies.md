@@ -111,4 +111,10 @@ A release package contains packaged versions of the server with its components, 
 
 For the code, the [maven-release-plugin](http://maven.apache.org/plugins/maven-release-plugin/index.html) takes care of generating many of the artifacts required for a release. So far, it does not generate the distribution package for the server.
 
+Released artifacts cannot depend on SNAPSHOT artifacts. In order to satisfy dependencies at each stage of the release process, the server must be released in three stages:
+
+1. common comes first, unless a server release is being made without a corresponding common release. The standard maven release:prepare - release:perform process works well.
+2. server-master is next. It depends on common, and the rest of the server components depend on it. It cannot be staged using the release plugin, as long as it lives in the same github repo with powertac-server. This is because the release:perform process seems to get confused at the point where it tries to checkout the tagged version from git. It ends up trying to find all the server component poms in empty directories. To release server-master, simply edit out the SNAPSHOT from the version number, commit and tag it, then sign it and create a bundle. Then stage and release the bundle using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
+3. last is powertac-server.
+
 We use the Sonatype maven repo for snapshot artifacts, and Maven Central for release artifacts. The process of posting snapshots and releases is [described in detail on the Sonatype site](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). If you need access to post snapshots and release packages, please contact John.
