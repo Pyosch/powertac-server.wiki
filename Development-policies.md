@@ -112,7 +112,7 @@ A release package contains packaged versions of the server with its components, 
 We use the Sonatype maven repo for snapshot artifacts, and Maven Central for release artifacts. The process of posting snapshots and releases is [described in detail on the Sonatype site](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). If you need access to post snapshots and release packages, please contact John.
 For the code, the [maven-release-plugin](http://maven.apache.org/plugins/maven-release-plugin/index.html) takes care of generating many of the artifacts required for a release. So far, it does not generate the distribution package for the server.
 
-Released artifacts cannot depend on SNAPSHOT artifacts. In order to satisfy dependencies at each stage of the release process, the server must be released in three stages:
+Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases are always created from the master branch, and bugfix releases are always created from the release branch. In order to satisfy dependencies at each stage of the release process, the server must be released in three stages:
 
 1. common comes first, unless a server release is being made without a corresponding common release. The standard maven release:prepare - release:perform process works well.
 1. server-master is next. It depends on common, and the rest of the server components depend on it. It cannot be staged using the release plugin, as long as it lives in the same github repo with powertac-server. This is because the release:perform process seems to get confused at the point where it tries to checkout the tagged version from git. It ends up trying to find all the server component poms in empty directories. To release server-master, simply edit out the SNAPSHOT from the version number, commit and tag it (using an [annotated tag](http://learn.github.com/p/tagging.html) named vx.y.z), then sign it and create a bundle. Then stage and release the bundle using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
@@ -126,6 +126,8 @@ Released artifacts cannot depend on SNAPSHOT artifacts. In order to satisfy depe
    * Edit the powertac dependencies in the pom.xml to the development version (0.2.0-SNAPSHOT in this case) and commit.
 1. Close and release all the modules using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
 1. Finally, update the version numbers in server-master/server-distribution/pom.xml. 
+1. Push all changes up to github.
+1. For major and minor releases only (not bugfix releases), you need to create the maintenance branches for each released component. You do this as follows: check out the tag that was created by maven during the release:prepare step, then create the branch locally as `git checkout -b release-a.b`, then `git push origin release-a.b`.
 
 Once all the components are available on [Maven Central](http://search.maven.org), you can create and post the actual release package. That is simply the updated content of powertac-server/server-master/server-distribution, as a .tgz, posted to [the powertac-server download page](https://github.com/powertac/powertac-server/downloads).
 
