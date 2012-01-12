@@ -4,7 +4,7 @@
 
 The simulation proceeds in a sequence of timeslots of an equal duration (nominally one hour sim time, 5 seconds or less real time). Each timeslot has a sequence number that starts from 0, a start time, and an end time. At any given time, a set of future timeslots is "enabled," which means that they are open for trading in the wholesale market. The current timeslot and all past timeslots are always closed.
 
-[[figures/timeslot-sequence.png|width=600px]]
+[[figures/timeslot-sequence.png|width=480px]]
 
 In the figure, we see the situation at a particular time. Two parameters define the set of timeslots open for trading at a given time: `timeslotsOpen` is the number of timeslots open for trading; `deactivateTimeslotsAhead` is the number of close timeslots between the current time and the first open timeslot.
 
