@@ -11,12 +11,12 @@ In the figure, we see the situation at a particular time. Two parameters define 
 ## Simulation clock
 The CompetitionController sets up the TimeService to keep simulation time by setting four parameters: 
 
-* `base` is the start of the simulated time period represented within the simulation.
-* `start` is the wall-clock time at which the simulation starts.
+* `base` is the start of the simulated time period represented within the simulation. In bootstrap mode, this is the beginning of the simulation. In sim mode, it is the beginning of the bootstrap period.
+* `start` is the wall-clock time at which the simulation starts. In sim mode, it is when the sim starts, not when the bootstrap would have started if it were run immediately before the sim.
 * `rate` is the ratio of time progress inside the simulation to progress outside. So if rate=600, then time passes 600 times faster in the simulation than in the real world. This rate compresses an hour into 6 seconds.
 * `modulo` is the smallest increment of time represented in the simulation environment. Typically this is the length of a timeslot.
 
-The base, rate, and modulo values are communicated to brokers at the start of a game in the Competition instance. The start value is communicated in the sim-start message once all server initialization is complete.
+The base, rate, and modulo values are communicated to brokers at the start of a game in the Competition instance. The start value is communicated in the sim-start message once all server initialization is complete. To correctly set its clock, the broker must compute a base time that represents the beginning of the sim, by adding the duration of the bootstrap period (the sum of `bootstrapDiscardedTimeslots` and `bootstrapTimeslotCount` multiplied by `timeslotDuration`) to the `simulationBaseTime` given in the Competition instance.
 
 The current simulation time is computed as `simTime = (base + (currentTime - start) * rate)`
 truncated to the last time when `simTime % modulo = 0`.
