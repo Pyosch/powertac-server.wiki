@@ -1,3 +1,5 @@
+[_up_](Architecture)
+
 The Power TAC server is a collection of configurable modules. The goal of this discussion is to arrive at a clear, consistent set of principles for how, when, and from where various configuration information is introduced to the server.
 
 Here are some goals for an ideal configuration model:
