@@ -21,11 +21,11 @@ How simulation time is measured and managed.
 ## [[Tariffs and Contracts|Tariff-representation]]
 Tariffs are published and revoked by the brokers. Customers can subscribe or negotiate a published tariff. A subscribed tariff is a contract and lasts one or more days. As the accounting service is responsible for storing tariffs and logging contract relationships it acts as an intermediary entity between brokers and customers.
 
-## [Scenarios](Scenarios)
-A collection of operational scenarios to help clarify and understand how the server works.
-
 ## [Server configuration](Server-configuration)
 How the server is configured, how configuration information is represented and communicated to the server.
+
+## [Scenarios](Scenarios)
+A collection of operational scenarios to help clarify and understand how the server works.
 
 ## [Server roles and database tables](Role Concept)
 **NOTE:** This applies only to the Grails prototype server. Associations between major server roles and database tables.
