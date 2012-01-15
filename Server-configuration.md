@@ -12,6 +12,7 @@ Here are some goals for an ideal configuration model:
 * Constraints on configuration values should be automatically communicated and applied to the extent possible.
 * It should be possible to write expressions for configuration values that include the values of other
 configuration values as variables.
+* Configuration expressions should be able to create and configure new instances of domain types, such as Gencos.
 
 As of version 0.1.0 (December 2011), the server is configured by reading several configuration files:
 
