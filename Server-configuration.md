@@ -4,7 +4,7 @@ The Power TAC server is a collection of configurable modules. The goal of this d
 
 Here are some goals for an ideal configuration model:
 
-* Information about what properties and behaviors are configurable should be readily accessible and understandable by all users who might have an interest in creating a non-standard configuration.
+* Information about what properties and behaviors are configurable should be readily accessible and understandable by all users who might have an interest in creating a non-standard configuration. This includes users who wish to create configurations by editing text files, those who wish to edit configurations through a simple web interface on the server, and those who wish to configure tournament or experimental games to be run at a later time.
 * Since the server is modular, configuration data sources should also be modular.
 * Configurability should not introduce unnecessary duplication. Ideally, the presence of a setter method with appropriate annotation and documentation would be enough. Otherwise, there is always the problem of keeping configurable code, documentation (including descriptions on web pages) and the config files in sync.
 * Reasonable default values should be provided and documented. Ideally these are simply hard-coded to avoid duplication and extra work.
