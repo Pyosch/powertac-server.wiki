@@ -15,9 +15,6 @@ What gets logged, and how are logfiles managed? What exceptions are we using, wh
 ## [Visualizer architecture](Visualizer-architecture)
 Game visualizer overview, technology overview and description.
 
-## [Server roles and database tables](Role Concept)
-Associations between major server roles and database tables.
-
 ## [[Time management]]
 How simulation time is measured and managed.
 
@@ -26,3 +23,6 @@ Tariffs are published and revoked by the brokers. Customers can subscribe or neg
 
 ## [Scenarios](Scenarios)
 A collection of operational scenarios to help clarify and understand how the server works.
+
+## [Server roles and database tables](Role Concept)
+**NOTE:** This applies only to the Grails prototype server. Associations between major server roles and database tables.
