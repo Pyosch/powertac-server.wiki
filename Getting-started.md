@@ -74,3 +74,9 @@ Some folks have had trouble figuring this out. Here is the step-by-step:
 * The project is server-main, the main class is org.powertac.server.PowerTacServer.
 * Under the arguments tab, you need to specify a script file. The sample that comes with the distribution is in ../server-master/server-distribution/config/bootstrap.txt. If you create your own script file, you can put it anywhere you want.
 * Finally, under the Common tab, you can choose to have the new run configuration show up in the debug and run menus. It should also allocate a console and run in the background, but those should be the default settings. 
+
+## Running the server outside of STS
+
+If you want to run an agent in STS, it can be useful to run the server as a separate process or on a separate machine. You can do that with a [released version](http://www.powertac.org/wiki/index.php/Getting_Started) of the server, of course. but it is also very useful to be able to do it with a development version.
+
+The server is run with maven, so maven can manage dependencies and build the classpath. To run a development version of the server using maven, you need to first install (use `mvn install`) each of the server components. You should do this in dependency order: common, server-master, server-interface, accounting, ..., server-main. Once all the pieces are installed, you can go to the server-distribution directory and run it. Instructions are in server-distribution/README.md.
