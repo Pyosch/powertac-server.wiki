@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="744.09448819"
+   height="1052.3622047"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.47 r22583"
+   sodipodi:docname="server-mgmt.svg">
+  <defs
+     id="defs4">
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow1Lend"
+       style="overflow:visible;">
+      <path
+         id="path3675"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1.0pt;marker-start:none;"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective10" />
+    <inkscape:perspective
+       id="perspective2832"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2868"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2868-7"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1"
+     inkscape:cx="267.5"
+     inkscape:cy="516"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1255"
+     inkscape:window-height="1000"
+     inkscape:window-x="25"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#e9f9e7;fill-opacity:1;stroke:#000000;stroke-width:0.81199998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2816"
+       width="148"
+       height="67"
+       x="100"
+       y="297.36218"
+       rx="6"
+       ry="6" />
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#e9f9e7;fill-opacity:1;stroke:#000000;stroke-width:0.81199998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;font-family:DejaVu Sans Mono;-inkscape-font-specification:DejaVu Sans Mono"
+       x="173"
+       y="327.36218"
+       id="text2818"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan2820"
+         x="173"
+         y="327.36218"
+         style="font-size:14px;-inkscape-font-specification:Liberation Sans;font-family:Liberation Sans;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal">Tournament</tspan><tspan
+         sodipodi:role="line"
+         x="173"
+         y="344.86218"
+         id="tspan2822"
+         style="font-size:14px;-inkscape-font-specification:Liberation Sans;font-family:Liberation Sans;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal">Scheduler</tspan></text>
+    <rect
+       style="fill:#e9f9e7;fill-opacity:1;stroke:#000000;stroke-width:0.81199998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2816-0"
+       width="82"
+       height="67"
+       x="370"
+       y="297.86218"
+       rx="6"
+       ry="6" />
+    <text
+       xml:space="preserve"
+       style="font-size:14px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#e9f9e7;fill-opacity:1;stroke:#000000;stroke-width:0.81199998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;font-family:DejaVu Sans Mono;-inkscape-font-specification:DejaVu Sans Mono"
+       x="411"
+       y="336.36218"
+       id="text2846"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan2848"
+         x="411"
+         y="336.36218"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans">jenkins</tspan></text>
+    <rect
+       style="fill:#e3dbdb;fill-opacity:1;stroke:#000000;stroke-width:0.81199997999999984;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2856"
+       width="142"
+       height="68"
+       x="358"
+       y="484.36218"
+       rx="0"
+       ry="0" />
+    <rect
+       style="fill:#e3dbdb;fill-opacity:1;stroke:#000000;stroke-width:0.81199998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2856-7"
+       width="142"
+       height="68"
+       x="350"
+       y="477.36218"
+       rx="0"
+       ry="0" />
+    <rect
+       style="fill:#e3dbdb;fill-opacity:1;stroke:#000000;stroke-width:0.81199998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2856-1"
+       width="142"
+       height="68"
+       x="342"
+       y="468.36218"
+       rx="0"
+       ry="0" />
+    <rect
+       style="fill:#e9f9e7;fill-opacity:1;stroke:#000000;stroke-width:0.81199998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2850"
+       width="95"
+       height="30"
+       x="367"
+       y="498.36218"
+       rx="6"
+       ry="6" />
+    <text
+       xml:space="preserve"
+       style="font-size:14px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#e9f9e7;fill-opacity:1;stroke:#000000;stroke-width:0.81199998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;font-family:DejaVu Sans Mono;-inkscape-font-specification:DejaVu Sans Mono"
+       x="413"
+       y="517.36218"
+       id="text2852"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan2854"
+         x="413"
+         y="517.36218"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans">Server</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:14px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#e3dbdb;fill-opacity:1;stroke:#000000;stroke-width:0.81199998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;font-family:DejaVu Sans Mono;-inkscape-font-specification:DejaVu Sans Mono"
+       x="383"
+       y="484.36218"
+       id="text2891"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan2893"
+         x="383"
+         y="484.36218"
+         style="font-size:13px;font-weight:normal;-inkscape-font-specification:Liberation Mono;font-family:Liberation Mono;font-style:normal;font-stretch:normal;font-variant:normal">machine n</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="m 248,331.0183 122,0.25738"
+       id="path2895"
+       inkscape:connector-type="polyline"
+       inkscape:connection-start="#rect2816"
+       inkscape:connection-end="#rect2816-0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="m 411.39181,364.86218 1.21053,103.5"
+       id="path2839"
+       inkscape:connector-type="polyline"
+       inkscape:connection-start="#rect2816-0"
+       inkscape:connection-end="#rect2856-1" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Mono;-inkscape-font-specification:Liberation Mono"
+       x="443"
+       y="400.36218"
+       id="text3805"><tspan
+         sodipodi:role="line"
+         id="tspan3807"
+         x="443"
+         y="400.36218"
+         style="text-align:center;text-anchor:middle">start,</tspan><tspan
+         sodipodi:role="line"
+         x="443"
+         y="415.36218"
+         id="tspan3809"
+         style="text-align:center;text-anchor:middle">cleanup,</tspan><tspan
+         sodipodi:role="line"
+         x="443"
+         y="430.36218"
+         id="tspan3811"
+         style="text-align:center;text-anchor:middle">finish</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="m 366,515.36218 c 0,0 -101.53426,-6.21584 -139,-36 -33.84536,-26.90606 -60,-115 -60,-115"
+       id="path3813"
+       sodipodi:nodetypes="cac" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Mono;-inkscape-font-specification:Liberation Mono"
+       x="243"
+       y="416.36218"
+       id="text3999"><tspan
+         sodipodi:role="line"
+         id="tspan4001"
+         x="243"
+         y="416.36218"
+         style="text-align:center;text-anchor:middle">requests,</tspan><tspan
+         sodipodi:role="line"
+         x="243"
+         y="431.36218"
+         id="tspan4003"
+         style="text-align:center;text-anchor:middle">notifications</tspan><tspan
+         sodipodi:role="line"
+         x="243"
+         y="446.36218"
+         id="tspan4005"
+         style="text-align:center;text-anchor:middle">(REST)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Mono;-inkscape-font-specification:Liberation Mono"
+       x="308"
+       y="346.36218"
+       id="text4007"><tspan
+         sodipodi:role="line"
+         id="tspan4009"
+         x="308"
+         y="346.36218"
+         style="text-align:center;text-anchor:middle">action request</tspan><tspan
+         sodipodi:role="line"
+         x="308"
+         y="361.36218"
+         id="tspan4011"
+         style="text-align:center;text-anchor:middle">(REST)</tspan></text>
+  </g>
+</svg>
