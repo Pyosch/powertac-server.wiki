@@ -12,4 +12,4 @@ If a server fails, the Tournament Scheduler must be able to detect the fact, cle
 * Have the server compute its timeslot count and send it to the Tournament Scheduler when it starts, and then send a "heartbeat" message every 10 timeslots or so. The Tournament Scheduler would have to detect the fact that a heartbeat had NOT arrived on time (thus being required to prove a negative) and trigger the cleanup process.
 
 
-[[figures/server-mgmt.png|alt=server management scheme|align=center]]
+[[figures/server-mgmt.png|alt="server management scheme"|align=center]]
