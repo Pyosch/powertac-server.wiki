@@ -9,7 +9,7 @@ We assume the following:
 ### 2. The broker talks to a REST interface of the webapp
 When the broker successfully logs in (at, e.g., /login), the web-app may return the following:
 
-1. If a competition (how is this competition determined?) is accepting brokers, the web-app returns the location to the server's JMS endpoint
+1. If a competition (how is this competition determined?) is accepting brokers, the web-app returns the location to the server's JMS endpoint, a cryptographic tag to identify itself with the server, and a time interval during which the server will accept logins.
 2. If the competition is not accepting brokers (because it may not have been started yet), the web-app returns a time-interval after which the broker should check back by logging in again
 
 ### 3. Startup data

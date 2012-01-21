@@ -1,13 +1,17 @@
 # Getting started with the Java/Spring server
 
+The instructions on this page are for those who wish to operate the Power TAC server in a source environment, either because you wish to modify or add on to the server, or you intend to develop a broker in the server environment (more on that soon), or you simply want to have access to the source. Keep in mind, though, that the source is [linked into the online documentation](http://tac04.cs.umn.edu:8080/job/powertac-server/ws/target/site/api/html/index.html). This may be more convenient than viewing it in Eclipse.
+
+If you do not need source, you can operate the server from a [binary release or snapshot distribution](http://www.powertac.org/wiki/index.php/Getting_Started).
+
 Setup information is also available for the older [Grails version of the server](Getting-started-Grails).
 
 ## Prerequisites
 
 * Required software
    * JDK 1.6 or higher
-   * Maven 2
-   * git
+   * Maven 2 (most of us are using maven 3.0.3)
+   * git (1.7.0.0 or later)
 * Optional software
    * A decent IDE, preferably one that knows how to work with Spring, AspectJ, and Maven. Most of us use the [Springsource tool suite STS](http://www.springsource.com/developer/sts), a packaged version of Eclipse.
 
@@ -15,30 +19,42 @@ Setup information is also available for the older [Grails version of the server]
 
 * Walls, _Spring in Action_, 3rd edition, Manning, 2011.
 * [Git book](http://book.git-scm.com/)
+* [O'Brien et al., _Maven by Example_](http://www.sonatype.com/books/mvnex-book/reference/index.html)
 * [Mockito documentation](http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html)
 * [Power TAC development standards and policies](Development-policies)
 
 ## Downloading the server
-Note that this is for a development setup. In the near future the entire process will be automated with Maven for a user setup.
+Note that this is for a development setup. The entire process is mostly automated with Maven and a shell script for a user setup. So far there is no Windows script for the final step.
 
-There are n git modules that are needed to run the server. The read-only URLs listed in dependency order; if you have a github account and want a read-write URL, it is an easy translation. For each one, you can download the code with `git clone url`.
+There are 9 git modules that are needed to run the server, but you only need to actually pull down the server if you just want to run the server. You only need to pull down common if you want to edit something in it (but see [issue #433](../issues/433)). These are read-only URLs; if you have a github account and want a read-write URL, it is an easy translation. For each one, you can download the code with `git clone url`. Note that git urls come in (at least) three flavors, and the ones given here are the standard "read-only" urls, which simply means that you cannot use them to push changes back to github. You can also use a url of the form `http://github.com/powertac/module-name.git` to get a read-only clone, or `git@github.com:powertac/module-name.git` to get a read-write clone.
 
-* common: `git clone git://github.com/powertac/common.git`
+* powertac-server: `git clone --recursive git://github.com/powertac/powertac-server.git` - this is the server and all its modules other than common. Inside the directory, there is a "master" pom.xml that maven uses to resolve dependencies for all the server components. If you are doing development or using the latest development branch, you need to get this installed in your local maven repo. You can do this with `cd powertac-server/server-master; mvn install`.
+* common: `git clone git://github.com/powertac/common.git` - you don't need this unless you want to look at the code or you need to make changes. Maven will download it for you when you build the server, or when you compile an agent that depends on it. You can make the server use your local version of common by calling `mvn install` on it, which will place it in your local maven repo.
+
+This process will give you read-only access to github for each module. Unless you are a committer in the project team, this is sufficient; you can still fork a repo, make changes, and request that your updates be pulled into the master branch. However, if you want full read-write access to github from the start, you can copy the file rw.gitmodules over .gitmodules before running the submodule-setup script. If you wish to switch to a read-write url for just one module, then it's probably easier to just blow away the component directory and replace it with a read-write clone from github. 
+
+Once you have downloaded the projects to a directory of your choice, you need to go into your ide and import the projects. In STS, it's simply `File->Import->Maven->Existing Maven Projects`. When you import the server, it will create a number of additional projects for you, one for each of the modules. After everything settles down, it seems to be necessary to select powertac-server and then do `right-button->Maven->UpdateProjectConfiguration`. Let it do all of them.
+
+Other modules are automatically pulled down by the script. These are the (read-only) URLs if you need them.
+
 * server-interface: `git clone git://github.com/powertac/server-interface.git`
 * accounting: `git clone git://github.com/powertac/accounting.git`
 * auctioneer: `git clone git://github.com/powertac/auctioneer.git`
 * default-broker: `git://github.com/powertac/default-broker.git`
 * distribution-utility: `git://github.com/powertac/distribution-utility.git`
+* factored-customer: `git clone git://github.com/powertac/factored-customer.git`
 * genco: `git://github.com/powertac/genco.git`
-* household-customer: `git://github.com/powertac/household-customer.git` - note that this is not available as of 2011-10-25.
-* powertac-server: `git://github.com/powertac/powertac-server.git` - make sure you get the `spring-master` branch, not the `master` branch. The spring-master branch is set as the default on github, but your fancy git gui may try to retrieve the master branch anyway. You can tell which branch you are using with `git branch` on the command line.
+* household-customer: `git://github.com/powertac/household-customer.git`
+* server-main: `git clone git://github.com/powertac/server-main.git`
 
-Once you have downloaded them to a directory of your choice, you need to go into your ide and import the projects. In STS, it's simply File->import.
+### If your git will not do a recursive clone
+The powertac-server project is a git archive that contains submodules. Older versions of git do not process the clone --recursive command. In that case, you need to initialize the submodules manually. If you look in the accounting, auctioneer, etc. directories, you will see that they are empty. The git commands to populate them will pull in the exact versions that were in the development environment the last time someone saved them; they are not necessarily the most recent, and in fact might not even be consistent. If you run the script `src/main/scripts/submodule-setup.sh` (from the powertac-server directory) you will pull down the latest versions of each of the projects. For Windows developers, it may be helpful, but it's not necessary, to copy `powertac-server/src/main/scripts/submodule-setup.sh` to the powertac-server directory, and run it with the Windows git console. Please do not commit the script in the powertac-server directory.
+
+### Updating the server
+Once you have a source setup and have been using it, you may want to periodically pull down updates from github. You have to pull updates for common separately from the rest of the server. For the server, pull powertac-server, then run `git submodule foreach git pull origin master` to get updates to all the modules. If git complains about local changes, you may need to stash or revert those changes (use `git checkout -- filename` to revert an individual file) before git will pull down an update.
 
 ## Building the server
-If you have "Build Automatically" set in your STS projects, the server will already be built at this point. Otherwise you just have to tell STS to do the build. Alternatively, you can use maven to do the build - just run mvn compile in the powertac-server directory.
-
-There have been some problems recently (as of late October 2011) with AspectJ errors when building with STS. If that happens, try building common outside of STS, using maven -- cd to common, do `mvn compile`.
+If you have "Build Automatically" set in STS, the server will already be built at this point. Otherwise you just have to tell STS to do the build. Alternatively, you can use maven to do the build - just run `mvn compile` in the powertac-server directory, or do `right-button->Run as->Maven build`.
 
 ## Running the server
 The server runs the Power TAC simulation in two modes:
@@ -46,4 +62,21 @@ The server runs the Power TAC simulation in two modes:
 1. In "bootstrap" mode, the model runs for a period of time with only the default broker, and collects data on customer power usage, market prices, and weather. This data is saved to a file at the end of the bootstrap period.
 2. In "sim" mode, the model loads a bootstrap data file and restores the model to its state at the end of the bootstrap period, then allows brokers to log in and sends them the bootstrap data before starting a simulation. The simulation literally starts at the end of the bootstrap period, so for example the first timeslot is not number 0, but the number of timeslots in the bootstrap period. Note that not all of the timeslot-related data is carried over from the bootstrap sim - for example, you cannot see the orderbooks from timeslots that completed in the bootstrap period.
 
-Until we have a web-based gui to control the server, you can run it from the command line. The main class is `org.powertac.server.PowerTacServer`. It takes one command line argument, the name of a file containing a sequence of simulation specifications. See the javadoc on PowerTacServer for details on the format of this file. Two example control files are included - `config/bootstrap.txt` runs a single bootstrap sim and saves the bootstrap dump in `boot-data.xml`, while `config/sim.txt` runs a normal sim using the data from `boot-data.xml`.
+Until we have a web-based gui to control the server, you can run it from the command line. The main class is `org.powertac.server.PowerTacServer` in the server-main project. It takes one command line argument, the name of a file containing a sequence of simulation specifications. See the javadoc on PowerTacServer for details on the format of this file. Two example control files are included in powertac-server/server-master/server-distribution/config - `bootstrap.txt` runs a single bootstrap sim and saves the bootstrap dump in `boot-data.xml`, while `sim.txt` runs a normal sim using the data from `boot-data.xml`. Each of these examples runs a single simulation and exits, but you can run multiple simulations back-to-back by simply adding lines to the file.
+
+### Setting up a run configuration in Eclipse/STS
+
+Some folks have had trouble figuring this out. Here is the step-by-step:
+
+* In STS, poke Run->Run Configurations.
+* In the dialog, choose Aspect/Java application in the left-hand panel, then poke "new".
+* Give the run configuration a name, like "server bootstrap".
+* The project is server-main, the main class is org.powertac.server.PowerTacServer.
+* Under the arguments tab, you need to specify a script file. The sample that comes with the distribution is in ../server-master/server-distribution/config/bootstrap.txt. If you create your own script file, you can put it anywhere you want.
+* Finally, under the Common tab, you can choose to have the new run configuration show up in the debug and run menus. It should also allocate a console and run in the background, but those should be the default settings. 
+
+## Running the server outside of STS
+
+If you want to run an agent in STS, it can be useful to run the server as a separate process or on a separate machine. You can do that with a [released version](http://www.powertac.org/wiki/index.php/Getting_Started) of the server, of course. but it is also very useful to be able to do it with a development version.
+
+The server is run with maven, so maven can manage dependencies and build the classpath. To run a development version of the server using maven, you need to first install (use `mvn install`) each of the server components. You should do this in dependency order: common, server-master, server-interface, accounting, ..., server-main. Once all the pieces are installed, you can go to the server-distribution directory and run it. Instructions are in server-distribution/README.md.

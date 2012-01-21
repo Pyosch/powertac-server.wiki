@@ -4,11 +4,11 @@ To fulfill its research mission, the Power TAC server needs to be deployable in 
 ## Research deployment
 The goal of the Research configuration is to support development of agents and server models (customers, markets, etc.) and to support empirical research. In this configuration, the server must be easily deployable on a desktop workstation, without requiring special privileges, and with minimal dependencies on other installed software, such as a database. In addition, this configuration must meet the following requirements:
 
-* Single-simulation setup from a simple web interface.
+* Single-simulation setup from configuration files or a simple web interface.
 * Optionally allow agent login without credentials.
 * Visualizer support for at least one browser.
 
-The figure below shows the components of this configuration. The Simulation server is identical to the tournament version, and a portion of the web app is installed in the server. Through the web interface, a user can configure and start a game, and use the visualizer to watch the game. Weather and price data may be contained in flat files, or a research server could potentially access the weather and price services from a tournament installation. The game data is dumped to a flat file at the conclusion of each game. 
+The figure below shows the components of this configuration. The Simulation server is identical to the tournament version, and a portion of the web app is installed in the server. Through the web interface, a user can configure and start a game, and use the visualizer to watch the game. Weather and price data may be contained in flat files, or a research server could potentially access the weather and price services from a tournament installation. The game data is continuously dumped to a flat file as the simulation runs. 
 
 [[figures/system-research.png|alt=research configuration|align=center]]
 

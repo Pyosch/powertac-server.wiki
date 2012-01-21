@@ -27,8 +27,10 @@ Project code is licensed under the Apache License, version 2.0. All modules, as 
 
 In IntelliJ Idea, go to Settings > Copyright > Copyright Profiles and create a new profile with the copyright text that is **not** wrapped into a Java comment. In Settings > Copyright add a new entry with the scope *All* and save. This will automatically add the copyright information to files you create or are working on.
 
+In Eclipse, simply load powerac-server/powertac-style.xml.
+
 ### Version Control
-After cloning the git repository, *always* start a new local branch before you start working. When you're done with your work you may pull the latest changes from the server into your master branch, then merge your working branch with the master branch and finally commit and push the master branch.
+After cloning the git repository, it's a good idea to start a new local branch before you start working. When you're done with your work you may pull the latest changes from the server into your master branch, then merge your working branch with the master branch and finally commit and push the master branch.
 
 ### Coding Guidelines
 
@@ -38,10 +40,13 @@ After cloning the git repository, *always* start a new local branch before you s
 * For all other code, include a header comment that explains what the code is, what role it plays, and how to use it. 
 
 ### Package (namespace) usage
-The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages.
+The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages, and the project owns the powertac.org url.
+
+### Dependency management
+We are using [Apache Maven](http://maven.apache.org/) for dependency management and build automation. One place to start learning it is [Maven by Example](http://www.sonatype.com/books/mvnex-book/reference/public-book.html). Specific tips and procedures for its use are at [[Using Maven]].
 
 ## Third-Party packages
-Third-party Grails plugins may be used after careful testing, as long as they are automatically resolvable with the Grails dependency resolution process. If a plugin is going to be used by multiple Power TAC plugins, be sure you test with all of them, and that dependency versions are kept in sync.
+Third-party components may be used after careful testing and after consideration of architectural impact, as long as they are automatically resolvable with the maven dependency resolution process. If a component is going to be used by multiple Power TAC components, be sure you test with all of them, and that dependency versions are kept in sync.
 
 ## Issue Tracking
 We use [GitHub's issue tracking system](https://github.com/powertac/powertac-server/issues).
@@ -79,7 +84,7 @@ If you have made a completion estimate and are unable to meet it, please add a c
 For all but the most trivial issues, the fix should be confirmed by a second person before the issue is closed. If the fix is the subject of a pull request, then the second person is the one responding to the pull request. In any case, the issue should be closed with a comment describing how the fix was confirmed.
 
 ## Testing
-Grails is a dynamic language that does little compile-time code analysis. As a result, careful unit and integration testing is the first line of defense against nasty surprises at the system level.
+Thoughtful design and careful implementation is the first line of defense against defects. Next is attention to compiler errors and warnings. Careful unit and integration testing is also a strong defense against nasty surprises at the system level.
 
 ## Committing Code
 * Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]
@@ -89,48 +94,42 @@ Grails is a dynamic language that does little compile-time code analysis. As a r
 * In order to commit code, you should be a collaborator on the repository you are working on. You can always commit code to your own fork. In order to become a collaborator on one of the shared archives, ask for collaboration rights.
 * If you intend to push changes to a shared master branch rather than your own fork, be sure you know what you are doing and completely understand the consequences.
 
-## Creating a release package
-A release package contains packaged versions of the server, the demo broker, and all plugins, along with descriptive documentation in the form of release notes that describe the capabilities of the release and list know outstanding issues.
+## Releasing code and other artifacts
+A release is a stable foundation on which our stakeholders can base their work. A particular release may contain all or many of these elements:
 
-Here's a step-by-step process for creating a release package:
+* A release identifier, typically of the form a.b.c, where a is incremented for major releases, b for minor releases, and c for bugfix releases. The first release of the Java/Spring version is 0.1.0. The version for the 2012 competition should be 1.0.x.
+* A compatible set of versions of a number of code modules. At least the top-level modules must be labeled with the release identifier.
+* A written description of the release, ([here's an example](http://www.powertac.org/wiki/index.php/Getting_Started#Release_notes_for_Power_TAC_server_version_0.1.0.2C_December_2011)) with a list of features and known issues. The issues should all be in the github issue tracker, and the release notes should link to the individual issues. The feature list in most cases should concentrate on differences from the previous release.
+* A tag, with the name of the release, in the git repos of all modules included in the release.
+* For all major and minor releases, a new branch, with the name of the release in the git repos of all included modules. This is the branch on which maintenance of the release will take place, from where bugfix releases will originate.
+* A set of jars, including binary, source, and javadoc, as required for promotion to Maven Central.
+* A distribution package, generated from the directory server-master/server-distribution in the released version of powertac-server. This package must be named for the release, and packaged into a compressed tar and uploaded as a "download package" on the [powertac-server download page](https://github.com/powertac/powertac-server/downloads).
+* An update of the game specification that matches the code.
 
-1. Make sure your master branch is up to date. Because of the need to change the config in the release, you don't want to have to merge from the release back to the master.
-2. Make sure the plugin.xml file is NOT in the master branch. That gets created automatically during the packaging process on the release branch, and does not need to be committed.
-3. On the master branch, update plugin version id in the plugin descriptor for each plugin that has changed since the last release.
-4. Make sure your .grails/settings.groovy contains your repository credentials (you need an account on the KIT artifactory system). Here's an example:
-```groovy
-grails.project.dependency.distribution = {
-  remoteRepository(id: "powertacPlugins", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-release-local/") {
-    authentication username: "actual-username", password: "actual-password"
-  }
-  remoteRepository(id: "powertacPluginSnapshots", url: "http://ibwstinger.iw.uni-karlsruhe.de/artifactory/plugins-snapshot-local/") {
-    authentication username: "actual-username", password: "actual-password"
-  }
-}
-```
-3. In BuildConfig.groovy, remove the grails.project.dependency.distribution clause. Note that this step will go away once it has been completed on all plugins.
-5. Install the maven-publisher plugin, even if it's already there, to get the latest version.
-6. Once the master branch is in good shape, test it, then commit and push it.
-7. For each plugin, sorted topologically by dependency (start with common and random, which have no dependencies):
-    1.  Create a new branch for the release (such as release-0.3) in the server and each plugin (git checkout -b release-0.3).
-    2. Blow away the directory ~/.grails/1.3.7/projects/plugin-name. Failure to do this will cause build problems because apparently transitive dependencies are expressed differently when using inline (local) dependencies rather than maven dependencies.
-    4. Also in BuildConfig.groovy, remove all inline (local) dependencies specified using grails.plugin.location, and add them back using the plugins clause inside grails.project.dependency.resolution. Do NOT use grails install-plugin. See powertac-server-interface for a working example.
-    2. Build, test and commit locally.
-    5. Publish as
-       ```
-       grails maven-deploy --repository=powertacPlugins
-       ```
-    6. Push the new release branch back to github as
-       ```
-       git push origin release-0.3
-       ```
-8. The powertac-server and powertac-demo-agent-grails packages are not plugins. Once all the plugins are packaged and installed in the server and demo agent, you package those as
-    ```
-    grails war
-    ```
-which creates a .war file for distribution. This file does not get published in the artifactory, but instead is distributed along with the release notes to users.
-10. Test the distribution by setting up a local install of tomcat6, and deploy the .war file. That should retrieve all the plugins automatically the first time you run it. Note that you may want to adjust the memory limits within tomcat by setting 
-    ```
-    JAVA_OPTS="-XX:MaxPermSize=1024M -Xmx1024M"
-    ```
-in /tomcat/bin/setenv.sh (you may need to create this file if it's not already there).
+### Creating a release package
+A release package contains packaged versions of the server with its components, the broker framework, and the common package, along with descriptive documentation in the form of release notes that describe the capabilities of the release and list known outstanding issues.
+
+We use the Sonatype maven repo for snapshot artifacts, and Maven Central for release artifacts. The process of posting snapshots and releases is [described in detail on the Sonatype site](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). If you need access to post snapshots and release packages, please contact John.
+For the code, the [maven-release-plugin](http://maven.apache.org/plugins/maven-release-plugin/index.html) takes care of generating many of the artifacts required for a release. So far, it does not generate the distribution package for the server.
+
+Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases are always created from the master branch, and bugfix releases are always created from the release branch. In order to satisfy dependencies at each stage of the release process, the server must be released in three stages:
+
+1. common comes first, unless a server release is being made without a corresponding common release. The standard maven release:prepare - release:perform process works well.
+1. server-master is next. It depends on common, and the rest of the server components depend on it. It cannot be staged using the release plugin, as long as it lives in the same github repo with powertac-server. This is because the release:perform process seems to get confused at the point where it tries to checkout the tagged version from git. It ends up trying to find all the server component poms in empty directories. To release server-master, simply edit out the SNAPSHOT from the version number, commit and tag it (using an [annotated tag](http://learn.github.com/p/tagging.html) named vx.y.z), then sign it and create a bundle. Then stage and release the bundle using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
+1. Next we need to prepare powertac-server for release. Once server-master is synced on maven central (or installed locally if you don't want to wait for the sync), all the dependencies in the individual modules need to be updated to the released version of server-master. Then do `mvn clean test` and run a bootstrap sim as a system test, and push everything to github. Remember, at this point the dependency on server-master is satisfied through maven central.
+1. It might be nice to release powertac-server in one shot, but that assumes that we will always release all modules together, that they will all have the same version numbers. It also assumes that a multi-module maven project can be released over a multi-module git repo, which does not appear to be the case. Therefore, we will release the server by module. This must be done in dependency order for all modules that need to be released: [server-interface, accounting, auctioneer, default-broker, distribution-utility, factored-customer, genco, household-customer, server-main]. Note that powertac-server is not in this list - it is a developer's artifact and does not need to be released. The release process per module involves multiple steps (this example shows the release of version 0.1.0, after which the development version should become 0.2.0-SNAPSHOT:
+   * Make sure your local workspace is up-to-date and clean.
+   * For a module that depends on other modules, edit the pom.xml to depend on the release version, then commit.
+   * Run `mvn release:prepare -DdevelopmentVersion=0.2.0-SNAPSHOT -DreleaseVersion=0.1.0` - this will prompt you for your gpg passphrase partway through.
+   * Run `mvn release:perform` and again supply your passphrase if asked. At this point, the release should show up as staged on the Nexus server.
+   * Because the module is not yet released, you need to install it locally to support the next module. You do this by editing the version number in the pom.xml back to the release version, then running `mvn install`. Afterward, do a `git checkout -- pom.xml` to get back to the development version.
+   * Edit the powertac dependencies in the pom.xml to the development version (0.2.0-SNAPSHOT in this case) and commit.
+1. Close and release all the modules using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
+1. Finally, update the version numbers in server-master/server-distribution/pom.xml. 
+1. Push all changes up to github.
+1. For major and minor releases only (not bugfix releases), you need to create the maintenance branches for each released component. You do this as follows: check out the tag that was created by maven during the release:prepare step, then create the branch locally as `git checkout -b release-a.b`, then `git push origin release-a.b`.
+
+Once all the components are available on [Maven Central](http://search.maven.org), you can create and post the actual release package. That is simply the updated content of powertac-server/server-master/server-distribution, as a .tgz, posted to [the powertac-server download page](https://github.com/powertac/powertac-server/downloads).
+
+### Post-release development
+After a release, there will always be a main development branch for work on the next release, and a release branch for maintenance of the release. Depending on the project state, after a release x.y.z, the pom versions on the main development branch (the master branch) will be updated to either x+1.y.0-SNAPSHOT or x.y+1.0-SNAPSHOT, depending on project plans. The pom versions on the maintenance release branch will start at x.y.1-SNAPSHOT, and only the bugfix id will be incremented as new versions of individual modules are released. The release branch will be named release-x.y.
