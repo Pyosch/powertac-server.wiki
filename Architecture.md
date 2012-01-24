@@ -21,6 +21,9 @@ How simulation time is measured and managed.
 ## [[Tariffs and Contracts|Tariff-representation]]
 Tariffs are published and revoked by the brokers. Customers can subscribe or negotiate a published tariff. A subscribed tariff is a contract and lasts one or more days. As the accounting service is responsible for storing tariffs and logging contract relationships it acts as an intermediary entity between brokers and customers.
 
+## [[Controllable capacity]]
+Customers may have some portion of their consumption or production capacity that can be remotely controlled by the DU for balancing purposes, or by a Broker for cost reasons. 
+
 ## [Server configuration](Server-configuration)
 How the server is configured, how configuration information is represented and communicated to the server.
 
