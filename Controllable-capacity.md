@@ -19,12 +19,13 @@ Within each customer model, each type of power capacity that might _ever_ be sub
 ### Brokers
 Brokers are motivated to offer tariffs for interruptible capacity for two reasons:
 
-* to avoid balancing charges, a broker may authorize the DU to exercise controls just in case doing so would be beneficial to the broker.
-* to reduce wholesale power costs, a broker may request the DU to exercise controls for a specific timeslot.
+* to avoid balancing charges, a broker may authorize the DU to exercise controls just in case doing so would be beneficial to the broker. Such controls are called _balancing controls_.
+* to reduce wholesale power costs, a broker may request the DU to exercise controls for a specific timeslot. These controls are called _cost controls_.
 
 Of course, brokers must also factor in the future cost of customer inconvenience resulting from service interruptions. 
 
 ###The Distribution Utility
+The Distribution Utility is responsible for actually exercising capacity controls, because it controls the physical infrastructure. In each timeslot, it must exercise cost controls _before_ the customer models run for that timeslot, and balancing controls _after_ the customer models run. This means that the result of operating the controls must be communicated not only to the brokers, but also back to the customers, which in turn will need to issue additional tariff transactions for each affected tariff subscription, to correct for over or under-reporting in the original transactions.
 
 ## Representation
 
