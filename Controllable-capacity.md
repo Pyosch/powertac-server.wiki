@@ -14,12 +14,15 @@ Three roles interact in order to expose, operate, evaluate, and control controll
 ### Customers
 have loads and sources that may be controllable, and they have preferences over convenience and energy prices that will affect their evaluations of tariff offerings that propose to exercise controls.
 
-Within each customer model, each type of power capacity that might _ever_ be subscribed to a separate tariff must be separately metered and reported. Therefore, a household customer with an interruptible water heater will have two meters and must essentially behave as two customers, even when both are subscribed to the same tariff, although those two "virtual" customers may of course share other properties, such as preferences.
+Within each customer model, each type of power capacity that might _ever_ be subscribed to a separate tariff must be separately metered and reported. Therefore, a household customer with an interruptible water heater will have two meters and must essentially behave as two customers, even when both are subscribed to the same tariff, although those two "virtual" customers may of course share other properties, such as preferences. This means that such a customer will always produce two TariffTransactions for energy usage in each timeslot.
 
 ### Brokers
 Brokers are motivated to offer tariffs for interruptible capacity for two reasons:
 
-* to avoid balancing charges, when 
+* to avoid balancing charges, a broker may authorize the DU to exercise controls just in case doing so would be beneficial to the broker.
+* to reduce wholesale power costs, a broker may request the DU to exercise controls for a specific timeslot.
+
+Of course, brokers must also factor in the future cost of customer inconvenience resulting from service interruptions. 
 
 ###The Distribution Utility
 
