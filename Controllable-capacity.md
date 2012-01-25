@@ -30,18 +30,19 @@ The Distribution Utility is responsible for actually exercising capacity control
 ##Representation and behavior
 To support this suite of features, some representational and behavioral issues must be addressed.
 
+###Power types
 `CustomerInfo` currently holds a list of `PowerType` instances. These instances are selected from a set of pre-defined static instances, so that they are nearly indistinguishable from enumerations. There are interruptible PowerTypes, but no way currently to say anything about the extent to which an interruption would be shifted.
 1. We could enhance PowerType to carry such information, but that would break code that depends on testing equality of PowerType instances.
 1. We could restrict ourselves to strictly shiftable and strictly discretionary interruptible power types, but that would double the number of controllable power types. 
 1. We could create a new type that wraps the controllable power types and adds a property for shiftable proportion.
 
-The first option seems most practical and parsimonious, and easiest to understand.
+The first option, upgrading PowerType to carry information about shiftability, seems most practical and parsimonious, and easiest to understand.
 
+###Control events
 A new domain type needs to be defined, tentatively called `ControlEvent` with subtypes `EconomicControlEvent` and `BalancingControlEvent`. These would encapsulate a tariff. In addition,
 
 * an `EconomicControlEvent` would specify a proportion of total consumption or production to be curtailed in the following timeslot against the specified tariff. It would be issued by a Broker, and received by the DU to be applied in the subsequent timeslot. Since the DU actually does not need to deal with these, it could be bypassed and go directly to all customers with subscriptions to that tariff. These customers would be obliged to apply the specified capacity reduction to what they would have otherwise produced or consumed in that timeslot in the absence of the control.
 * a `BalancingControlEvent` would specify a quantity of energy in kwh (positive for production capacity, negative for consumption capacity) to be curtailed in the current timeslot, after the model has run. This would be originated by the DU, applied to customer models that are subscribed to the tariff, and sent to the broker. On receiving this event, customer models would be obliged to issue an additional `TariffTransaction` to represent the correction to be applied to the transaction already issued.
 
- or a quantity in kwh (for a balancing control event). These would be created by the DU and sent to the customer to affect the operation of the model, and to the broker to signal that a control event has been issued.
-
 ###Tariffs
+A tariff for controllable capacity may need to say something about the maximum amount of interruption a customer should expect. Perhaps a single number giving the maximum number of interrupted timeslots in any 24-timeslot period would be enough. 
