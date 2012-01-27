@@ -1,5 +1,32 @@
 [_up_](Architecture)
 
+Server configuration needs to be done at two different levels: The server itself must be informed about the session (or sessions) it is expected to run, and the individual modules must be configured in various ways.
+
+## Session configuration
+A server can be run from a shell command-line, or it may be run under control of a [[Tournament Scheduler]], and in either case it can be asked to run bootstrap or sim sessions. In version 0.1.0, the server takes a single command-line argument specifying a file, which in turn contains a sequence of very simple session specifications. This is causing problems as we start to think through how the server will interact with the Tournament Scheduler. So here is a proposal for an enriched CLI that should support the needs of both developers and the Tournament Scheduler:
+
+**Bootstrap mode**
+
+`server --boot bootstrap-data [options]`
+
+where
+
+* `bootstrap-data` is the name of the xml file that will be written with the results of the bootstrap run,
+* options include:
+   * `--config server-config` giving the URL of a properties file that overrides the standard server configuration.
+   * `--log-prefix prefix` gives the root name for the log files, and defaults to 'powertac-boot'; two log files are produced: prefix.trace and prefix.state.
+   * `--control controller-url` gives the url of the Tournament Scheduler api, from which the server can request a configuration if it's not given in the `--config` argument.
+
+**Sim mode**
+
+`server --sim [options]`
+
+where options include the `--config`, `--log-prefix`, and `--control` options as in bootstrap mode, as well as
+
+* `--boot-data bootstrap-data` gives the URL of the xml file from which a bootstrap record can be read.
+* `--brokers broker,...` is a comma-separated list of broker usernames that are expected to log in to the simulation before it starts.
+
+## Module configuration
 The Power TAC server is a collection of configurable modules. The goal of this discussion is to arrive at a clear, consistent set of principles for how, when, and from where various configuration information is introduced to the server.
 
 Here are some goals for an ideal configuration model:
