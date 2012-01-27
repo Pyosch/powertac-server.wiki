@@ -16,3 +16,7 @@ If a server fails, the Tournament Scheduler must be able to detect the fact, cle
 The general scheme is that the Tournament Scheduler keeps a database that includes pending games as well as server resources available to run them. When it needs to run a server, or kill one, or pull out the logs from a completed simulation, it requests the corresponding action from the jenkins service through a REST interface. Jenkins has the ability to run processes remotely, so it performs the requested actions.
 
 Once a server starts up, it requests its configuration, bootstrap dataset, and broker credentials from the Tournament Scheduler. It then computes the game length and informs the TS, and starts the sim. It may send "heartbeat" messages to the TS to allow for failure detection, and it sends a completion message to the TS when the sim is complete, before it exits.
+
+## Notes
+
+* You can kick a jenkins job with a simple http GET as `curl -u username:apiToken http://tac04.cs.umn.edu:8080/job/auctioneer/build?delay=0sec` where the apiToken comes from your jenkins user profile. The username:apiToken should only be needed if user authentication is enabled in jenkins.
