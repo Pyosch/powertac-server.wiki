@@ -13,4 +13,27 @@ The tournament scheduler has various responsibities:
 * Communication with Jenkins to start the server, to clean up failed games, and to clean up successful games (via Jenkins REST api)
 
 
-will work in coordination with the continuous integration server Jenkins 
+# Broker Registration
+
+In order for a broker to participate in a competition, the group wishing to submit a broker must register with the tournament scheduler. The registration process is a simple web form to provide basic information about your group and broker. Once registered with the tournament scheduler you will be provided with an authentication token that your broker will use to communicate with the tournament scheduler. A common REST api will be provided soon that details the broker to tournament scheduler communication details.
+
+In the context of a tournament a broker will connect to the tournament scheduler via the common REST api and receive the information relevant to its next game such as:
+
+* The URI of the server
+* The start time of the game
+* The timeout information to connect to the game
+* The authorization token to use will connecting to the server for this game
+
+Experiment communications are still being evaluated.
+
+# Game Visualization
+
+Once a game has begun, the tournament scheduler will provide a graphical visualization of the ongoing games to watched live. The visualization aspect will allow insight into the performance of the brokers relative to each other. The visualization will include all relevant game information.
+
+# Post Game 
+
+After each game, the tournament scheduler will provide public temporary links to the game logs for analysis. The tournament scheduler will also indicate the scores and winning broker of the game.
+
+# Post Tournament
+
+The tournament scheduler will post the finishing places of all brokers on a tournament results page.
