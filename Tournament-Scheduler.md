@@ -10,7 +10,7 @@ The Tournament Scheduler has various responsibities:
 * Store locations of game logs from tournaments and experiments
 * Provide easy to understand visualization of game winners for tournaments and experiments according to the game spec
 * Provide visualization of games in-progress
-* Communication with Jenkins to start the server, to clean up failed games, and to clean up successful games (via Jenkins REST api)
+* Communication with Jenkins as a [[Backend server controller]] to start the server, to clean up failed games, and to clean up successful games (via Jenkins REST api)
 
 
 # Broker Registration
