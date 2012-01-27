@@ -1,8 +1,8 @@
 [_up_](Backend-server-controller)
 
-The idea behind tournament scheduler is to provide a simple, easy-to-use tool for creating tournaments and for running experiments on brokers. The tournament scheduler is a Java ServerFaces web application that provides a method for brokers to register for upcoming tournaments and communicate game specifics such as start time and logins to the brokers. The tournament scheduler also provides a way to run a series of experiments within controlled conditions to test brokers.
+The idea behind Tournament Scheduler is to provide a simple, easy-to-use tool for creating tournaments and for running experiments on brokers. The Tournament Scheduler is a Java ServerFaces web application that provides a method for brokers to register for upcoming tournaments and communicate game specifics such as start time and logins to the brokers. The Tournament Scheduler also provides a way to run a series of experiments within controlled conditions to test brokers.
 
-The tournament scheduler has various responsibities:
+The Tournament Scheduler has various responsibities:
 
 * Register brokers for upcoming tournaments
 * Communicate authentication and start time information to brokers (via REST api)
@@ -15,9 +15,9 @@ The tournament scheduler has various responsibities:
 
 # Broker Registration
 
-In order for a broker to participate in a competition, the group wishing to submit a broker must register with the tournament scheduler. The registration process is a simple web form to provide basic information about your group and broker. Once registered with the tournament scheduler you will be provided with an authentication token that your broker will use to communicate with the tournament scheduler. A common REST api will be provided soon that details the broker to tournament scheduler communication details.
+In order for a broker to participate in a competition, the group wishing to submit a broker must register with the Tournament Scheduler. The registration process is a simple web form to provide basic information about your group and broker. Once registered with the Tournament Scheduler you will be provided with an authentication token that your broker will use to communicate with the Tournament Scheduler. A common REST api will be provided soon that details the broker to Tournament Scheduler communication details.
 
-In the context of a tournament a broker will connect to the tournament scheduler via the common REST api and receive the information relevant to its next game such as:
+In the context of a tournament a broker will connect to the Tournament Scheduler via the common REST api and receive the information relevant to its next game such as:
 
 * The URI of the server
 * The start time of the game
@@ -28,12 +28,12 @@ Experiment communications are still being evaluated.
 
 # Game Visualization
 
-Once a game has begun, the tournament scheduler will provide a graphical visualization of the ongoing games to watched live. The visualization aspect will allow insight into the performance of the brokers relative to each other. The visualization will include all relevant game information.
+Once a game has begun, the Tournament Scheduler will provide a graphical visualization of the ongoing games to watched live. The visualization aspect will allow insight into the performance of the brokers relative to each other. The visualization will include all relevant game information.
 
 # Post Game 
 
-After each game, the tournament scheduler will provide public temporary links to the game logs for analysis. The tournament scheduler will also indicate the scores and winning broker of the game.
+After each game, the Tournament Scheduler will provide public temporary links to the game logs for analysis. The Tournament Scheduler will also indicate the scores and winning broker of the game.
 
 # Post Tournament
 
-The tournament scheduler will post the finishing places of all brokers on a tournament results page.
+The Tournament Scheduler will post the finishing places of all brokers on a tournament results page.
