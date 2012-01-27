@@ -46,10 +46,11 @@ configuration values as variables.
 
 A possible design includes four elements:
 
-1. A set of annotation types, at least one to label a setter method as a configuration point, and one to label a class as capable of creating multiple configurable instances.
-1. A service that takes a configuration (presumably a `commons.configuration.Configuration`) and a configurable instance, and applies the configurations by processing annotations.
-1. A set of configuration files (either properties format or xml).
-1. A service that reads the configuration files, merges them into a single `Configuration`, and waits for entities to request configuration.
+1. A set of annotation types. `@ConfigurableValue` labels a setter method as a configuration point, and `@ConfigurableInstance` labels a class as capable of creating multiple configurable instances.
+1. A service called a `Configurator` that takes a configuration (specifically, a `commons.configuration.Configuration`) and a configurable instance or class, and applies the configurations by processing annotations.
+1. A set of configuration files on the classpath (in the src/main/resources directories, or in the jarfiles, in either properties format identified as `*.properties`, or xml format identified as `properties.xml`).
+1. An optional user-supplied configuration file (or URL) that overrides properties set from classpath resources.
+1. A service called `ServerPropertiesService` that reads the configuration files, merges them into a single `Configuration`, and waits for entities to request configuration.
 
 It appears that, given the annotations and the ability to apply them, much of the rest can be provided by [Apache Commons Configuration](http://commons.apache.org/configuration/) and some glue code.
 
