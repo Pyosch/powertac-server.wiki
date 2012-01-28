@@ -34,6 +34,7 @@ To support this suite of features, some representational and behavioral issues m
 
 ###Power types
 `CustomerInfo` currently holds a list of `PowerType` instances. These instances are selected from a set of pre-defined static instances, so that they are nearly indistinguishable from enumerations. There are interruptible PowerTypes, but no way currently to say anything about the extent to which an interruption would be shifted.
+
 1. We could enhance PowerType to carry such information, but that would break code that depends on testing equality of PowerType instances.
 1. We could restrict ourselves to strictly shiftable and strictly discretionary interruptible power types, but that would double the number of controllable power types. 
 1. We could create a new type that wraps the controllable power types and adds a property for shiftable proportion.
