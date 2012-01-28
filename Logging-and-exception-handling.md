@@ -1,4 +1,7 @@
 [_up_](Architecture)
+
+_Content is out of date as of 2011-08_
+
 ## Logging vs. Exception handling
 
 In general logging is for recording interesting or unusual circumstances, including errors. Exceptions are useful when an error is detected that prevents further progress in some section of code, _and_ either it makes sense to abort the server at this point, or the current stack context is prepared to intercept an exception and recover somehow (in other words, there is a catch block on the stack that will intercept and deal appropriately with the exception you intend to raise). 
