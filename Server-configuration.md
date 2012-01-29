@@ -11,11 +11,11 @@ A server can be run from a shell command-line, or it may be run under control of
 
 where
 
-* `bootstrap-data` is the URL of the xml file that will be written with the results of the bootstrap run,
+* `bootstrap-data` is the name (not a URL) of the xml file that will be written with the results of the bootstrap run,
 * options include:
    * `--control controller-url` gives the url of the Tournament Scheduler api, from which the server can request a configuration and a log-prefix string.
-   * `--config server-config` giving the URL of a properties file that overrides the standard server configuration. This is ignored if `--control` is given.
-   * `--log-prefix prefix` gives the root name for the log files, and defaults to 'powertac-boot'; two log files are produced: prefix.trace and prefix.state. This is ignored if `--control` is given.
+   * `--config server-config` giving the URL of a properties file that overrides the standard server configuration. If this option is missing and the `--control` option is given, the server configuration is retrieved from `controller-url/server-config`.
+   * `--log-prefix prefix` gives the root name for the log files, and defaults to 'powertac-boot'; two log files are produced: `prefix.trace` and `prefix.state`. If this option is missing and `--control` is given, the logfile prefix will be retrieved from `controller-url/log-prefix`.
 
 **Sim mode**
 
@@ -23,8 +23,8 @@ where
 
 where options include the `--config`, `--log-prefix`, and `--control` options as in bootstrap mode, as well as
 
-* `--boot-data bootstrap-data` gives the name (not a URL) of the xml file from which a bootstrap record can be read. This is ignored if `--control` is given.
-* `--brokers broker,...` is a comma-separated list of broker usernames that are expected to log in to the simulation before it starts. This is ignored if `--control` is given.
+* `--boot-data bootstrap-data` gives the URL of the xml file from which a bootstrap record can be read. If this option is missing and the `--control` option is given, then the URL for the bootstrap record will be `controller-url/bootstrap-data`.
+* `--brokers broker,...` is a comma-separated list of broker usernames that are expected to log in to the simulation before it starts. If this option is missing and `--control` is provided, then the broker list will be retrieved from `controller-url/broker-list`.
 
 ## Module configuration
 The Power TAC server is a collection of configurable modules. The goal of this discussion is to arrive at a clear, consistent set of principles for how, when, and from where various configuration information is introduced to the server.
