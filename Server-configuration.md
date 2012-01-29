@@ -15,16 +15,17 @@ where
 * options include:
    * `--control controller-url` gives the url of the Tournament Scheduler api, from which the server can request a configuration and a log-prefix string.
    * `--config server-config` giving the URL of a properties file that overrides the standard server configuration. If this option is missing and the `--control` option is given, the server configuration is retrieved from `controller-url/server-config`.
-   * `--log-prefix prefix` gives the root name for the log files, and defaults to 'powertac-boot'; two log files are produced: `prefix.trace` and `prefix.state`. If this option is missing and `--control` is given, the logfile prefix will be retrieved from `controller-url/log-prefix`.
+   * `--log-suffix suffix` gives the root name for the log files, and defaults to "boot"; two log files are produced: `powertac-suffix.trace` and `powertac-suffix.state`. If this option is missing and `--control` is given, the logfile prefix will be retrieved from `controller-url/log-suffix`.
 
 **Sim mode**
 
 `server --sim [options]`
 
-where options include the `--config`, `--log-prefix`, and `--control` options as in bootstrap mode, as well as
+where options include the `--config`, `--log-suffix`, and `--control` options as in bootstrap mode, as well as
 
 * `--boot-data bootstrap-data` gives the URL of the xml file from which a bootstrap record can be read. If this option is missing and the `--control` option is given, then the URL for the bootstrap record will be `controller-url/bootstrap-data`.
 * `--brokers broker,...` is a comma-separated list of broker usernames that are expected to log in to the simulation before it starts. If this option is missing and `--control` is provided, then the broker list will be retrieved from `controller-url/broker-list`.
+* `--log-suffix` defaults to "sim" rather than "boot".
 
 ## Module configuration
 The Power TAC server is a collection of configurable modules. The goal of this discussion is to arrive at a clear, consistent set of principles for how, when, and from where various configuration information is introduced to the server.
