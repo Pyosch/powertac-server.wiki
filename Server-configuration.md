@@ -11,10 +11,10 @@ A server can be run from a shell command-line, or it may be run under control of
 
 where
 
-* `bootstrap-data` is the name of the xml file that will be written with the results of the bootstrap run,
+* `bootstrap-data` is the URL of the xml file that will be written with the results of the bootstrap run,
 * options include:
    * `--control controller-url` gives the url of the Tournament Scheduler api, from which the server can request a configuration and a log-prefix string.
-   * `--config server-config` giving the name of a properties file that overrides the standard server configuration. This is ignored if `--control` is given.
+   * `--config server-config` giving the URL of a properties file that overrides the standard server configuration. This is ignored if `--control` is given.
    * `--log-prefix prefix` gives the root name for the log files, and defaults to 'powertac-boot'; two log files are produced: prefix.trace and prefix.state. This is ignored if `--control` is given.
 
 **Sim mode**
@@ -23,7 +23,7 @@ where
 
 where options include the `--config`, `--log-prefix`, and `--control` options as in bootstrap mode, as well as
 
-* `--boot-data bootstrap-data` gives the name of the xml file from which a bootstrap record can be read. This is ignored if `--control` is given.
+* `--boot-data bootstrap-data` gives the name (not a URL) of the xml file from which a bootstrap record can be read. This is ignored if `--control` is given.
 * `--brokers broker,...` is a comma-separated list of broker usernames that are expected to log in to the simulation before it starts. This is ignored if `--control` is given.
 
 ## Module configuration
