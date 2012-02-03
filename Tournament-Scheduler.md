@@ -37,3 +37,9 @@ After each game, the Tournament Scheduler will provide public temporary links to
 # Post Tournament
 
 The Tournament Scheduler will post the finishing places of all brokers on a tournament results page.
+
+# Interaction with server and brokers
+
+Here's a simple timing diagram that shows how a broker talks to the TS and server, and how the TS uses the backend controller to interface with the server
+
+![TS interaction](figures/server-control.png)
