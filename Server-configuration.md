@@ -24,6 +24,7 @@ where
 where options include the `--config`, `--log-suffix`, and `--control` options as in bootstrap mode, as well as
 
 * `--boot-data bootstrap-data` gives the URL of the xml file from which a bootstrap record can be read. If this option is missing and the `--control` option is given, then the URL for the bootstrap record will be `controller-url/bootstrap-data`. _Note:_ the server will not start if one of these two sources does not produce a valid bootstrap dataset.
+* `jms-url` gives the URL of the jms message broker, which is typically, but not necessarily, instantiated inside the server. The default value is tcp://localhost:61616. 
 * `--brokers broker,...` is a comma-separated list of broker usernames that are expected to log in to the simulation before it starts. If this option is missing and `--control` is provided, then the broker list will be retrieved from `controller-url/broker-list`.
 * `--log-suffix` defaults to "sim" rather than "boot".
 
