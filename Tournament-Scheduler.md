@@ -42,4 +42,24 @@ The Tournament Scheduler will post the finishing places of all brokers on a tour
 
 Here's a simple timing diagram that shows how a broker talks to the TS and server, and how the TS uses the backend controller to interface with the server
 
+# Broker Login Page REST Api
+
+To participate in tournaments, brokers will communicate with the Tournament Scheduler via a RESTful api. This page contains the specification for the api.
+
+
+**REST Specification**
+
+To make REST calls on the Tournament Scheduler, you will use the brokerLogin.jsp page, as the example below: 
+
+> http://url.to.tournament.scheduler:8080/TournamentScheduler/faces/brokerLogin.jsp?authToken=asdf&requestJoin=2012Compitition&type=json
+
+**Required Parameters:**
+
+* **authToken={your-broker's-authorization-token}** - This allows your broker to authenticate with the tournament scheduler and verify its identity. Keep this secret.
+* **requestJoin={name-of-tournament-you-wish-to-join}** - When you sign up for a tournament you will be given an official name to place here. The tournament scheduler will keep track of a broker's games automatically.
+
+**Optional Parameters:**
+
+* **type={json|xml}** - Specify the format you wish the response from the tournament scheduler for this REST call.
+
 ![TS interaction](figures/server-control.png)
