@@ -24,7 +24,7 @@ where
 where options include the `--config`, `--log-suffix`, and `--control` options as in bootstrap mode, as well as
 
 * `--boot-data bootstrap-data` gives the URL of the xml file from which a bootstrap record can be read. If this option is missing and the `--control` option is given, then the URL for the bootstrap record will be `controller-url/bootstrap-data`. _Note:_ the server will not start if one of these two sources does not produce a valid bootstrap dataset.
-* `jms-url` gives the URL of the jms message broker, which is typically, but not necessarily, instantiated inside the server. The default value is tcp://localhost:61616. 
+* `--jms-url url` gives the URL of the jms message broker, which is typically, but not necessarily, instantiated inside the server. The default value is tcp://localhost:61616. 
 * `--brokers broker,...` is a comma-separated list of broker usernames that are expected to log in to the simulation before it starts. If this option is missing and `--control` is provided, then the broker list will be retrieved from `controller-url/broker-list`.
 * `--log-suffix` defaults to "sim" rather than "boot".
 
@@ -46,15 +46,20 @@ configuration values as variables.
 
 ## Design approach
 
-A possible design includes four elements:
+The design includes four elements:
 
 1. A set of annotation types. `@ConfigurableValue` labels a setter method as a configuration point, and `@ConfigurableInstance` labels a class as capable of creating multiple configurable instances.
 1. A service called a `Configurator` that takes a configuration (specifically, a `commons.configuration.Configuration`) and a configurable instance or class, and applies the configurations by processing annotations.
-1. A set of configuration files on the classpath (in the src/main/resources directories, or in the jarfiles, in either properties format identified as `*.properties`, or xml format identified as `properties.xml`).
+1. A set of configuration files on the classpath (in the src/main/resources directories, or in the jarfiles, in either properties format identified as `config/*.properties`, or xml format identified as `config/properties.xml`). Note that Java is not able to reliably find resources using wildcard searches in jarfiles in the classpath root (in other words, filenames at the top level under src/main/resources).
 1. An optional user-supplied configuration file (or URL) that overrides properties set from classpath resources.
 1. A service called `ServerPropertiesService` that reads the configuration files, merges them into a single `Configuration`, and waits for entities to request configuration.
 
-It appears that, given the annotations and the ability to apply them, much of the rest can be provided by [Apache Commons Configuration](http://commons.apache.org/configuration/) and some glue code.
+Given the annotations and the ability to apply them, much of the rest can be provided by [Apache Commons Configuration](http://commons.apache.org/configuration/) and some glue code.
+
+## Discovering configurable properties
+To fully take advantage of this scheme, it is necessary to somehow discover the full set of configurable properties in a set of modules. Otherwise, it remains necessary to somehow discover configurable properties by reading documentation. It is not enough to be able to save the combined configuration drawn from a set of configuration files, because this gives not guarantee of completeness or correctness.
+
+
 
 ## Original (non-) design
 
