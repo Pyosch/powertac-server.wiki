@@ -43,6 +43,7 @@ Here are some goals for an ideal configuration model:
 * It should be possible to write expressions for configuration values that include the values of other
 configuration values as variables.
 * Configuration expressions should be able to create and configure new instances of domain types, such as Gencos.
+* Some configuration information needs to be packaged up and sent to brokers at the beginning of a game. It seems this should also be the responsibility of the configurable types, not some centralized service. This is especially true when runtime parameters are computed from configured values, for example if configuration specified min and max values for some interest rate or charge, but brokers need to know the computed value.
 
 ## Design approach
 
