@@ -43,13 +43,20 @@ Here are some goals for an ideal configuration model:
 * It should be possible to write expressions for configuration values that include the values of other
 configuration values as variables.
 * Configuration expressions should be able to create and configure new instances of domain types, such as Gencos.
-* Some configuration information needs to be packaged up and sent to brokers at the beginning of a game. It seems this should also be the responsibility of the configurable types, not some centralized service. This is especially true when runtime parameters are computed from configured values, for example if configuration specified min and max values for some interest rate or charge, but brokers need to know the computed value.
+* Some configuration information needs to be packaged up and sent to brokers at the beginning of a game. This should also be the responsibility of the configurable types, not some centralized service. This is especially true when runtime parameters are computed from configured values, for example if configuration specified min and max values for some interest rate or charge, but brokers need to know the computed value.
 
 ## Design approach
 
-The design includes four elements:
+There are several possible approaches to this problem.
 
-1. A set of annotation types. `@ConfigurableValue` labels a setter method as a configuration point, and `@ConfigurableInstance` labels a class as capable of creating multiple configurable instances.
+* The Excalibur framework includes a "Configurable" interface; at a specific point in the lifecycle of a Configurable component, an inherited method is called with its portion of the overall configuration tree. The keys in the configuration at tied to "role names" in the Excalibur setup.
+* A top-down approach, in which some sort of mapping (possibly hard-coded) is used to map configuration data to components and their properties or setter methods.
+* A bottom-up approach, as used in Magnet and in PowerTAC up to now, in which components invoke methods on a central 'properties' service to extract configuration data.
+* An annotation-based approach, in which configurable elements are identified by annotation, and generic code reads the config data and applies the configurations.
+
+We have chosen an annotation-based scheme. The design includes four elements:
+
+1. A set of annotation types. `@ConfigurableValue` labels a setter method (or possibly a field) as a configuration point, and `@ConfigurableInstance` labels a class as capable of creating multiple configurable instances.
 1. A service called a `Configurator` that takes a configuration (specifically, a `commons.configuration.Configuration`) and a configurable instance or class, and applies the configurations by processing annotations.
 1. A set of configuration files on the classpath (in the src/main/resources directories, or in the jarfiles, in either properties format identified as `config/*.properties`, or xml format identified as `config/properties.xml`). Note that Java is not able to reliably find resources using wildcard searches in jarfiles in the classpath root (in other words, filenames at the top level under src/main/resources).
 1. An optional user-supplied configuration file (or URL) that overrides properties set from classpath resources.
@@ -58,7 +65,7 @@ The design includes four elements:
 Given the annotations and the ability to apply them, much of the rest can be provided by [Apache Commons Configuration](http://commons.apache.org/configuration/) and some glue code.
 
 ## Discovering configurable properties
-To fully take advantage of this scheme, it is necessary to somehow discover the full set of configurable properties in a set of modules. Otherwise, it remains necessary to somehow discover configurable properties by reading documentation. It is not enough to be able to save the combined configuration drawn from a set of configuration files, because this gives not guarantee of completeness or correctness.
+To fully take advantage of this scheme, it is necessary to somehow discover the full set of configurable properties in a set of modules. Otherwise, it remains necessary to somehow discover configurable properties by reading documentation. It is not enough to be able to save the combined configuration drawn from a set of configuration files, because this gives no guarantee of completeness or correctness.
 
 
 
