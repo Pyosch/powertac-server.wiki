@@ -56,13 +56,25 @@ There are several possible approaches to this problem.
 
 We have chosen an annotation-based scheme. The design includes four elements:
 
-1. A set of annotation types. `@ConfigurableValue` labels a setter method (or possibly a field) as a configuration point, and `@ConfigurableInstance` labels a class as capable of creating multiple configurable instances.
+1. A set of annotation types. `@ConfigurableValue` labels a setter method or field as a configuration point, and `@ConfigurableInstance` labels a class as capable of creating multiple configurable instances. If the value is to be published to brokers, then the `publish` property of the annotation must be set to `true`.
 1. A service called a `Configurator` that takes a configuration (specifically, a `commons.configuration.Configuration`) and a configurable instance or class, and applies the configurations by processing annotations.
 1. A set of configuration files on the classpath (in the src/main/resources directories, or in the jarfiles, in either properties format identified as `config/*.properties`, or xml format identified as `config/properties.xml`). Note that Java is not able to reliably find resources using wildcard searches in jarfiles in the classpath root (in other words, filenames at the top level under src/main/resources).
 1. An optional user-supplied configuration file (or URL) that overrides properties set from classpath resources.
-1. A service called `ServerPropertiesService` that reads the configuration files, merges them into a single `Configuration`, and waits for entities to request configuration.
+1. A service called `ServerPropertiesService` that reads the configuration files, merges them into a single `Configuration`, and waits for entities to request configuration and publish their settings for brokers.
 
 Given the annotations and the ability to apply them, much of the rest can be provided by [Apache Commons Configuration](http://commons.apache.org/configuration/) and some glue code.
+
+The configuration data is published to brokers in the form of a Properties instance. Here's an example:
+
+        {tariffmarket.tariffMarketService.revocationFee=-133.8693054289303,
+         tariffmarket.tariffMarketService.publicationFee=-330.73270535433323, 
+         auctioneer.auctionService.sellerSurplusRatio=0.5,
+         auctioneer.auctionService.defaultClearingPrice=40.0, 
+         auctioneer.auctionService.defaultMargin=0.2, 
+         accounting.accountingService.bankInterest=0.061056334512389523, 
+         distributionutility.distributionUtilityService.defaultSpotPrice=-50.0, 
+         distributionutility.distributionUtilityService.balancingCost=-0.04914701992562123, 
+         distributionutility.distributionUtilityService.distributionFee=-0.013251367801793017}
 
 ## Discovering configurable properties
 To fully take advantage of this scheme, it is necessary to somehow discover the full set of configurable properties in a set of modules. Otherwise, it remains necessary to somehow discover configurable properties by reading documentation. It is not enough to be able to save the combined configuration drawn from a set of configuration files, because this gives no guarantee of completeness or correctness.
