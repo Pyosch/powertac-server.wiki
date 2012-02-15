@@ -49,3 +49,9 @@ A new domain type needs to be defined, tentatively called `ControlEvent` with su
 
 ###Tariffs
 A tariff for controllable capacity may need to say something about the maximum amount of interruption a customer should expect, and perhaps the maximum duration of an interruption. Perhaps a single number giving the maximum number of interrupted timeslots in any 24-timeslot period would be enough. 
+
+A tariff is defined by a `TariffSpecification` and a collection of `Rate` instances. In order to allow some flexibility in tariff construction, it makes sense to represent the interruptibility in the `Rate` structure, so for example a tariff might say that interruptions would only happen between 15:00 and 21:00, or only after 1 kwh was used in any particular timeslot. It might make sense to do this based on the amount used in a 24-hr period, but currently the computation handles tiers per-timeslot. 
+
+Note that a tiered curtailment scheme might not produce exactly the expected results in population models, because individual customers are not directly represented. If a broker specified 100% curtailment after 1 kwh, the average usage among a set of individual customers would necessarily be lower than in a statistical model of the same population, unless the statistical model somehow does the extra math to determine the aggregate usage for the situation in which no individual can exceed 1 kwh.
+
+**Proposal:** In addition to the two new event types, Rate will have an additional field `curtailment` that specifies the maximum percentage curtailment in a given timeslot. This assumes curtailment can happen without notice. Do we need to specify a notice interval also? Note that any notice interval > 0 would eliminate this rate from balancing control.
