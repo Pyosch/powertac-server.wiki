@@ -17,7 +17,6 @@
 15. * Done - Wait for the data to show up in your email account
 ***
 
-***
 
 
 **Gather Forecast Weather Data**
