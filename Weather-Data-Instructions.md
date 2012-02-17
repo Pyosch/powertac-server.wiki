@@ -21,15 +21,15 @@
 
 
 **Gather Forecast Weather Data**
-1. *  Goto [http://has.ncdc.noaa.gov/pls/plhas/HAS.FileAppSelect?datasetname=9957ANX](http://has.ncdc.noaa.gov/pls/plhas/HAS.FileAppSelect?datasetname=9957ANX)
-2. *  Select the stations you wish to gather data from(based on my experience some of these stations don't have
+1. Goto [http://has.ncdc.noaa.gov/pls/plhas/HAS.FileAppSelect?datasetname=9957ANX](http://has.ncdc.noaa.gov/pls/plhas/HAS.FileAppSelect?datasetname=9957ANX)
+2. Select the stations you wish to gather data from(based on my experience some of these stations don't have
                   data that completely complete which if I remember right is represented by the number "99", you may want
                   to check on that though.  So, you may want to try different stations for that same area. It is kinda a 
                   hit and miss situation unfortunately. 
-3.               3) Then select the bulletin ID.  This I had to call NOAA or the National Climatic Data Center for.  From what                  I understand, each of these bulletin ID will give you certain types of weather data. 
-4.               4) The type in or select that dates which you want weather data.  For an example, if you want weather data
+3.  Then select the bulletin ID.  This I had to call NOAA or the National Climatic Data Center for.  From what                  I understand, each of these bulletin ID will give you certain types of weather data. 
+4.  The type in or select that dates which you want weather data.  For an example, if you want weather data
                   from the last decade you would enter in 1/1/2000-12/31/2009. 
-5.               5) Type in your email address.
-6.               6) For Submit Batch select "Yes"
-7.               7) Click on "Continue with Selections"
-8.               8) Done
+5.  Type in your email address.
+6.  For Submit Batch select "Yes"
+7.  Click on "Continue with Selections"
+8.  Done
