@@ -31,6 +31,8 @@ Usable for both long-term access to tournament results, and for experimental dat
 
 Example is the MinneTAC experiment manager. One possible tool for this is jenkins
 
+### Genco model driven by real-world bid data, correlated with weather data
+
 ### Bilateral negotiation between brokers and large customers
 
 ### Long-term procurement contracts between brokers and gencos
