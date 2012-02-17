@@ -2,19 +2,19 @@
 
 1. Go to the URL: http://www.ncdc.noaa.gov/cdo-web/search#t=firstTabLink
 2. Click on Hourly/Sub-Hourly Data
-3. * Click on Surface Data
-4. * A map should popup.  Type the city you want to get data for in the Locator textbox.
-5. * A box should popup with search results.  Select the locations you want to collect data for.
-6. * When that location pops up on the map click on the "Select Tools" button on the toolbar in the upper left hand corner of the screen
-7. * Hit the "Polygon" button on the toolbar that popped up.
-8. * Some results should popup with a list of stations, check the station you want to gather data for.
-9. * Once your stations are selected click the "Get Selected Data" button.
-10. * A "Data Access Options" window should popup select Simplified, then click on the "Access Data" button.
-11. * A new window/tab should popup where you should select the start and end dates.
-12. * Check the "Inventory Review" checkbox
-13. * Type in an email address you want the data to be sent to
-14. * Click the "Submit Request" Button
-15. * Done - Wait for the data to show up in your email account
+3. Click on Surface Data
+4. A map should popup.  Type the city you want to get data for in the Locator textbox.
+5. A box should popup with search results.  Select the locations you want to collect data for.
+6. When that location pops up on the map click on the "Select Tools" button on the toolbar in the upper left hand corner of the screen
+7. Hit the "Polygon" button on the toolbar that popped up.
+8. Some results should popup with a list of stations, check the station you want to gather data for.
+9. Once your stations are selected click the "Get Selected Data" button.
+10. A "Data Access Options" window should popup select Simplified, then click on the "Access Data" button.
+11. A new window/tab should popup where you should select the start and end dates.
+12. Check the "Inventory Review" checkbox
+13. Type in an email address you want the data to be sent to
+14. Click the "Submit Request" Button
+15. Done - Wait for the data to show up in your email account
 ***
 
 
@@ -36,3 +36,4 @@
 7. Click on "Continue with Selections"
 
 8. Done
+***
