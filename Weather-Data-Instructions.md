@@ -1,4 +1,5 @@
 **Gather Weather Data**
+
 1) Go to the URL: http://www.ncdc.noaa.gov/cdo-web/search#t=firstTabLink
 2) Click on Hourly/Sub-Hourly Data
 3) Click on Surface Data
