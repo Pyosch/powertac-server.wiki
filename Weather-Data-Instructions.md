@@ -1,7 +1,7 @@
 **Gather Weather Data**
 
-1. * Go to the URL: http://www.ncdc.noaa.gov/cdo-web/search#t=firstTabLink
-2. * Click on Hourly/Sub-Hourly Data
+1. Go to the URL: http://www.ncdc.noaa.gov/cdo-web/search#t=firstTabLink
+2. Click on Hourly/Sub-Hourly Data
 3. * Click on Surface Data
 4. * A map should popup.  Type the city you want to get data for in the Locator textbox.
 5. * A box should popup with search results.  Select the locations you want to collect data for.
