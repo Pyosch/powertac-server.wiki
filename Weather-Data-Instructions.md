@@ -27,8 +27,12 @@
 
 3. Then select the bulletin ID.  This I had to call NOAA or the National Climatic Data Center for.  From what I understand, each of these bulletin ID will give you certain types of weather data. 
 
-4. * The type in or select that dates which you want weather data.  For an example, if you want weather data from the last decade you would enter in 1/1/2000-12/31/2009. 
-5. * Type in your email address.
-6. * For Submit Batch select "Yes"
-7. * Click on "Continue with Selections"
-8. * Done
+4. The type in or select that dates which you want weather data.  For an example, if you want weather data from the last decade you would enter in 1/1/2000-12/31/2009. 
+
+5. Type in your email address.
+
+6. For Submit Batch select "Yes"
+
+7. Click on "Continue with Selections"
+
+8. Done
