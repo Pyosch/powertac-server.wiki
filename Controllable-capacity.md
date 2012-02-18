@@ -53,7 +53,7 @@ Before the DU can exercise balancing controls, it is necessary for brokers to sp
 To accomplish this, Brokers can issue `BalancingOrder` instances, giving a tariff, a maximum exercise ratio (for example, by saying that up to 50% of the consumption or production on this tariff can be curtailed), and a price/kwh. A positive price would require the DU to pay the broker. These orders will be retained by the DU and exercised as needed as long as they are not overridden by the broker. A broker can cancel a balancing order by issuing one with an exercise ratio of zero.
 
 ###Tariff changes
-A tariff for controllable capacity may need to say something about the maximum amount of interruption a customer should expect, and perhaps the maximum duration of an interruption. Perhaps a single number giving the maximum number of interrupted timeslots in any 24-timeslot period would be enough. 
+A tariff for controllable capacity may need to say something about the maximum amount of interruption a customer should expect, and perhaps the maximum duration of an interruption. However, it's not clear how a population model would interpret such a specification. Better, perhaps, to simply specify the maximum percentage of curtailment that is allowed under the tariff. Customers would presumably prefer tariffs that specify a lower percentage, but presumably prices would be lower for higher percentages. 
 
 A tariff is defined by a `TariffSpecification` and a collection of `Rate` instances. In order to allow some flexibility in tariff construction, it makes sense to represent the interruptibility in the `Rate` structure, so for example a tariff might say that interruptions would only happen between 15:00 and 21:00, or only after 1 kwh was used in any particular timeslot. It might make sense to do this based on the amount used in a 24-hr period, but currently the computation handles tiers per-timeslot. 
 
@@ -61,4 +61,14 @@ Note that a tiered curtailment scheme might not produce exactly the expected res
 
 **Proposal:** In addition to the two new event types, Rate will have an additional field `curtailment` that specifies the maximum percentage curtailment in a given timeslot. This assumes curtailment can happen without notice. Do we need to specify a notice interval also? Note that any notice interval > 0 would eliminate this rate from balancing control.
 
+## Server processing details
+Below are sequence diagrams for the two types of capacity controls. If the broker wishes to exercise economic control, it issues an `EconomicControlEvent`, specifying the tariff and the proportion of load
+it wishes to shed. This proportion is constrained by the maximum curtailment in the tariff specification. The customer would see these events when it is activated during the server's Phase 2 stage, adjust its power usage, and do whatever it needs to do internally to shift its load to future timeslots.
+
 [[figures/economic-control-seq.png]]
+
+If a broker wishes to offer some of its contracted controllable capacity to the DU, it issues a `BalancingOrder`, specifying a tariff, a maximum proportion of load or supply that can be shed under the terms of the offer, and a price/kwh for exercising the control. A positive price represents a credit to the broker. During Phase 3 processing, the DU would compute the total imbalance, then determine the price for that imbalance by clearing the set of orders consisting of the submitted balancing orders and the current prices on the wholesale regulating market. For any balancing orders that are cleared, the "trade" consists of calling `usePower()` on the corresponding `TariffSubscription` to generate the proper `TariffTransaction` instance, and issuing the usual `BalancingTransaction` messages to represent the credits or debits due to the individual brokers. Finally, a `BalancingControlEvent` is issued to both the Broker and to the Customer to notify them of the action.
+
+[[figures/balancing-control-seq.png]]
+
+Since the `BalancingControlEvent` is issued after the customer model has already run in timeslot _n_, the Customer will see it in timeslot _n_ + 1, at which time it should be able to process it in more or less the same way as an `EconomicControlEvent` is processed, except that it represents a curtailment in the previous timeslot rather than the current one.
