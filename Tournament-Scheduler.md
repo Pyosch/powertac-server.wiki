@@ -51,7 +51,7 @@ To participate in tournaments, brokers will communicate with the Tournament Sche
 
 To make REST calls on the Tournament Scheduler, you will use the brokerLogin.jsp page, as the example below: 
 
-> http://url.to.tournament.scheduler:8080/TournamentScheduler/faces/brokerLogin.jsp?authToken=asdf&requestJoin=2012Compitition&type=json
+> http://url.to.tournament.scheduler:8080/TournamentScheduler/faces/brokerLogin.jsp?authToken=asdf&requestJoin=2012Competition&type=json
 
 **Required Parameters:**
 
