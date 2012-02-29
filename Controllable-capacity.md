@@ -59,7 +59,7 @@ A tariff is defined by a `TariffSpecification` and a collection of `Rate` instan
 
 Note that a tiered curtailment scheme might not produce exactly the expected results in population models, because individual customers are not directly represented. If a broker specified 100% curtailment after 1 kwh, the average usage among a set of individual customers would necessarily be lower than in a statistical model of the same population, unless the statistical model somehow does the extra math to determine the aggregate usage for the situation in which no individual can exceed 1 kwh.
 
-**Proposal:** In addition to the two new event types, Rate will have an additional field `curtailment` that specifies the maximum percentage curtailment in a given timeslot. This assumes curtailment can happen without notice. Do we need to specify a notice interval also? Note that any notice interval > 0 would eliminate this rate from balancing control.
+**Proposal:** In addition to the two new event types, Rate will have an additional field `maxCurtailment` that specifies the maximum percentage curtailment in a given timeslot. This assumes curtailment can happen without notice. Do we need to specify a notice interval also? Note that any notice interval > 0 would eliminate this rate from balancing control.
 
 ## Server processing details
 Below are sequence diagrams for the two types of capacity controls. If the broker wishes to exercise economic control, it issues an `EconomicControlEvent`, specifying the tariff and the proportion of load
