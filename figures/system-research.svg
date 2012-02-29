@@ -1,0 +1,725 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:i="http://ns.adobe.com/AdobeIllustrator/10.0/"
+   xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="288.62787"
+   height="251.17764"
+   id="svg6028"
+   version="1.1"
+   inkscape:version="0.47 r22583"
+   sodipodi:docname="system-research.svg"
+   inkscape:export-filename="/home/jcollins/development/powertac/powertac-server.wiki/figures/system-research.png"
+   inkscape:export-xdpi="80"
+   inkscape:export-ydpi="80">
+  <defs
+     id="defs6030">
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend"
+       style="overflow:visible">
+      <path
+         id="path3891"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective6036" />
+    <linearGradient
+       id="linearGradient3787">
+      <stop
+         id="stop3789"
+         offset="0"
+         style="stop-color:#d3d7cf;stop-opacity:1;" />
+      <stop
+         style="stop-color:#888a85;stop-opacity:1;"
+         offset="0.44983968"
+         id="stop3795" />
+      <stop
+         id="stop3805"
+         offset="0.54768509"
+         style="stop-color:#888a85;stop-opacity:1;" />
+      <stop
+         id="stop3791"
+         offset="1"
+         style="stop-color:#d3d7cf;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient3817">
+      <stop
+         style="stop-color:#eeeeec;stop-opacity:1;"
+         offset="0"
+         id="stop3819" />
+      <stop
+         style="stop-color:#888a85;stop-opacity:1;"
+         offset="1"
+         id="stop3821" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient3831">
+      <stop
+         id="stop3833"
+         offset="0"
+         style="stop-color:#d3d7cf;stop-opacity:1;" />
+      <stop
+         id="stop3835"
+         offset="1"
+         style="stop-color:#888a85;stop-opacity:1;" />
+    </linearGradient>
+    <inkscape:perspective
+       id="perspective6727"
+       inkscape:persp3d-origin="51.5 : 32 : 1"
+       inkscape:vp_z="103 : 48 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 48 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4861"
+       inkscape:persp3d-origin="59.036499 : 42.505999 : 1"
+       inkscape:vp_z="118.073 : 63.758999 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 63.758999 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4899"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3234"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <radialGradient
+       r="91.424599"
+       id="XMLID_1_-3"
+       gradientUnits="userSpaceOnUse"
+       fy="126.7539"
+       fx="42.359402"
+       cy="126.7539"
+       cx="42.359402">
+      <stop
+         id="stop4823-0"
+         style="stop-color:#E3EBEF"
+         offset="0" />
+      <stop
+         id="stop4825-3"
+         style="stop-color:#000000"
+         offset="1" />
+      <a:midPointStop
+         style="stop-color:#E3EBEF"
+         offset="0" />
+      <a:midPointStop
+         style="stop-color:#E3EBEF"
+         offset="0.5" />
+      <a:midPointStop
+         style="stop-color:#000000"
+         offset="1" />
+    </radialGradient>
+    <linearGradient
+       y2="2.9849"
+       y1="93.094704"
+       x2="59.0439"
+       x1="59.0439"
+       id="XMLID_2_-0"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         id="stop4832-9"
+         style="stop-color:#E3EBEF"
+         offset="0" />
+      <stop
+         id="stop4834-2"
+         style="stop-color:#5F86A2"
+         offset="1" />
+      <a:midPointStop
+         style="stop-color:#E3EBEF"
+         offset="0" />
+      <a:midPointStop
+         style="stop-color:#E3EBEF"
+         offset="0.5" />
+      <a:midPointStop
+         style="stop-color:#5F86A2"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       y2="6.4312"
+       y1="53.388699"
+       x2="59.1152"
+       x1="59.1152"
+       id="XMLID_3_-5"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         id="stop4839-4"
+         style="stop-color:#FFFFFF"
+         offset="0" />
+      <stop
+         id="stop4841-0"
+         style="stop-color:#FDFDFE"
+         offset="0.3863" />
+      <stop
+         id="stop4843-5"
+         style="stop-color:#F6F8FB"
+         offset="0.561" />
+      <stop
+         id="stop4845-9"
+         style="stop-color:#E9EDF5"
+         offset="0.6931" />
+      <stop
+         id="stop4847-4"
+         style="stop-color:#D7DFEE"
+         offset="0.8038" />
+      <stop
+         id="stop4849-6"
+         style="stop-color:#BFCEE4"
+         offset="0.901" />
+      <stop
+         id="stop4851-9"
+         style="stop-color:#A3BAD9"
+         offset="0.9875" />
+      <stop
+         id="stop4853-2"
+         style="stop-color:#9EB6D7"
+         offset="1" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="0" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="0.8418" />
+      <a:midPointStop
+         style="stop-color:#9EB6D7"
+         offset="1" />
+    </linearGradient>
+    <inkscape:perspective
+       id="perspective3391"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-3"
+       style="overflow:visible">
+      <path
+         id="path3891-9"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       id="perspective3391-9"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-6"
+       style="overflow:visible">
+      <path
+         id="path3891-93"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       id="perspective3432"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-8"
+       style="overflow:visible">
+      <path
+         id="path3891-0"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       id="perspective3460"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-0"
+       style="overflow:visible">
+      <path
+         id="path3891-4"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       id="perspective3460-5"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-69"
+       style="overflow:visible">
+      <path
+         id="path3891-8"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       id="perspective3460-2"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-82"
+       style="overflow:visible">
+      <path
+         id="path3891-99"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       id="perspective3460-27"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-61"
+       style="overflow:visible">
+      <path
+         id="path3891-3"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1"
+     inkscape:cx="129.5"
+     inkscape:cy="85.677644"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="906"
+     inkscape:window-height="759"
+     inkscape:window-x="141"
+     inkscape:window-y="117"
+     inkscape:window-maximized="0" />
+  <metadata
+     id="metadata6033">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-186.5,-248.86218)">
+    <path
+       sodipodi:type="arc"
+       style="fill:#effbdf;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="path6550"
+       sodipodi:cx="229.5"
+       sodipodi:cy="427.86218"
+       sodipodi:rx="68.5"
+       sodipodi:ry="38.5"
+       d="m 298,427.86218 c 0,21.26297 -30.66849,38.5 -68.5,38.5 -37.83151,0 -68.5,-17.23703 -68.5,-38.5 0,-21.26296 30.66849,-38.5 68.5,-38.5 37.83151,0 68.5,17.23704 68.5,38.5 z"
+       transform="translate(26,-36)" />
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="204.07349"
+       y="383.58362"
+       id="text6556"><tspan
+         sodipodi:role="line"
+         id="tspan6558"
+         x="204.07349"
+         y="383.58362">Simulation</tspan><tspan
+         sodipodi:role="line"
+         x="204.07349"
+         y="399.83362"
+         id="tspan6560">server</tspan></text>
+    <path
+       sodipodi:type="arc"
+       style="fill:#fbf4df;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="path6781"
+       sodipodi:cx="475"
+       sodipodi:cy="600.36218"
+       sodipodi:rx="65"
+       sodipodi:ry="29"
+       d="m 540,600.36218 c 0,16.01626 -29.10149,29 -65,29 -35.89851,0 -65,-12.98374 -65,-29 0,-16.01626 29.10149,-29 65,-29 35.89851,0 65,12.98374 65,29 z"
+       transform="translate(-131,-322)" />
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="322.17993"
+       y="283.20862"
+       id="text6562"><tspan
+         sodipodi:role="line"
+         id="tspan6564"
+         x="322.17993"
+         y="283.20862">Broker</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend);display:inline"
+       d="m 316.62485,303.89972 -32.98679,53.62076"
+       id="path6971"
+       inkscape:connector-type="polyline"
+       inkscape:connection-start="#path6781"
+       sodipodi:nodetypes="cc" />
+    <switch
+       id="switch4813-2"
+       transform="matrix(0.82873277,0,0,0.63855262,377.5683,418.48016)">
+      <foreignObject
+         id="foreignObject4815-4"
+         y="0"
+         x="0"
+         width="1"
+         requiredExtensions="http://ns.adobe.com/AdobeIllustrator/10.0/"
+         height="1">
+        <i:pgfRef
+           xlink:href="#adobe_illustrator_pgf" />
+      </foreignObject>
+      <g
+         id="g4817-7"
+         i:extraneous="self">
+        <g
+           id="Layer_1-7"
+           i:rgbTrio="#4F008000FFFF"
+           i:layer="yes"
+           i:dimmedPercent="50"
+           style="stroke:#000000">
+          <g
+             id="g4820-5">
+            <radialGradient
+               r="91.424599"
+               id="radialGradient3258"
+               gradientUnits="userSpaceOnUse"
+               fy="126.7539"
+               fx="42.359402"
+               cy="126.7539"
+               cx="42.359402">
+              <stop
+                 id="stop3260"
+                 style="stop-color:#E3EBEF"
+                 offset="0" />
+              <stop
+                 id="stop3262"
+                 style="stop-color:#000000"
+                 offset="1" />
+              <a:midPointStop
+                 style="stop-color:#E3EBEF"
+                 offset="0" />
+              <a:midPointStop
+                 style="stop-color:#E3EBEF"
+                 offset="0.5" />
+              <a:midPointStop
+                 style="stop-color:#000000"
+                 offset="1" />
+            </radialGradient>
+            <path
+               id="path4827-4"
+               i:knockout="Off"
+               d="m 108,116.677 c 0,5.158 -20.664,9.34 -46.154,9.34 -25.49,0 -46.154,-4.182 -46.154,-9.34 0,-5.159 20.664,-9.341 46.154,-9.341 25.49,0 46.154,4.183 46.154,9.341 z"
+               style="fill:url(#XMLID_1_-3);stroke-width:3" />
+            <path
+               id="path4829-8"
+               i:knockout="Off"
+               d="M 67.637,115.765 H 54.45 V 74.007 h 13.187 v 41.758 z"
+               style="stroke-width:3" />
+            <linearGradient
+               y2="2.9849"
+               y1="93.094704"
+               x2="59.0439"
+               x1="59.0439"
+               id="linearGradient3266"
+               gradientUnits="userSpaceOnUse">
+              <stop
+                 id="stop3268"
+                 style="stop-color:#E3EBEF"
+                 offset="0" />
+              <stop
+                 id="stop3270"
+                 style="stop-color:#5F86A2"
+                 offset="1" />
+              <a:midPointStop
+                 style="stop-color:#E3EBEF"
+                 offset="0" />
+              <a:midPointStop
+                 style="stop-color:#E3EBEF"
+                 offset="0.5" />
+              <a:midPointStop
+                 style="stop-color:#5F86A2"
+                 offset="1" />
+            </linearGradient>
+            <path
+               id="path4836-1"
+               i:knockout="Off"
+               d="m 115.088,81.095 c 0,6.627 -5.373,12 -12,12 H 15 c -6.627,0 -12,-5.373 -12,-12 v -66.11 c 0,-6.627 5.373,-12 12,-12 h 88.088 c 6.627,0 12,5.373 12,12 v 66.11 z"
+               style="fill:url(#XMLID_2_-0);stroke-width:6" />
+            <linearGradient
+               y2="6.4312"
+               y1="53.388699"
+               x2="59.1152"
+               x1="59.1152"
+               id="linearGradient3273"
+               gradientUnits="userSpaceOnUse">
+              <stop
+                 id="stop3275"
+                 style="stop-color:#FFFFFF"
+                 offset="0" />
+              <stop
+                 id="stop3277"
+                 style="stop-color:#FDFDFE"
+                 offset="0.3863" />
+              <stop
+                 id="stop3279"
+                 style="stop-color:#F6F8FB"
+                 offset="0.561" />
+              <stop
+                 id="stop3281"
+                 style="stop-color:#E9EDF5"
+                 offset="0.6931" />
+              <stop
+                 id="stop3283"
+                 style="stop-color:#D7DFEE"
+                 offset="0.8038" />
+              <stop
+                 id="stop3285"
+                 style="stop-color:#BFCEE4"
+                 offset="0.901" />
+              <stop
+                 id="stop3287"
+                 style="stop-color:#A3BAD9"
+                 offset="0.9875" />
+              <stop
+                 id="stop3289"
+                 style="stop-color:#9EB6D7"
+                 offset="1" />
+              <a:midPointStop
+                 style="stop-color:#FFFFFF"
+                 offset="0" />
+              <a:midPointStop
+                 style="stop-color:#FFFFFF"
+                 offset="0.8418" />
+              <a:midPointStop
+                 style="stop-color:#9EB6D7"
+                 offset="1" />
+            </linearGradient>
+            <path
+               id="path4855-2"
+               i:knockout="Off"
+               d="m 59.104,46.693 c 16.863,-15.871 50.599,0 50.599,0 v -29.43 c 0,-5.982 -4.85,-10.832 -10.832,-10.832 H 19.359 c -5.982,0 -10.832,4.85 -10.832,10.832 v 29.43 c 0,0 33.714,15.871 50.577,0 z"
+               style="opacity:0.48999999;fill:url(#XMLID_3_-5);stroke:none" />
+          </g>
+        </g>
+      </g>
+    </switch>
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="404.67993"
+       y="448.95401"
+       id="text6562-9-8"><tspan
+         sodipodi:role="line"
+         id="tspan6564-0-9"
+         x="404.67993"
+         y="448.95401">Admin</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-61)"
+       d="m 377.5,426.12185 -46,-21"
+       id="path3519" />
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="391"
+       y="67.259674"
+       id="text4543"
+       transform="translate(186.5,265.86218)"><tspan
+         sodipodi:role="line"
+         id="tspan4545"
+         x="391"
+         y="67.259674" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="485.62817"
+       y="211.68948"
+       id="text4571"
+       inkscape:transform-center-x="-18.456363"
+       inkscape:transform-center-y="3.1742603"
+       transform="matrix(0.8988757,0.4382037,-0.4382037,0.8988757,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan4573"
+         x="485.62817"
+         y="211.68948">setup</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="486.58954"
+       y="228.00677"
+       id="text4575"
+       inkscape:transform-center-x="16.734472"
+       transform="matrix(0.89555253,0.44495581,-0.44495581,0.89555253,0,0)"
+       inkscape:transform-center-y="-7.1780603"><tspan
+         sodipodi:role="line"
+         id="tspan4577"
+         x="486.58954"
+         y="228.00677">watch</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="-151.13937"
+       y="420.82391"
+       id="text4599"
+       inkscape:transform-center-x="-0.66790435"
+       inkscape:transform-center-y="-15.872872"
+       transform="matrix(0.49772378,-0.8673356,0.8673356,0.49772378,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan4601"
+         x="-151.13937"
+         y="420.82391">login</tspan></text>
+    <path
+       sodipodi:type="arc"
+       style="fill:#dffbed;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="path6038"
+       sodipodi:cx="542.5"
+       sodipodi:cy="390.36218"
+       sodipodi:rx="98.5"
+       sodipodi:ry="38"
+       d="m 641,390.36218 c 0,20.98682 -44.09995,38 -98.5,38 -54.40005,0 -98.5,-17.01318 -98.5,-38 0,-20.98682 44.09995,-38 98.5,-38 54.40005,0 98.5,17.01318 98.5,38 z"
+       transform="matrix(0.33819726,0,0,0.41611659,115.52799,238.42601)" />
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="270.66406"
+       y="404.44861"
+       id="text6552"><tspan
+         sodipodi:role="line"
+         id="tspan6554"
+         x="270.66406"
+         y="404.44861">Web app</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="395.67993"
+       y="463.96829"
+       id="text6562-9"><tspan
+         sodipodi:role="line"
+         id="tspan6564-0"
+         x="395.67993"
+         y="463.96829">Visualizer</tspan></text>
+    <rect
+       style="fill:#eaeaea;fill-opacity:1;stroke:#000000;stroke-width:0.50728893;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect6333"
+       width="116.10571"
+       height="43.105713"
+       x="186.44714"
+       y="458.98697"
+       ry="3.2659862" />
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="201.5"
+       y="476.03983"
+       id="text6335"><tspan
+         sodipodi:role="line"
+         id="tspan6337"
+         x="201.5"
+         y="476.03983">weather data</tspan><tspan
+         sodipodi:role="line"
+         x="201.5"
+         y="492.28983"
+         id="tspan6339">price data</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-61)"
+       d="M 64.235647,181.40833 60.67352,210.12479"
+       id="path6341"
+       transform="translate(186.5,248.86218)"
+       inkscape:connector-type="polyline"
+       inkscape:connection-start="#path6550"
+       inkscape:connection-end="#rect6333" />
+    <text
+       xml:space="preserve"
+       style="font-size:13px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter"
+       x="208.5"
+       y="445.03983"
+       id="text6541"><tspan
+         sodipodi:role="line"
+         id="tspan6543"
+         x="208.5"
+         y="445.03983">fetch</tspan></text>
+  </g>
+</svg>
