@@ -62,7 +62,7 @@ The server runs the Power TAC simulation in two modes:
 1. In "bootstrap" mode, the model runs for a period of time with only the default broker, and collects data on customer power usage, market prices, and weather. This data is saved to a file at the end of the bootstrap period.
 2. In "sim" mode, the model loads a bootstrap data file and restores the model to its state at the end of the bootstrap period, then allows brokers to log in and sends them the bootstrap data before starting a simulation. The simulation literally starts at the end of the bootstrap period, so for example the first timeslot is not number 0, but the number of timeslots in the bootstrap period. Note that not all of the timeslot-related data is carried over from the bootstrap sim - for example, you cannot see the orderbooks from timeslots that completed in the bootstrap period.
 
-Until we have a web-based gui to control the server, you can run it from the command line. The main class is `org.powertac.server.PowerTacServer` in the server-main project. It takes one command line argument, the name of a file containing a sequence of simulation specifications. See the javadoc on PowerTacServer for details on the format of this file. Two example control files are included in powertac-server/server-master/server-distribution/config - `bootstrap.txt` runs a single bootstrap sim and saves the bootstrap dump in `boot-data.xml`, while `sim.txt` runs a normal sim using the data from `boot-data.xml`. Each of these examples runs a single simulation and exits, but you can run multiple simulations back-to-back by simply adding lines to the file.
+Until we have a web-based gui to control the server, you can run it from the command line. The main class is `org.powertac.server.PowerTacServer` in the server-main project. Command-line arguments and other configuration details are described on the [[Server-configuration]] page.
 
 ### Setting up a run configuration in Eclipse/STS
 
@@ -72,7 +72,7 @@ Some folks have had trouble figuring this out. Here is the step-by-step:
 * In the dialog, choose Aspect/Java application in the left-hand panel, then poke "new".
 * Give the run configuration a name, like "server bootstrap".
 * The project is server-main, the main class is org.powertac.server.PowerTacServer.
-* Under the arguments tab, you need to specify a script file. The sample that comes with the distribution is in ../server-master/server-distribution/config/bootstrap.txt. If you create your own script file, you can put it anywhere you want.
+* Under the arguments tab, you need to specify the program arguments. For a bootstrap session, it would be `--boot bootstrap.xml` to write a bootstrap data file called "bootstrap.xml". For a sim session, the arguments are something like `--sim --boot-data=file:bootstrap.xml --brokers=Sample1,Sample2` to load the bootstrap data file bootstrap.xml and wait for brokers Sample1 and Sample2 to log in.
 * Finally, under the Common tab, you can choose to have the new run configuration show up in the debug and run menus. It should also allocate a console and run in the background, but those should be the default settings. 
 
 ## Running the server outside of STS
