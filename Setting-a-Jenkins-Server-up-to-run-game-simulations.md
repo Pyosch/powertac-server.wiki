@@ -29,12 +29,12 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
 
 You are not limited to only those. In fact, you can install any plugin that you want, and you are welcome to create your own or suggest other plugins that may enhance our job.
 
-# Setting a Jenkins Slave
+# Setting a Jenkins Slave:
 
-# Creating a local repo
+# Creating a local repo:
 
-# Deploying it to a slave
+# Deploying it to a slave:
 
-# Executing a game simulation
+# Executing a game simulation:
 
-# Analysing the data
+# Analysing the data:
