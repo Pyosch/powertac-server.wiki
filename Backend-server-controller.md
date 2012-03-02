@@ -19,5 +19,5 @@ Once a server starts up, it requests its configuration, bootstrap dataset, and b
 
 ## Notes
 
-* [Instructions for setting up a jenkins server to serve as a backend controller](Setting-a-Jenkins-Server-up-to-run-game-simulations]
+* [Instructions for setting up a jenkins server to serve as a backend controller](Setting-a-Jenkins-Server-up-to-run-game-simulations)
 * You can kick a jenkins job with a simple http GET as `curl -u username:apiToken http://tac04.cs.umn.edu:8080/job/auctioneer/build?delay=0sec` where the apiToken comes from your jenkins user profile. The username:apiToken should only be needed if user authentication is enabled in jenkins.
