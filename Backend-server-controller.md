@@ -1,6 +1,6 @@
 [_up_](Development-Roadmap)
 
-The goal is to have a means that will allow the [Tournament Scheduler](Tournament-scheduler) to configure and run games on multiple hosts. We assume that the [Tournament Scheduler](Tournament-scheduler) knows what games it wants to run, which brokers are assigned to which games, and which machine resources it has available to run games.
+The goal is to have a means that will allow the [[Tournament Scheduler]] to configure and run games on multiple hosts. We assume that the [Tournament Scheduler](Tournament-scheduler) knows what games it wants to run, which brokers are assigned to which games, and which machine resources it has available to run games.
 
 For each game, the [Tournament Scheduler](Tournament-scheduler) must somehow assign an available machine, get a server started and configured on that machine, and gather up the resulting logfiles. When it starts, the server needs to receive configuration information, including the set of brokers to be included, the bootstrap data set to be used, and other configuration information. It may make sense to simply pass a URL served by the Tournament Scheduler and have the server request this information for each game.
 
@@ -19,4 +19,5 @@ Once a server starts up, it requests its configuration, bootstrap dataset, and b
 
 ## Notes
 
+* [Instructions for setting up a jenkins server to serve as a backend controller](Setting-a-Jenkins-Server-up-to-run-game-simulations]
 * You can kick a jenkins job with a simple http GET as `curl -u username:apiToken http://tac04.cs.umn.edu:8080/job/auctioneer/build?delay=0sec` where the apiToken comes from your jenkins user profile. The username:apiToken should only be needed if user authentication is enabled in jenkins.
