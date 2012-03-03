@@ -53,6 +53,9 @@ The powertac-server project is a git archive that contains submodules. Older ver
 ### Updating the server
 Once you have a source setup and have been using it, you may want to periodically pull down updates from github. You have to pull updates for common separately from the rest of the server. For the server, pull powertac-server, then run `git submodule foreach git pull origin master` to get updates to all the modules. If git complains about local changes, you may need to stash or revert those changes (use `git checkout -- filename` to revert an individual file) before git will pull down an update.
 
+### Loading modules into STS
+The modules can be loaded into STS using File->Import->Maven->Existing maven projects. Import them in dependency order: common, powertac-server, server-interface, then the rest.
+
 ## Building the server
 If you have "Build Automatically" set in STS, the server will already be built at this point. Otherwise you just have to tell STS to do the build. Alternatively, you can use maven to do the build - just run `mvn compile` in the powertac-server directory, or do `right-button->Run as->Maven build`.
 
