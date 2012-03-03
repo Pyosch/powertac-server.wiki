@@ -14,7 +14,10 @@
    id="svg2"
    version="1.1"
    inkscape:version="0.47 r22583"
-   sodipodi:docname="economic-control-seq.svg">
+   sodipodi:docname="economic-control-seq.svg"
+   inkscape:export-filename="/home/jcollins/development/powertac/powertac-server.wiki/figures/economic-control-seq.png"
+   inkscape:export-xdpi="90.001907"
+   inkscape:export-ydpi="90.001907">
   <defs
      id="defs4">
     <marker
@@ -65,6 +68,40 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2960"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2988"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3978"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-2"
+       style="overflow:visible">
+      <path
+         id="path3678-8"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
   </defs>
   <sodipodi:namedview
      id="base"
@@ -74,8 +111,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1"
-     inkscape:cx="195"
-     inkscape:cy="834.28571"
+     inkscape:cx="383"
+     inkscape:cy="785.28571"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -124,120 +161,176 @@
        id="rect2816-3"
        width="82"
        height="46"
-       x="249.5"
+       x="539.5"
        y="61.362183"
        rx="6"
        ry="6" />
     <text
        xml:space="preserve"
        style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="262.5"
+       x="552.5"
        y="88.730347"
        id="text3590-7"><tspan
          sodipodi:role="line"
          id="tspan3592-7"
-         x="262.5"
+         x="552.5"
          y="88.730347">Customer</tspan></text>
     <rect
-       style="fill:#f0ded2;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       style="fill:#f0ded2;fill-opacity:1;stroke:#000000;stroke-width:1.02213669;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect2816-6"
-       width="145"
-       height="47"
-       x="404.5"
-       y="60.862183"
+       width="122.97787"
+       height="45.977871"
+       x="361.51108"
+       y="61.873249"
+       rx="5.99892"
+       ry="6.2697086" />
+    <text
+       xml:space="preserve"
+       style="font-size:12.26564026px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="381.84601"
+       y="86.904259"
+       id="text3590-4"
+       transform="scale(0.97816664,1.0223207)"><tspan
+         sodipodi:role="line"
+         id="tspan3592-5"
+         x="381.84601"
+         y="86.904259">TariffSubscription</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:3.2,3.2;stroke-dashoffset:0"
+       d="m 114,108.36218 0,114"
+       id="path3637"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:3.2, 3.2;stroke-dashoffset:0"
+       d="m 580,108.36218 0,134"
+       id="path3637-6"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:3.2, 3.2;stroke-dashoffset:0"
+       d="m 424,109.36218 0,132"
+       id="path3637-4"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="m 113,134.36218 156,0"
+       id="path3670"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="127"
+       y="129.36218"
+       id="text4120"><tspan
+         sodipodi:role="line"
+         id="tspan4122"
+         x="127"
+         y="129.36218"
+         style="font-size:11px">EconomicControlEvent</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="m 488,165.36218 91,0"
+       id="path4124" />
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="502"
+       y="161.36218"
+       id="text4310"><tspan
+         sodipodi:role="line"
+         id="tspan4312"
+         x="502"
+         y="161.36218">Phase 2</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="m 580,234.36218 -155,0"
+       id="path4314"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="474"
+       y="230.36218"
+       id="text4500"><tspan
+         sodipodi:role="line"
+         id="tspan4502"
+         x="474"
+         y="230.36218">usePower()</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="m 580,196.36218 60,0 0,26 -60,0"
+       id="path4504" />
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="599"
+       y="217.36218"
+       id="text4690"><tspan
+         sodipodi:role="line"
+         id="tspan4692"
+         x="599"
+         y="217.36218">shift()</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="197"
+       y="241.36218"
+       id="text4696"><tspan
+         sodipodi:role="line"
+         id="tspan4698"
+         x="197"
+         y="241.36218">Economic control sequence</tspan></text>
+    <rect
+       style="fill:#edf2b4;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2816-3-1"
+       width="82"
+       height="46"
+       x="228"
+       y="62.362183"
        rx="6"
        ry="6" />
     <text
        xml:space="preserve"
        style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="429.5"
-       y="87.672729"
-       id="text3590-4"><tspan
+       x="235"
+       y="89.730347"
+       id="text3590-7-9"><tspan
          sodipodi:role="line"
-         id="tspan3592-5"
-         x="429.5"
-         y="87.672729">TariffSubscription</tspan></text>
-    <path
-       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:3.2,3.2;stroke-dashoffset:0"
-       d="m 114,108.36218 0,134"
-       id="path3637"
-       sodipodi:nodetypes="cc" />
+         id="tspan3592-7-8"
+         x="235"
+         y="89.730347">TariffMarket</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:3.2, 3.2;stroke-dashoffset:0"
-       d="m 290,108.36218 0,134"
-       id="path3637-6"
+       d="m 271,110.36218 0,112"
+       id="path3637-4-5"
        sodipodi:nodetypes="cc" />
     <path
-       style="fill:none;stroke:#000000;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:3.2, 3.2;stroke-dashoffset:0"
-       d="m 478,109.36218 0,132"
-       id="path3637-4"
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Lend)"
+       d="m 270,144.36218 153,0"
+       id="path3002" />
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="294"
+       y="141.36218"
+       id="text3966"><tspan
+         sodipodi:role="line"
+         id="tspan3968"
+         x="294"
+         y="141.36218">postControlEvent()</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="m 580.5,189.36218 -155,0"
+       id="path4314-5"
        sodipodi:nodetypes="cc" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 113,134.36218 176,0"
-       id="path3670" />
-    <text
-       xml:space="preserve"
-       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="141"
-       y="129.36218"
-       id="text4120"><tspan
-         sodipodi:role="line"
-         id="tspan4122"
-         x="141"
-         y="129.36218"
-         style="font-size:11px">EconomicControlEvent</tspan></text>
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 198,161.36218 91,0"
-       id="path4124" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="212"
-       y="157.36218"
-       id="text4310"><tspan
+       x="457"
+       y="186.36218"
+       id="text3998"><tspan
          sodipodi:role="line"
-         id="tspan4312"
-         x="212"
-         y="157.36218">Phase 2</tspan></text>
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 289,176.36218 187,0"
-       id="path4314" />
-    <text
-       xml:space="preserve"
-       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="350"
-       y="172.36218"
-       id="text4500"><tspan
-         sodipodi:role="line"
-         id="tspan4502"
-         x="350"
-         y="172.36218">usePower()</tspan></text>
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 290,190.36218 60,0 0,26 -60,0"
-       id="path4504" />
-    <text
-       xml:space="preserve"
-       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="309"
-       y="211.36218"
-       id="text4690"><tspan
-         sodipodi:role="line"
-         id="tspan4692"
-         x="309"
-         y="211.36218">shift()</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="217"
-       y="260.36218"
-       id="text4696"><tspan
-         sodipodi:role="line"
-         id="tspan4698"
-         x="217"
-         y="260.36218">Economic control sequence</tspan></text>
+         id="tspan4000"
+         x="457"
+         y="186.36218">getControlEvents()</tspan></text>
   </g>
 </svg>
