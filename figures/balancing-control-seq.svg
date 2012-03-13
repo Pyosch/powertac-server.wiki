@@ -328,8 +328,8 @@
      showgrid="false"
      inkscape:window-width="1247"
      inkscape:window-height="853"
-     inkscape:window-x="25"
-     inkscape:window-y="94"
+     inkscape:window-x="1354"
+     inkscape:window-y="29"
      inkscape:window-maximized="0" />
   <metadata
      id="metadata7">
@@ -710,13 +710,13 @@
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="564"
+       x="572"
        y="347.32922"
        id="text3998"><tspan
          sodipodi:role="line"
          id="tspan4000"
-         x="564"
-         y="347.32922">getControlEvents()</tspan></text>
+         x="572"
+         y="347.32922">getCurtailment()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
        d="m 671.5,397.25256 -113,0"

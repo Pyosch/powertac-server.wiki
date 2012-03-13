@@ -487,13 +487,13 @@
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="525"
+       x="539"
        y="288.36218"
        id="text3998"><tspan
          sodipodi:role="line"
          id="tspan4000"
-         x="525"
-         y="288.36218">getControlEvents()</tspan></text>
+         x="539"
+         y="288.36218">getCurtailment()</tspan></text>
     <rect
        style="fill:#edf2b4;fill-opacity:1;stroke:#000000;stroke-width:1.04683936;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect2816-3-1-1"
