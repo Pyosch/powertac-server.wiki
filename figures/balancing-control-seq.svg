@@ -322,7 +322,7 @@
      inkscape:pageshadow="2"
      inkscape:zoom="1"
      inkscape:cx="360.3649"
-     inkscape:cy="745.28571"
+     inkscape:cy="743.28571"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -339,7 +339,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -734,18 +734,18 @@
          y="393.25256">usePower()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-8)"
-       d="m 557,299.36218 -136,0"
+       d="m 557,299.36218 -246,0"
        id="path5066-2"
        sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="459"
+       x="347"
        y="295.36218"
        id="text5462"><tspan
          sodipodi:role="line"
          id="tspan5464"
-         x="459"
+         x="347"
          y="295.36218">tariffTx()</tspan></text>
   </g>
 </svg>
