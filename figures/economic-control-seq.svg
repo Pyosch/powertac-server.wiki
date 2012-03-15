@@ -317,6 +317,26 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3999"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-46-3"
+       style="overflow:visible">
+      <path
+         id="path3678-7-9"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
   </defs>
   <sodipodi:namedview
      id="base"
@@ -326,8 +346,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1"
-     inkscape:cx="418.20795"
-     inkscape:cy="783.28571"
+     inkscape:cx="402.20795"
+     inkscape:cy="724.28571"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -344,7 +364,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -526,13 +546,13 @@
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="206"
+       x="216"
        y="141.36218"
        id="text3966"><tspan
          sodipodi:role="line"
          id="tspan3968"
-         x="206"
-         y="141.36218">exerciseEconomicControl()</tspan></text>
+         x="216"
+         y="141.36218">postEconomicControl()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
        d="m 650.5,319.36218 -141,0"
@@ -716,5 +736,41 @@
          id="tspan3156"
          x="513"
          y="394.36218">clearCurtailment()</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter Italic"
+       x="211"
+       y="197.36218"
+       id="text2935"><tspan
+         sodipodi:role="line"
+         id="tspan2937"
+         x="211"
+         y="197.36218">current or future</tspan><tspan
+         sodipodi:role="line"
+         x="211"
+         y="211.11218"
+         id="tspan2939">timeslot</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter Italic"
+       x="368"
+       y="206.36218"
+       id="text2941"><tspan
+         sodipodi:role="line"
+         id="tspan2943"
+         x="368"
+         y="206.36218">current</tspan><tspan
+         sodipodi:role="line"
+         x="368"
+         y="220.11218"
+         id="tspan2945">timeslot</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.6;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:2.4,2.4;stroke-dashoffset:0;marker-end:url(#Arrow1Lend-46)"
+       d="m 222,182.36218 c 9,-33 9,-33 9,-33"
+       id="path2947" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.6;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:2.4,2.4;stroke-dashoffset:0;marker-end:url(#Arrow1Lend-46-3)"
+       d="m 379,193.36218 5,-16"
+       id="path4019" />
   </g>
 </svg>
