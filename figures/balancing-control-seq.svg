@@ -312,6 +312,26 @@
          style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
          transform="matrix(-0.8,0,0,-0.8,-10,0)" />
     </marker>
+    <inkscape:perspective
+       id="perspective2949"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-9-1"
+       style="overflow:visible">
+      <path
+         id="path3678-8-2"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
   </defs>
   <sodipodi:namedview
      id="base"
@@ -322,7 +342,7 @@
      inkscape:pageshadow="2"
      inkscape:zoom="1"
      inkscape:cx="360.3649"
-     inkscape:cy="743.28571"
+     inkscape:cy="741.28571"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -426,32 +446,32 @@
        sodipodi:nodetypes="cc" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 580,331.36218 91,0"
+       d="m 580,339.36218 91,0"
        id="path4124" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 672,360.36218 60,0 0,26 -60,0"
+       d="m 672,368.36218 60,0 0,26 -60,0"
        id="path4504" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="691"
-       y="381.36218"
+       y="389.36218"
        id="text4690"><tspan
          sodipodi:role="line"
          id="tspan4692"
          x="691"
-         y="381.36218">shift()</tspan></text>
+         y="389.36218">shift()</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="275"
-       y="386.36218"
+       y="394.36218"
        id="text4696"><tspan
          sodipodi:role="line"
          id="tspan4698"
          x="275"
-         y="386.36218">Balancing control sequence</tspan></text>
+         y="394.36218">Balancing control sequence</tspan></text>
     <rect
        style="fill:#edf2b4;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect2816-3-4"
@@ -488,7 +508,7 @@
          y="113.36218">BalancingOrder</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 191,164.36218 60,0 0,26 -60,0"
+       d="m 191,172.36218 60,0 0,26 -60,0"
        id="path4504-9" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-9)"
@@ -498,23 +518,23 @@
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="301"
+       x="287"
        y="148.36218"
        id="text5010"><tspan
          sodipodi:role="line"
          id="tspan5012"
-         x="301"
-         y="148.36218">getCurrentUsage()</tspan></text>
+         x="287"
+         y="148.36218">getCurtailableUsage()</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="196"
-       y="185.36218"
+       y="193.36218"
        id="text5014"><tspan
          sodipodi:role="line"
          id="tspan5016"
          x="196"
-         y="185.36218">balance()</tspan></text>
+         y="193.36218">balance()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
        d="m 96.5,139.29089 91,0"
@@ -533,98 +553,98 @@
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="599"
-       y="326.36218"
+       y="334.36218"
        id="text5056"><tspan
          sodipodi:role="line"
          id="tspan5058"
          x="599"
-         y="326.36218">Phase 2</tspan></text>
+         y="334.36218">Phase 2</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-8)"
-       d="m 421,267.36218 -358,0"
+       d="m 421,275.36218 -358,0"
        id="path5066"
        sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="81"
-       y="262.36218"
+       y="270.36218"
        id="text5256"><tspan
          sodipodi:role="line"
          id="tspan5258"
          x="81"
-         y="262.36218">BalancingControlEvent</tspan></text>
+         y="270.36218">BalancingControlEvent</tspan></text>
     <path
        style="fill:none;stroke:#2123ff;stroke-width:0.60000002;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:1.2, 2.4;stroke-dashoffset:0"
-       d="m 33,311.36218 660,0"
+       d="m 33,319.36218 660,0"
        id="path5475"
        sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="-364.31677"
+       x="-372.31677"
        y="41.15625"
        id="text5477"
        transform="matrix(0,-1,1,0,0,0)"><tspan
          sodipodi:role="line"
          id="tspan5479"
-         x="-364.31677"
+         x="-372.31677"
          y="41.15625">slot <tspan
    style="font-style:italic;-inkscape-font-specification:Bitstream Charter Italic"
    id="tspan5481">n</tspan>+1</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="-302.43884"
+       x="-310.43884"
        y="41.12207"
        id="text5477-7"
        transform="matrix(0,-1,1,0,0,0)"><tspan
          sodipodi:role="line"
          id="tspan5479-7"
-         x="-302.43884"
+         x="-310.43884"
          y="41.12207">slot <tspan
    style="font-style:italic;-inkscape-font-specification:Bitstream Charter Italic"
    id="tspan5481-8">n</tspan></tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.60000002;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Lend-8)"
-       d="m 48,275.36218 0,34"
+       d="m 48,283.36218 0,34"
        id="path5513"
        sodipodi:nodetypes="cc" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.60000002;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Lend-8)"
-       d="m 47,335.36218 0,34"
+       d="m 47,343.36218 0,34"
        id="path5513-6"
        sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="261"
-       y="232.36218"
+       y="240.36218"
        id="text4977"><tspan
          sodipodi:role="line"
          id="tspan4979"
          x="261"
-         y="232.36218">exerciseBalancingControl()</tspan></text>
+         y="240.36218">exerciseBalancingControl()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-8-5)"
-       d="m 421,255.36218 137,0"
+       d="m 421,263.36218 137,0"
        id="path4981"
        sodipodi:nodetypes="cc" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-8-5)"
-       d="m 190.5,237.36218 231,0"
+       d="m 190.5,245.36218 231,0"
        id="path4981-4"
        sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="430"
-       y="250.36218"
+       x="426"
+       y="258.36218"
        id="text5203"><tspan
          sodipodi:role="line"
          id="tspan5205"
-         x="430"
-         y="250.36218">postControlEvent()</tspan></text>
+         x="426"
+         y="258.36218">postBalancingControl()</tspan></text>
     <rect
        style="fill:#edf2b4;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect2816-3-3"
@@ -651,18 +671,18 @@
        sodipodi:nodetypes="cc" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-8-5-2)"
-       d="m 189,213.36218 118,0"
+       d="m 189,221.36218 118,0"
        id="path5279" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="213"
-       y="210.36218"
+       y="218.36218"
        id="text5473"><tspan
          sodipodi:role="line"
          id="tspan5475"
          x="213"
-         y="210.36218">balancingTx()</tspan></text>
+         y="218.36218">balancingTx()</tspan></text>
     <rect
        style="fill:#edf2b4;fill-opacity:1;stroke:#000000;stroke-width:1.04683936;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect2816-3-1-1"
@@ -690,62 +710,77 @@
          style="font-size:12px">CapacityControl</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 558,263.36218 60,0 0,26 -60,0"
+       d="m 558,271.36218 60,0 0,26 -60,0"
        id="path4504-3" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="569"
-       y="283.36218"
+       y="291.36218"
        id="text5188"><tspan
          sodipodi:role="line"
          id="tspan5190"
          x="569"
-         y="283.36218">curtail()</tspan></text>
+         y="291.36218">curtail()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 669.5,352.32922 -111,0"
+       d="m 669.5,360.32922 -111,0"
        id="path4314-5"
        sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="572"
-       y="347.32922"
+       y="355.32922"
        id="text3998"><tspan
          sodipodi:role="line"
          id="tspan4000"
          x="572"
-         y="347.32922">getCurtailment()</tspan></text>
+         y="355.32922">getCurtailment()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 671.5,397.25256 -113,0"
+       d="m 671.5,405.25256 -113,0"
        id="path4314-2"
        sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="581.5"
-       y="393.25256"
+       y="401.25256"
        id="text4500-6"><tspan
          sodipodi:role="line"
          id="tspan4502-3"
          x="581.5"
-         y="393.25256">usePower()</tspan></text>
+         y="401.25256">usePower()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-8)"
-       d="m 557,299.36218 -246,0"
+       d="m 557,307.36218 -246,0"
        id="path5066-2"
        sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="347"
-       y="295.36218"
+       y="303.36218"
        id="text5462"><tspan
          sodipodi:role="line"
          id="tspan5464"
          x="347"
-         y="295.36218">tariffTx()</tspan></text>
+         y="303.36218">tariffTx()</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-9)"
+       d="m 421,159.72763 c 7,2 136,0 136,0"
+       id="path4822-2"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="427"
+       y="156.72763"
+       id="text5010-7"><tspan
+         sodipodi:role="line"
+         id="tspan5012-0"
+         x="427"
+         y="156.72763">getPriorCurtailment()</tspan></text>
   </g>
 </svg>
