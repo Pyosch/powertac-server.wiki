@@ -31,13 +31,12 @@ You are not limited to only those. In fact, you can install any plugin that you 
 
 # Setting a Jenkins Slave:
    To set up a new Jenkins' slave (you need to log in if Jenkins requires a user/password):
-   1. In the main Jenkins tab go to "Manage Jenkins" (on the left) -> Manage Nodes -> New Node.
-   2. Give the slave a name and select the option "Dumb Slave".
-   3. Fill out the form. Some places need to be correct configured. For "# of executors" give the value 1, "launch method" 
-      you should give the url of the machine in which that slave will execute in. In other to configure, give it the private
-      key file instead of your username / password for secure sake. In "Availability" let as it is: "Keep this slave offline 
-      as much as possible"
-   4. You are done, and you have a slave ready to run competitions. 
+1. In the main Jenkins tab go to "Manage Jenkins" (on the left) -> Manage Nodes -> New Node.
+1. Give the slave a name and select the option "Dumb Slave".
+1. Fill out the form. Some places need to be correct configured. For "# of executors" give the value 1, "launch method" 
+1. you should give the url of the machine in which that slave will execute in. In other to configure, give it the private
+1. key file instead of your username / password for secure sake. In "Availability" let as it is: "Keep this slave offline as much as possible"
+1. You are done, and you have a slave ready to run competitions. 
 # Creating a local repo:
 
 # Deploying it to a slave:
