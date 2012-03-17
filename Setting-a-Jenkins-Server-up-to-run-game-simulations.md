@@ -46,13 +46,12 @@ mvn -Dmaven.repo.local=LOCATION_OF_YOUR_LOCAL_REPO exec:exec -Dexec.args="--boot
 If you want maven to use the default .m2 repo, so you don't need to specify the -Dmaven.repo.local option.
 In my test machine, I did as following:
 <br/>
-<p># loads the bash terminal</p>
-<br/> 
-<code> ./soft/rko-modules/tcl/init/bash </code>
-# loads maven into that session
-<code> module load java/maven/3.0.3 </code> 
-#executes the terminal
-<code> mvn -Dmaven.repo.local=/project/csbio/ribeiro/mvnrepo exec:exec -Dexec.args="--boot bootstrap-data" </code>
+<p>#loads the bash terminal</p>
+<p><code> ./soft/rko-modules/tcl/init/bash </code></p>
+<p>#loads maven into that session</p>
+<p><code> module load java/maven/3.0.3 </code></p> 
+<p>#executes the terminal</p>
+<p><code> mvn -Dmaven.repo.local=/project/csbio/ribeiro/mvnrepo exec:exec -Dexec.args="--boot bootstrap-data" </code></p>
 # Executing a game simulation:
 
 # Analysing the data:
