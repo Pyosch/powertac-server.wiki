@@ -45,7 +45,9 @@ If you have all configured, you just need the following command in "Execute shel
 mvn -Dmaven.repo.local=LOCATION_OF_YOUR_LOCAL_REPO exec:exec -Dexec.args="--boot bootstrap-data"
 If you want maven to use the default .m2 repo, so you don't need to specify the -Dmaven.repo.local option.
 In my test machine, I did as following:
-# loads the bash terminal 
+<br/>
+<p># loads the bash terminal</p>
+<br/> 
 <code> ./soft/rko-modules/tcl/init/bash </code>
 # loads maven into that session
 <code> module load java/maven/3.0.3 </code> 
