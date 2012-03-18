@@ -53,6 +53,6 @@ In my test machine, I did as following:
 <p>#executes the terminal</p>
 <p><code> mvn -Dmaven.repo.local=/project/csbio/ribeiro/mvnrepo exec:exec -Dexec.args="--boot bootstrap-data" </code></p>
 <h1>Executing a game simulation:</h1>
-<p><h2> It was described in the previous topic. The mvn command should do it. Expect the simulation to take about 8 minutes, but it may be performed faster if it is not the first time you execute a simulation. If it is, maven will download all the modules, and it should take some time.</h2></p>
+<p> It was described in the previous topic. The mvn command should do it. Expect the simulation to take about 8 minutes, but it may be performed faster if it is not the first time you execute a simulation. If it is, maven will download all the modules, and it should take some time.</p>
 # Analysing the data:
 After the mvn exec has been executed, the last step is to move the competition's result files back to where the job was deployed. The script [postcomp.sh](https://github.com/downloads/powertac/powertac-server/postcomp.sh) will do it for you. It will search, tar and scp the log files back to the original machine which deployed the job.
