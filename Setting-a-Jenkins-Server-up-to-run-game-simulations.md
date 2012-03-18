@@ -36,7 +36,7 @@ You are not limited to only those. In fact, you can install any plugin that you 
 * Fill out the form. Some places need to be correct configured. For "# of executors" give the value 1, "launch method" you should give the url of the machine in which that slave will execute in. In other to configure, give it the private key file instead of your username / password for secure sake. In "Availability" let as it is: "Keep this slave offline as much as possible"\n
 * You are done, and you have a slave ready to run competitions.\n 
 # Creating a local repo:
-
+   I advise you to create a local repo, different than .m2 default repo that maven uses. It will simplify things latter, and make your simulations much more stable. Somewhere in your machine, create a directory that will be used by maven as the local repo for each competition. This location will be referenced to maven during the mvn exec phase, described in the next topic.
 # Deploying it to a slave:
 ### To deploy the competition to a slave, in the slave go to "Configure".
 * In "Restrict where this project can be run" give the label the same name as the slave, so it will run only on that particular machine.
