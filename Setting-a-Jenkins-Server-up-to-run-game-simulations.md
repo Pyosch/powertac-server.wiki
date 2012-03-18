@@ -55,4 +55,4 @@ In my test machine, I did as following:
 <h1>Executing a game simulation:</h1>
 
 # Analysing the data:
-After the mvn exec has been executed, the last step is to move the competition's result files back to where the job was deployed. The script [postcomp.sh](www.google.com) will do it for you. It will search, tar and scp the log files back to the original machine which deployed the job.
+After the mvn exec has been executed, the last step is to move the competition's result files back to where the job was deployed. The script [postcomp.sh](https://github.com/downloads/powertac/powertac-server/postcomp.sh) will do it for you. It will search, tar and scp the log files back to the original machine which deployed the job.
