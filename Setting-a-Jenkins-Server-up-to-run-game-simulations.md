@@ -33,9 +33,10 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
    I advice you to create a maven repository for each machine where the slave will run a job. The reason why is because each job may have a different configuration, so there may have different results. By doing so, you keep things separated and organized.
 # Deploying it to a slave:
 ### To deploy the competition to a slave, in the slave go to "Configure".
-* In "Restrict where this project can be run" give the label the same name as the slave, so it will run only on that particular machine.
-* Jenkins runs in bash, so make sure you have your bash terminal and maven setup before deploying a job on a slave machine.
-If you have all configured, you just need the following command in "Execute shell":
+<ul>
+<li> Make sure you have bash, java and maven set up in your PATH. The example I provided below just describe that process, in which I am loading bash and maven from my environment's configuration.
+<li> In "Restrict where this project can be run" give the label the same name as the slave, so it will run only on that particular machine. </li>
+<li> In "Execute shell": </li>
  <p><code> mvn -Dmaven.repo.local=LOCATION_OF_YOUR_LOCAL_REPO exec:exec -Dexec.args="--boot bootstrap-data" </code></p>
 If you want maven to use the default .m2 repo, so you don't need to specify the -Dmaven.repo.local option.
 In my test machine, I did as following:
