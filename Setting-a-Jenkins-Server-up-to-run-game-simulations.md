@@ -9,8 +9,6 @@ I wrote a python script called installJenkins.py (download it here: [installJenk
 To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/)
 # Installing all the plugins necessary to run a game simulation:
 <ul>
- <li> Maven Integration Plugin </li>
- <li> Jenkins M2 extra Steps Plugin </li>
  <li> Jenkins Parameterized Trigger Plugin </li>
  <li> Jenkins Slave SetupPlugin </li>
  <li> Jenkins ssh plugin </li>
