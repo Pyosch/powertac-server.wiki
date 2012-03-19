@@ -10,14 +10,16 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
 
 # Installing all the plugins necessary to run a game simulation:
 ## Necessary:
- Maven Integration Plugin
- Jenkins M2 extra Steps Plugin
- Jenkins Parameterized Trigger Plugin
- Jenkins Slave SetupPlugin
- Jenkins ssh plugin
- Jenkins Terminal Plugin
- Copy to Slave Plugin
- Extended Choice Parameter Plugin
+<ul>
+ <li> Maven Integration Plugin </li>
+ <li> Jenkins M2 extra Steps Plugin </li>
+ <li> Jenkins Parameterized Trigger Plugin </li>
+ <li> Jenkins Slave SetupPlugin </li>
+ <li> Jenkins ssh plugin </li>
+ <li> Jenkins Terminal Plugin </li>
+ <li> Copy to Slave Plugin </li>
+ <li> Extended Choice Parameter Plugin </li>
+</ul>
 
 ## Optional:
  GitHub Plugin
