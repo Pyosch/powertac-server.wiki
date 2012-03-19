@@ -17,6 +17,9 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
  <li> Extended Choice Parameter Plugin </li>
 </ul>
 
+# Why do I need a Jenkins' Slave?
+   The reason of using Jenkins' slave is there is not the need of having a Jenkins master server (a Jenkins installation) for every machine we want to deploy a competition. A Jenkins' slave can be thought as a "thread", which takes its own configuration, and can be deployed to a machine in other to perform a job. Using slaves allow the remote deployment of jobs, which can be performed in a different machine other than the "main" one where the central Jenkins server is installed. Another advantage of slaves is its setup simplicity, and it also can stay "online", waiting for another job to be deployed. Finally, there is not the need to create a different job for each slave: The slave can be reconfigured, and redeployed to the target machine. 
+  For example, in your group's simulation, we have a central Jenkins server that has multiple jobs. Each job has a competition configuration, so it allows us to run multiple competitions at the same time. Each job is assigned to a machine, and that job is deployed through a slave. 
 # Setting a Jenkins Slave:
    To set up a new Jenkins' slave (you need to log in if your Jenkins install requires a user/password):
   <ul>
@@ -26,7 +29,7 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
      <li> You are done, and you have a slave ready to run competitions. </li>
    </ul>
 # Creating a local repo:
-   I advise you to create a local repo, different than .m2 default repo that maven uses. It will simplify a lot of things latter, and make your simulations much more stable. Somewhere in your machine, create a directory that will be used by maven as the local repo for each competition. This location will be referenced to maven during the mvn exec phase, described in the next topic.
+   I advise you to create a local repo, different than ~/.m2 default repo that maven uses. It will simplify a lot of things latter, and make your simulations much more stable. Somewhere in your machine, create a directory that will be used by maven as the local repo for each competition. This location will be referenced to maven during the mvn exec phase, described in the next topic.
 # Deploying it to a slave:
 ### To deploy the competition to a slave, in the slave go to "Configure".
 * In "Restrict where this project can be run" give the label the same name as the slave, so it will run only on that particular machine.
