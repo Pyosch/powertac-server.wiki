@@ -20,17 +20,11 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
  <li> Extended Choice Parameter Plugin </li>
 </ul>
 
-## Optional:
- GitHub Plugin
- Jenkins Maven Repository Server
- Git Plugin
-
-You are not limited to only those. In fact, you can install any plugin that you want, and you are welcome to create your own or suggest other plugins that may enhance our job.
-
 # Setting a Jenkins Slave:
    To set up a new Jenkins' slave (you need to log in if Jenkins requires a user/password):
-* In the main Jenkins tab go to "Manage Jenkins" (on the left) -> Manage Nodes -> New Node.\n
-* Give the slave a name and select the option "Dumb Slave".\n
+  <ul>
+     <li> In the main Jenkins tab go to "Manage Jenkins" (on the left) -> Manage Nodes -> New Node. </li>
+     <li> Give the slave a name and select the option "Dumb Slave". </li>
 * Fill out the form. Some places need to be correct configured. For "# of executors" give the value 1, "launch method" you should give the url of the machine in which that slave will execute in. In other to configure, give it the private key file instead of your username / password for secure sake. In "Availability" let as it is: "Keep this slave offline as much as possible"\n
 * You are done, and you have a slave ready to run competitions.\n 
 # Creating a local repo:
