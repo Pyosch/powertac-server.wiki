@@ -30,6 +30,7 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
    </ul>
 # Creating a local repo:
    I advise you to create a local repo, different than ~/.m2 default repo that maven uses. It will simplify a lot of things latter, and make your simulations much more stable. Somewhere in your machine, create a directory that will be used by maven as the local repo for each competition. This location will be referenced to maven during the mvn exec phase, described in the next topic.
+   I advice you to create a maven repository for each machine where the slave will run a job. The reason why is because each job may have a different configuration, so there may have different results. By doing so, you keep things separated and organized.
 # Deploying it to a slave:
 ### To deploy the competition to a slave, in the slave go to "Configure".
 * In "Restrict where this project can be run" give the label the same name as the slave, so it will run only on that particular machine.
