@@ -20,7 +20,7 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
 </ul>
 
 # Setting a Jenkins Slave:
-   To set up a new Jenkins' slave (you need to log in if Jenkins requires a user/password):
+   To set up a new Jenkins' slave (you need to log in if your Jenkins install requires a user/password):
   <ul>
      <li> In the main Jenkins tab go to "Manage Jenkins" (on the left) -> Manage Nodes -> New Node. </li>
      <li> Give the slave a name and select the option "Dumb Slave". </li>
