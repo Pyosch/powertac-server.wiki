@@ -35,7 +35,7 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
 * In "Restrict where this project can be run" give the label the same name as the slave, so it will run only on that particular machine.
 * Jenkins runs in bash, so make sure you have your bash terminal and maven setup before deploying a job on a slave machine.
 If you have all configured, you just need the following command in "Execute shell":
-mvn -Dmaven.repo.local=LOCATION_OF_YOUR_LOCAL_REPO exec:exec -Dexec.args="--boot bootstrap-data"
+ <p><code> mvn -Dmaven.repo.local=LOCATION_OF_YOUR_LOCAL_REPO exec:exec -Dexec.args="--boot bootstrap-data" </code></p>
 If you want maven to use the default .m2 repo, so you don't need to specify the -Dmaven.repo.local option.
 In my test machine, I did as following:
 <br/>
