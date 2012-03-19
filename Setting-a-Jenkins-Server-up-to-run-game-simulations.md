@@ -10,16 +10,13 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
 
 # Installing all the plugins necessary to run a game simulation:
 ## Necessary:
- Javadoc
  Maven Integration Plugin
- ant
  Jenkins M2 extra Steps Plugin
  Jenkins Parameterized Trigger Plugin
  Jenkins Slave SetupPlugin
  Jenkins ssh plugin
  Jenkins Terminal Plugin
  Copy to Slave Plugin
- Jenkins Cleanup workspace Plugin
  Extended Choice Parameter Plugin
 
 ## Optional:
@@ -52,7 +49,8 @@ In my test machine, I did as following:
 <p><code> module load java/maven/3.0.3 </code></p> 
 <p>#executes the terminal</p>
 <p><code> mvn -Dmaven.repo.local=/project/csbio/ribeiro/mvnrepo exec:exec -Dexec.args="--boot bootstrap-data" </code></p>
-# Executing a game simulation:
+
+<h1>Executing a game simulation:</h1>
 It was described in the previous topic. The mvn command should do it. Expect the simulation to take about 8 minutes, but it may be performed faster if it is not the first time you execute a simulation. If it is, maven will download all the modules, and it should take some time.
-# Analysing the data
+<h1> Analysing the data </h1>
 After the mvn exec has been executed, the last step is to move the competition's result files back to where the job was deployed. The script [postcomp.sh](https://github.com/downloads/powertac/powertac-server/postcomp.sh) will do it for you. It will search, tar and scp the log files back to the original machine which deployed the job.
