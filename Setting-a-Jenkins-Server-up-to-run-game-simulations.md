@@ -42,7 +42,7 @@ In my test machine, I did as following:
 <p><code> ./soft/rko-modules/tcl/init/bash </code></p>
 <p>#loads maven into that session</p>
 <p><code> module load java/maven/3.0.3 </code></p> 
-<p>#executes the terminal</p>
+<p>#executes the competition using maven</p>
 <p><code> mvn -Dmaven.repo.local=/project/csbio/ribeiro/mvnrepo exec:exec -Dexec.args="--boot bootstrap-data" </code></p>
 
 <h1>Executing a game simulation:</h1>
