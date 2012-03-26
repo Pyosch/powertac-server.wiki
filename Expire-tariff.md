@@ -1,14 +1,14 @@
 [_up_](Scenarios)<br/>
 When a Broker offers a Tariff (by sending a TariffSpecification), it may specify an expiration date. This is the date beyond which no further subscriptions are allowed. Customers are not automatically unsubscribed, however. They may retain their subscriptions as long as they like, unless the Broker wishes to completely withdraw (or "revoke") the Tariff. 
 
-A Broker may change the expiration date on an existing Tariff by sending a TariffExpireCmd. It may revoke a Tariff by sending a TariffRevokeCmd.
+A Broker may change the expiration date on an existing Tariff by sending a `TariffExpire` message. It may revoke a Tariff by sending a `TariffRevoke` message.
 
 ## Changing expiration date
 The expiration date on a Tariff may be changed to any date that is not in the past. This has the effect of preventing further subscriptions on or beyond that date, except that it will not prevent new subscriptions during the timeslot when the message arrives at the server.
 
 The new expiration date may be sooner or later than the current expiration date for the Tariff. It may even be used to re-activate an existing, expired Tariff.
 
-When the TariffExpireCmd arrives at the server, it is routed to the Accounting Service, which 
+When the `TariffExpire` message arrives at the server, it is routed to the Tariff Market Service, which 
 
 * looks up the Tariff specified in the command
 * validates the command by ensuring that the Tariff exists and belongs to the Broker who sent the message, and
@@ -19,7 +19,11 @@ Once a Tariff's expiration date has arrived, it will fail to process further sub
 ## Revoking a Tariff
 If a Tariff is revoked, then all existing subscriptions will be switched to different Tariffs at the end of the current timeslot, after all billing activity has completed. The rules are:
 
-* If the revoked Tariff is superseded by some other Tariff (from the same Broker), then the customer's subscription is switched to the superseding Tariff, with a contract-expiration date on the current day (so the customer may drop the subscription without penalty).
-* If the revoked Tariff is not superseded, then the customer's subscription is switched to the original default Tariff from the default Broker.
+* If the revoked Tariff has already been superseded by some other Tariff (from the same Broker), then the customer's subscription is switched to the superseding Tariff, with a contract-expiration date on the current day (so the customer may drop the subscription without penalty).
+* If the revoked Tariff has not been superseded, then the customer's subscription is switched to the original default Tariff from the default Broker.
 
-Note that we must ensure that the revoke operation does not occur while Customers are evaluating Tariffs. This could be accomplished by having the AccountingService process the revoke commands after all Customers have finished their daily activities.
+The sequence of steps involved in revoking a tariff is shown below, starting when the customer is activated during Phase 2 of the server's processing cycle. Before the customer runs its model to consume and produce power, and before it takes any action to update its subscriptions, it must find out whether any of its subscribed tariffs have been revoked by calling `getRevokedSubscriptionList` on the Tariff Subscription Repo. This will first ask the Tariff Market Service to process its list of pending revocations and then return a list of its subscriptions to revoked tariffs. The customer must then call `handleRevokedTariff()` on each revoked subscription, which will return a new `TariffSubscription` instance to replace each of the revoked subscriptions. The old subscription will remain in the repository briefly, with a customer count of 0. Customers must check the customer count on the subscription before attempting to produce or consume power through the subscription.
+
+![Revoke tariff operation](figures/revoke-tariff-seq.png)
+
+When the Tariff Market Service is activated (in phase 3), it will process the pending tariff revocations, issue the appropriate transactions to charge brokers the revocation fees, and remove the tariff and all its subscriptions from the tariff repo and the tariff subscription repo respectively.
