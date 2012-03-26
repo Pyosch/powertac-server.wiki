@@ -24,6 +24,6 @@ If a Tariff is revoked, then all existing subscriptions will be switched to diff
 
 The sequence of steps involved in revoking a tariff is shown below, starting when the customer is activated during Phase 2 of the server's processing cycle. Before the customer runs its model to consume and produce power, and before it takes any action to update its subscriptions, it must find out whether any of its subscribed tariffs have been revoked by calling `getRevokedSubscriptionList` on the Tariff Subscription Repo. This will first ask the Tariff Market Service to process its list of pending revocations and then return a list of its subscriptions to revoked tariffs. The customer must then call `handleRevokedTariff()` on each revoked subscription, which will return a new `TariffSubscription` instance to replace each of the revoked subscriptions. The old subscription will remain in the repository briefly, with a customer count of 0. Customers must check the customer count on the subscription before attempting to produce or consume power through the subscription.
 
-[[figures/revoke-tariff-seq.png|alt="revoke tariff operation"|align="center"]]
+![Revoke tariff operation](figures/revoke-tariff-seq.png)
 
 When the Tariff Market Service is activated (in phase 3), it will process the pending tariff revocations, issue the appropriate transactions to charge brokers the revocation fees, and remove the tariff and all its subscriptions from the tariff repo and the tariff subscription repo respectively.
