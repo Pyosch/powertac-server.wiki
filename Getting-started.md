@@ -74,7 +74,7 @@ Some folks have had trouble figuring this out. Here is the step-by-step:
 * In the dialog, choose Aspect/Java application in the left-hand panel, then poke "new".
 * Give the run configuration a name, like "server bootstrap".
 * The project is server-main, the main class is org.powertac.server.PowerTacServer.
-* Under the arguments tab, you need to specify the program arguments. For a bootstrap session, it would be `--boot bootstrap.xml` to write a bootstrap data file called "bootstrap.xml". For a sim session, the arguments are something like `--sim --boot-data=file:bootstrap.xml --brokers=Sample1,Sample2 --config=file:cfg.props` to load the bootstrap data file bootstrap.xml, override some system config properties from the file cfg.props, and wait for brokers Sample1 and Sample2 to log in.
+* Under the arguments tab, you need to specify the program arguments. For a bootstrap session, it would be `--boot bootstrap.xml` to write a bootstrap data file called "bootstrap.xml". For a sim session, the arguments are something like `--sim --boot-data=file:bootstrap.xml --brokers=Sample1,Sample2 --config=file:cfg.props` to load the bootstrap data file bootstrap.xml, override some system config properties from the file cfg.props (this is optional), and wait for brokers Sample1 and Sample2 to log in.
 * Finally, under the Common tab, you can choose to have the new run configuration show up in the debug and run menus. It should also allocate a console and run in the background, but those should be the default settings. 
 
 ## Running the server outside of STS
