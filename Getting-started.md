@@ -47,6 +47,7 @@ Other modules are automatically pulled down by the script. These are the (read-o
 * factored-customer: `git clone git://github.com/powertac/factored-customer.git`
 * genco: `git://github.com/powertac/genco.git`
 * household-customer: `git://github.com/powertac/household-customer.git`
+* officecomplex-customer: `git://github.com/powertac/officecomplex-customer.git`
 * server-main: `git clone git://github.com/powertac/server-main.git`
 
 ### If your git will not do a recursive clone
