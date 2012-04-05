@@ -1,4 +1,4 @@
-# Getting started with the Java/Spring server
+# Getting started with the Power TAC simulation server
 
 The instructions on this page are for those who wish to operate the Power TAC server in a source environment, either because you wish to modify or add on to the server, or you intend to develop a broker in the server environment (more on that soon), or you simply want to have access to the source. Keep in mind, though, that the source is [linked into the online documentation](http://tac04.cs.umn.edu:8080/job/powertac-server/ws/target/site/api/html/index.html). This may be more convenient than viewing it in Eclipse.
 
