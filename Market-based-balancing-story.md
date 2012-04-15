@@ -13,3 +13,5 @@ Equation 16 is solved through a VCG clearing mechanism. Given a set of balancing
 * Discards the ones that cannot contribute to the solution; if overall balance is negative, then only consumption curtailment is used, and if overall balance is positive, then only production curtailment is used.
 * Includes a "dummy" order with essentially infinite capacity that represents procurement or sale of power in the regulating market.
 * Sorts the remaining orders by price, with the lowest first. Figure 1 shows this situation graphically:
+
+[[figures/balancing-mkt.png|alt=balancing market|align=center|width=800]]
