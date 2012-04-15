@@ -4,9 +4,22 @@ This is a place for team members to identify themselves and describe what they a
 
 Each entry should give name, location, role, and tasks they have committed to. Please sort by last name.
 
+### Mehdi Benyebka
+* Location: Minneapolis
+* Roles: MSSE Alum
+* Participating: Spring 2012 -
+* Responsibilities: Admin web-app for research deployment
+
+### Jurica Babic
+* Location: Zagreb, Croatia (University of Zagreb)
+* Roles: Student under Vedran Podobnik
+* Participating: Fall 2011 - 
+* Responsibilities: Visualizer development
+
 ### Antonios Chrysopoulos
 * Location: Thessaloniki, Greece at Aristotle University of Thessaloniki (AUTH)
 * Roles: PhD Candidate in Electrical & Computer Engineering Faculty of Aristotle University of Thessaloniki (AUTH).Part of the implementation team.
+* Participating: Fall 2010 -
 * Responsibilities:
   * Implementation of the household simulation agents.
   * Implementation of the consumers simulation agents.
@@ -14,14 +27,94 @@ Each entry should give name, location, role, and tasks they have committed to. P
 ### John Collins
 * Location: Minneapolis, USA (Minnesota)
 * Roles: Co-founder of the project, with Carsten Block and Wolf Ketter.
+* Participating: from the beginning
 * Responsibilities:
   * Overall architecture (with help from many others)
   * Project management (with Wolf)
   * Leader of the Minnesota Power TAC group
 
+### Josh Edeen
+* Location: Minneapolis, USA (Minnesota)
+* Roles: UofM undergrad student, working with Erik Onarheim
+* Participating: Fall 2010 -
+* Responsibilities:
+   * Weather model
+   * Tournament manager
+
+### Ryan Finneman
+* Location: Minneapolis, USA (Minnesota)
+* Roles: UofM grad student working on Power TAC
+* Participating: Fall 2010 -
+* Responsibilities: Physical Environment Model
+
+### Wolf Ketter
+* Location: Rotterdam, Netherlands (RSM/Erasmus)
+* Roles: Associate Professor, RSM
+* Responsibilities: Project leadership, funding, publicity
+
+### Nguyen Nguyen
+* Location: Minneapolis
+* Roles: MSSE Alum
+* Participating: Spring 2011 -
+* Responsibilities: JMS communication, serialization, logfile management
+
+### Erik Onarheim
+* Location: Minneapolis, USA (Minnesota)
+* Roles: UofM student working on Power TAC.
+* Participating: Fall 2010 - 
+* Responsibilities:
+   * Weather Model
+   * Tournament Manager
+
+### Vedran Podobnik
+* Location: Zagreb, Croatia (University of Zagreb)
+* Roles: Assistant professor at Department of Telecommunications, working on multi-agent systems, electronic markets and social networks.
+* Participating: Fall 2009 - 
+* Responsibilities: Visualizer design and implementation
+
+### Kailash Ramanathan
+* Location: University of Minnesota
+* Roles: Masters student
+* Participating: Spring 2012 -
+* Responsibilities: Tournament scheduling
+
+### Prashant Reddy
+* Location: Pittsburgh, USA (Carnegie Mellon)
+* Roles: PhD student in the Machine Learning department working with Manuela Veloso
+* Participating: Fall 2010 -
+* Responsibilities
+  * Factored customer model
+  * Tariff and customer preference modelling
+  * Heuristics for matching tariff customers and brokers
+
+### Andreas Symeonidis
+* Location: Thessaloniki, Greece at Aristotle University of Thessaloniki (AUTH)
+* Roles: Lecturer in Electrical & Computer Engineering Faculty of Aristotle University of Thessaloniki (AUTH). Part of the implementation team.
+* Participating: Fall 2010 - 
+* Responsibilities:
+  * Implementation of the household simulation agents.
+  * Implementation of the consumers simulation agents.
+
+# Alumni
+
+### Carsten Block
+* Location: Freiburg, Germany
+* Roles: Co-founder of the project, with John Collins and Wolf Ketter.
+* Participating: Spring 2009 - Spring 2011
+* Responsibilities:
+   * Initial design and development of the Grails prototype server
+
+### Zoheb Borbora
+* Location: Minneapolis, USA (Minnesota)
+* Roles: PhD Candidate in Dept. of Computer Science and Engineering, University of Minnesota.
+* Participating: Fall 2011
+* Responsibilities:
+  * Evaluation and implementation of trust and reputation metrics in the PowerTAC system
+
 ### Joseph D'Costa
 * Location: Minneapolis, USA (Minnesota)
 * Roles:
+* Participating: Fall 2010 - Summer 2011
 * Responsibilities:
   * ISO in relation to Broker-Wholesale Market operation and procedural modeling (will expand on responsibilities as they become evident in the weekly meetings.
   * Testing (particularly, the feature set directed to facilitate the participation of non-programmer, domain experts in the competition)
@@ -30,109 +123,38 @@ Each entry should give name, location, role, and tasks they have committed to. P
 ###Travis Daudelin
 * Location: Minneapolis, Minnesota (University of Minnesota)
 * Roles: Undergraduate working on Power TAC
+* Participating: Spring - Fall 2011
 * Responsibilities:
-  * TBD
+  * DU implementation, Scenario 1
 
 ### David Dauer
 * Location: Karlsruhe, Germany (KIT)
 * Roles: Grad Student
+* Participating: Fall 2009 - Spring 2011
 * Responsibilities:
-  * Overall and server architecture and development
+  * Overall and server architecture (Grails version) and development
   * Demo broker agent
-  * Customer models
-
-### Dominik Ebeling
-* Location: Karlsruhe, Germany (KIT)
-* Roles: Student (graduate level), working on Diploma Thesis
-* Responsibilities: Modeling Preferences of V2G customers
-
-### Josh Edeen
-* Location: Minneapolis, USA (Minnesota)
-* Roles: UofM student working on Power TAC
-* Responsibilities: Physical Environment Model
-
-### Ryan Finneman
-* Location: Minneapolis, USA (Minnesota)
-* Roles: UofM student working on Power TAC
-* Responsibilities: Physical Environment Model
 
 ### Christoph Flath
 * Location: Karlsruhe, Germany (KIT, FZI)
 * Roles: PhD student
+* Participating: Fall 2010 - Spring 2011
 * Responsibilities:
-  * Overall architecture (with help from many others)
-  * Technical architecture and lead development of Power TAC Server 
+  * Overall architecture (Grails version, with help from many others)
+  * Technical architecture and lead development of Grails-based prototype server 
   * Project management (with Carsten, John, and Wolf)
   * Leader of the Karlsruhe Power TAC group
-
-### Benjamin Kett
-* Location: Minneapolis, USA (Minnesota)
-* Roles:  Undergraduate working on Power TAC
-* Responsibilities:
-  * Implementation of a preference model for energy consumption behavior using real subjects.
-  * Distribution Utility (API)
-
-### Wolf Ketter
-* Location: Rotterdam, Netherlands (RSM/Erasmus)
-* Roles: 
-* Responsibilities:
 
 ### Adis Mustedanagic
 * Location: Zagreb, Croatia (University of Zagreb)
 * Roles: MSc student at Department of Telecommunications working on Power TAC.
+* Participating: Fall 2010 - Summer 2011
 * Responsibilities: Visualizer design and implementation
-
-### Erik Onarheim
-* Location: Minneapolis, USA (Minnesota)
-* Roles: UofM student working on Power TAC.
-* Responsibilities: Physical Environment Model
-
-### Vedran Podobnik
-* Location: Zagreb, Croatia (University of Zagreb)
-* Roles: Postdoc researcher at Department of Telecommunications, working on multi-agent systems, electronic markets and social networks.
-* Responsibilities: Visualizer design and implementation
-
-### Prashant Reddy
-* Location: Pittsburgh, USA (Carnegie Mellon)
-* Roles: PhD student in the Machine Learning department working with Manuela Veloso
-* Responsibilities (shared with Yixin):
-  * Market Intelligence Service implementation
-  * Tariff and customer preference modelling
-  * Heuristics for matching tariff customers and brokers
-
-### Daniel Ross
-* Location: Minneapolis, USA (Minnesota)
-* Roles: UofM student working on Directed Research with John Collins.
-* Responsibilities: Physical Environment Model
 
 ### Daniel Schnurr
 * Location: Karlsruhe, Germany (KIT)
 * Roles: Student at KIT working on the wholesale market
+* Participating: Spring 2010 - Spring 2011
 * Responsibilities:
   * Implementation a period market clearing auctioneer-plugin
   * Bachelor thesis about "Electronic Negotiation in a Multi-Agent Energy Trading Competition"
-
-### Alexander Schuller
-* Location: Karlsruhe, Germany (KIT)
-* Roles: Research Assistant Looking into the Design of an EV-Broker for TAC
-* Resposibilities: t.b.a.
-
-### Andreas Symeonidis
-* Location: Thessaloniki, Greece at Aristotle University of Thessaloniki (AUTH)
-* Roles: Lecturer in Electrical & Computer Engineering Faculty of Aristotle University of Thessaloniki (AUTH). Part of the implementation team.
-* Responsibilities:
-  * Implementation of the household simulation agents.
-  * Implementation of the consumers simulation agents.
-
-### Zoheb Borbora
-* Location: Minneapolis, USA (Minnesota)
-* Roles: PhD Candidate in Dept. of Computer Science and Engineering, University of Minnesota.
-* Responsibilities:
-  * Evaluation and implementation of trust and reputation metrics in the PowerTAC system
-
-# Alumnis
-### Carsten Block
-* Location: Freiburg, Germany
-* Roles: Co-founder of the project, with John Collins and Wolf Ketter.
-* Responsibilities:
-  * Committer
