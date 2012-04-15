@@ -14,4 +14,4 @@ Equation 16 is solved through a VCG clearing mechanism. Given a set of balancing
 * Includes a "dummy" order with essentially infinite capacity that represents procurement or sale of power in the regulating market.
 * Sorts the remaining orders by price, with the lowest first. Figure 1 shows this situation graphically:
 
-[[figures/balancing-mkt.png|width=800px]]
+[[figures/balancing-mkt.png]]
