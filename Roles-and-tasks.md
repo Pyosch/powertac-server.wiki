@@ -26,7 +26,7 @@ Each entry should give name, location, role, and tasks they have committed to. P
 
 ### John Collins
 * Location: Minneapolis, USA (Minnesota)
-* Roles: Co-founder of the project, with Carsten Block and Wolf Ketter.
+* Roles: Co-founder of the project, with Carsten Block and Wolf Ketter; Lecturer, University of Minnesota
 * Participating: from the beginning
 * Responsibilities:
   * Overall architecture (with help from many others)
@@ -49,7 +49,7 @@ Each entry should give name, location, role, and tasks they have committed to. P
 
 ### Wolf Ketter
 * Location: Rotterdam, Netherlands (RSM/Erasmus)
-* Roles: Associate Professor, RSM
+* Roles: Co-founder of the project, with Carsten Block and John Collins; Associate Professor, RSM
 * Responsibilities: Project leadership, funding, publicity
 
 ### Nguyen Nguyen
