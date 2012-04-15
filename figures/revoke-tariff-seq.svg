@@ -91,8 +91,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1"
-     inkscape:cx="371.69965"
-     inkscape:cy="500"
+     inkscape:cx="404.69965"
+     inkscape:cy="586"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -109,7 +109,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -147,7 +147,7 @@
          y="322.36218">:Customer</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0"
-       d="m 71.5,333.36218 0,249"
+       d="m 71.5,333.36218 0,293"
        id="path3594"
        sodipodi:nodetypes="cc" />
     <rect
@@ -172,7 +172,7 @@
          style="text-align:center;text-anchor:middle">tariffSubRepo</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0"
-       d="m 185.5,333.26218 0,251"
+       d="m 185.5,333.26218 0,291"
        id="path3594-8"
        sodipodi:nodetypes="cc" />
     <path
@@ -226,7 +226,7 @@
          y="323.26218">oldSubscription</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0"
-       d="m 430,334.26218 0,249"
+       d="m 430,334.26218 0,229"
        id="path3594-3"
        sodipodi:nodetypes="cc" />
     <path
@@ -265,7 +265,7 @@
          y="323.26218">:oldTariff</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0"
-       d="m 543.5,334.26218 0,249"
+       d="m 543.5,334.26218 0,229"
        id="path3594-7"
        sodipodi:nodetypes="cc" />
     <rect
@@ -290,7 +290,7 @@
          style="text-align:center;text-anchor:middle">tariffMktSvc</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0"
-       d="m 304,333.26219 0,248.99999"
+       d="m 304,333.26219 0,290.99999"
        id="path3594-8-0"
        sodipodi:nodetypes="cc" />
     <path
@@ -356,7 +356,7 @@
          y="508.26221">newSubscription</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0"
-       d="m 632,513.26219 0,68.99999"
+       d="m 632,513.26219 0,50.99999"
        id="path3594-3-1"
        sodipodi:nodetypes="cc" />
     <path
@@ -387,7 +387,7 @@
          sodipodi:role="line"
          id="tspan5750"
          x="231"
-         y="548.36218">activate(4)</tspan></text>
+         y="548.36218">activate(3)</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
@@ -400,19 +400,19 @@
          y="418.36218"
          style="font-style:italic;-inkscape-font-specification:Bitstream Charter Italic">for each revoked subscription</tspan></text>
     <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 303,574.36218 -118,0"
+       style="font-size:10px;font-style:normal;fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend);-inkscape-font-specification:Bitstream Charter"
+       d="m 303,614.36218 -118,0"
        id="path5758" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
-       x="201"
-       y="572.36218"
+       x="247"
+       y="580.36218"
        id="text5944"><tspan
          sodipodi:role="line"
          id="tspan5946"
-         x="201"
-         y="572.36218">removeRevokedTariffs()</tspan></text>
+         x="247"
+         y="580.36218">removeRevokedTariffs()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
        d="m 185,397.36218 119,0"
@@ -427,5 +427,30 @@
          id="tspan6345"
          x="169"
          y="395.36218">processRevokedTariffs()</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="201"
+       y="608.36218"
+       id="text3018"><tspan
+         sodipodi:role="line"
+         id="tspan3020"
+         x="201"
+         y="608.36218">removeSubscriptionsForTariff()</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="m 304,560.36218 67,0 0,26 -68,0"
+       id="path3022" />
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="447"
+       y="617.36218"
+       id="text3988"><tspan
+         sodipodi:role="line"
+         id="tspan3990"
+         x="447"
+         y="617.36218"
+         style="font-size:12px">Revoking a tariff</tspan></text>
   </g>
 </svg>
