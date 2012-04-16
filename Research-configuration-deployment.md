@@ -16,3 +16,5 @@ Ideally, deployment should be possible with a single maven call, just as the hea
 
 ## Packaging process
 The elements of the configuration need to be individually deployable to Maven Central, in the form of jar, war, or pom modules.
+
+One tool that might do the job is [Cargo](http://cargo.codehaus.org/).
