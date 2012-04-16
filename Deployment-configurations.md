@@ -12,7 +12,7 @@ The figure below shows the components of this configuration. The Simulation serv
 
 [[figures/system-research.png|alt=research configuration|align=center]]
 
-Brokers may optionally log into the simulation server directly, without authentication. Otherwise, the web app will perform the authentication as in the tournament setup, and pass back credentials for access to the simulation server.
+Brokers may optionally log into the simulation server directly, without authentication. Otherwise, the web app will perform the authentication as in the tournament setup, and pass back credentials for access to the simulation server. Note that because there are essentially two web-applications running in the same servlet container, both accessing the server, [this setup requires some thought](Research configuration deployment) in order to keep the web-app separate from the visualizer and deal with the shared Spring context and the multiple classloader environments in the container.
 
 ## Tournament deployment
 The tournament configuration is intended to support multi-round tournaments, with large numbers of visualizers. The administration portion of the web application supports tournament scheduling and access to records of past games. The web-app also serves as a proxy to allow visualizers access to running games on potentially several simulation servers.
