@@ -23,3 +23,7 @@ We see here six balancing orders b1-b6, and the dummy order RM. At this point, t
 The next step is to set prices for each order that is to be exercised. This is done with the VCG mechanism. For each order that is to be exercised, we must discover the price that would have to be paid for its capacity if it were not in the mix. The pricing of order b3 is shown below:
 
 [[figures/balancing-vcg.png|align=center]]
+
+Because the last order exercised (b5 in this case) is in general not completely exercised, we price it by considering it to be two orders, one that is exercised and one that is not, then pricing only the one that is fully exercised. That means, for example, that if we use less than half of the last order, its exercise price will be the same as its order price.
+
+After the pricing is complete, we have the DU cost value needed to solve the quadratic optimization in Equation 15. That value is the actual cost to the DU for the balancing, which is the sum of the costs of the exercised orders.
