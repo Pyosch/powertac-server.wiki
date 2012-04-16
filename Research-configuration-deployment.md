@@ -4,5 +4,15 @@ The research configuration requires two different web applications, the admin we
 
 Tomcat accommodates this type of setup by allowing deployment of the shared content in the `$CATALINA_HOME/lib` directory. However, this does not solve the entire problem, because Spring must be able to see both the simulator context and the web context in order to do its dependency injection. Fortunately, Spring accommodates this problem by allowing [parent-child context relationships](http://static.springsource.org/spring/docs/3.1.x/spring-framework-reference/html/beans.html#beans-factory-xml-import).
 
+## Desired outcome
+When the system is deployed, the following should hold:
 
+* Visualizer and Web-app are in separate Tomcat web contexts, each accessible through its own URL.
+* Both Visualizer and Web-app see the (single) simulation server, because their dependencies on it have been injected by Spring and because it is in both their classpaths.
+* The Spring context is loaded in all three components; both the Web-app and Visualizer see Spring contexts that are extensions (children) of the simulator Spring context.
 
+## Deployment process
+Ideally, deployment should be possible with a single maven call, just as the headless version is deployed. If this is not possible, then the instructions for deploying the setup should be simple, clear, and easily accomplished on Linux, Windows, or Mac platforms. User-specified configurations should be loaded (by default) from a directory relative to the working directory when maven is invoked, as it is in the headless version.
+
+## Packaging process
+The elements of the configuration need to be individually deployable to Maven Central, in the form of jar, war, or pom modules.
