@@ -15,9 +15,9 @@
    version="1.1"
    inkscape:version="0.47 r22583"
    sodipodi:docname="balancing-vcg.svg"
-   inkscape:export-filename="/home/jcollins/development/powertac/powertac-server.wiki/figures/balancing-vcg.png"
-   inkscape:export-xdpi="99.908821"
-   inkscape:export-ydpi="99.908821">
+   inkscape:export-filename="/home/jcollins/development/powertac/powertac-server.wiki/figures/balancing-mkt.png"
+   inkscape:export-xdpi="80"
+   inkscape:export-ydpi="80">
   <defs
      id="defs4">
     <marker
@@ -40,6 +40,20 @@
        inkscape:vp_z="744.09448 : 526.18109 : 1"
        inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
        id="perspective10" />
+    <inkscape:perspective
+       id="perspective4872"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4894"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
   </defs>
   <sodipodi:namedview
      id="base"
@@ -49,15 +63,15 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.4142136"
-     inkscape:cx="272.13247"
-     inkscape:cy="746.49242"
+     inkscape:cx="264.35429"
+     inkscape:cy="728.10765"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
-     inkscape:snap-global="true"
+     inkscape:snap-global="false"
      inkscape:window-width="1099"
      inkscape:window-height="997"
-     inkscape:window-x="173"
+     inkscape:window-x="138"
      inkscape:window-y="0"
      inkscape:window-maximized="0">
     <inkscape:grid
@@ -80,6 +94,11 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1">
+    <path
+       style="fill:#efecb3;stroke:#000000;stroke-width:0.50000000000000000;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:0.50000000000000000, 3;stroke-dashoffset:0;fill-opacity:1"
+       d="m 279.30718,331.82037 0,-78.48885 12.72792,0 0,-13.43503 63.63961,0 0,-7.77817 11.31371,0 0,99.82338 -87.68124,-0.12133 z"
+       id="path4910"
+       sodipodi:nodetypes="ccccccccc" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;font-size:11"
        d="m 100,152.36218 0,200"
@@ -132,25 +151,26 @@
        d="m 135,289.36218 19,0"
        id="path4430" />
     <path
-       style="fill:none;stroke:#00f303;stroke-width:0.81200000000000006;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       style="fill:none;stroke:#006eb8;stroke-width:0.812;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
        d="m 154,281.36218 69,0"
        id="path4432" />
     <path
-       style="fill:none;stroke:#006eb8;stroke-width:0.81199998;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-       d="m 155,269.36218 38,0"
+       style="fill:none;stroke:#006eb8;stroke-width:0.812;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 223,269.36218 38,0"
        id="path4434" />
     <path
-       style="fill:none;stroke:#006eb8;stroke-width:0.81199998;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-       d="m 193,253.36218 31,0"
+       style="fill:none;stroke:#006eb8;stroke-width:0.812;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 261,253.36218 31,0"
        id="path4436" />
     <path
-       style="fill:none;stroke:#006eb8;stroke-width:0.81199998;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-       d="m 225,240.36218 63,0"
+       style="fill:none;stroke:#006eb8;stroke-width:0.812;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 293,240.36218 63,0"
        id="path4438" />
     <path
-       style="fill:none;stroke:#9d2400;stroke-width:0.81199998;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-       d="m 288,231.36218 68,-9"
-       id="path4440" />
+       style="fill:none;stroke:#9d2400;stroke-width:0.812;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 356,232.36218 64,0"
+       id="path4440"
+       sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
@@ -184,62 +204,71 @@
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
-       x="154"
+       x="222"
        y="266.36218"
        id="text2842"><tspan
          sodipodi:role="line"
          id="tspan2844"
-         x="154"
+         x="222"
          y="266.36218">b4</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
-       x="193"
+       x="261"
        y="250.36218"
        id="text2846"><tspan
          sodipodi:role="line"
          id="tspan2848"
-         x="193"
+         x="261"
          y="250.36218">b5</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
-       x="227"
+       x="295"
        y="237.36218"
        id="text2850"><tspan
          sodipodi:role="line"
          id="tspan2852"
-         x="227"
+         x="295"
          y="237.36218">b6</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
-       x="296"
-       y="224.36218"
+       x="364"
+       y="228.36218"
        id="text2854"><tspan
          sodipodi:role="line"
          id="tspan2856"
-         x="296"
-         y="224.36218">RM</tspan></text>
+         x="364"
+         y="228.36218">RM</tspan></text>
     <path
-       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:3, 3;stroke-dashoffset:0"
-       d="m 222,280.36218 c 0,-30 0,-30 0,-30"
-       id="path3665" />
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:4,4;stroke-dashoffset:0"
+       d="m 280,262.36218 0,80"
+       id="path2858"
+       sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
-       x="232.53763"
-       y="293.13052"
-       id="text3667"><tspan
+       x="283"
+       y="343.36218"
+       id="text3638"><tspan
          sodipodi:role="line"
-         id="tspan3669"
-         x="232.53763"
-         y="293.13052"
-         style="font-style:italic;-inkscape-font-specification:Bitstream Charter Italic">value of order b3</tspan></text>
+         id="tspan3640"
+         x="283"
+         y="343.36218">current</tspan><tspan
+         sodipodi:role="line"
+         x="283"
+         y="355.86218"
+         id="tspan3642">imbalance</tspan></text>
     <path
-       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend);stroke-miterlimit:4;stroke-dasharray:none"
-       d="m 240,282.36218 -16,-10"
-       id="path3671"
+       style="fill:none;stroke:#006eb8;stroke-width:0.81199998;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       d="m 280,281.36218 67,0"
+       id="path4432-1"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#006eb8;stroke-width:0.81199998;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       d="m 347,255.36218 19,0"
+       id="path4436-0"
        sodipodi:nodetypes="cc" />
   </g>
 </svg>

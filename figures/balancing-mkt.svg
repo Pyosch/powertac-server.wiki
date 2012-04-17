@@ -45,9 +45,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1"
-     inkscape:cx="348.5"
-     inkscape:cy="598"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="391.63351"
+     inkscape:cy="756.39192"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -146,8 +146,9 @@
        id="path4438" />
     <path
        style="fill:none;stroke:#9d2400;stroke-width:0.812;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
-       d="m 356,231.36218 68,-9"
-       id="path4440" />
+       d="m 356,232.36218 64,0"
+       id="path4440"
+       sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
@@ -212,12 +213,12 @@
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
        x="364"
-       y="224.36218"
+       y="228.36218"
        id="text2854"><tspan
          sodipodi:role="line"
          id="tspan2856"
          x="364"
-         y="224.36218">RM</tspan></text>
+         y="228.36218">RM</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:4,4;stroke-dashoffset:0"
        d="m 280,262.36218 0,80"
