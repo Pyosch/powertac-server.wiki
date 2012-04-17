@@ -24,10 +24,12 @@ The next step is to set prices for each broker's orders that are to be exercised
 
 The pricing of orders for broker A2 is as follows: 
 
-1. The total cost of achieving balance is the integral of the bid prices from capacity=0 out to capacity=currentImbalance.
-2. From this, we remove the area under orders b3 and the used portion of b5 (the orders from A2) and add the missing capacity (8.7 kwh).
+1. The total quoted cost of achieving balance is the integral of the bid prices from capacity=0 out to capacity=currentImbalance.
+2. From this, we remove the area under orders b3 and the used portion of b5 (the orders from A2) and add the missing capacity (8.7 kwh) to restore balance.
 3. The price for exercising these orders, then, is their marginal value to the overall solution, shown as the shaded area in the following figure.
 
 [[figures/balancing-vcg.png|align=center]]
+
+This gives a price for broker A2 of (1.0*.08 + 6.2*.091 + 1.5*0.1)/8.7 or .0913/kwh. This price applies to both b3 and the exercised portion of b5.
 
 After the pricing is complete, we have residual imbalances (after exercising balancing orders) for each broker, and the residual overall imbalance, which must be settled using Eq. 15.
