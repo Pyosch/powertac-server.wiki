@@ -3,7 +3,7 @@
 The process is described in Section 6 of the spec. We support two balancing schemes, without (Section 6.2.2) and with (Section 6.2.3) controllable capacity. 
 
 ## Scenario 1: No controllable capacity
-The charges for individual brokers are derived from Equation 15. P+ is the highest price at which energy has traded for the current timeslot, and P- is the lowest. The x_i values are the individual imbalance quantities, positive if the broker's market position is greater than the actual usage of its subscribed customers. The c_0 value is P+ if the DU has to buy power to achieve balance, and P- if the DU must sell power. It is not currently a function of the size of the imbalance.
+The charges for individual brokers are derived from Equation 15. P+ is the highest price at which energy has traded for the current timeslot, and P- is the lowest. The x_i values are the individual imbalance quantities, positive if the broker's market position is greater than the actual usage of its subscribed customers. The c_0 value is the cost the DU incurs for running the process, normally a small fraction of P+. It is not currently a function of the size of the imbalance.
 
 ## Scenario 2: With controllable capacity
 With controllable capacity, brokers can submit _balancing orders_ that allow the DU to exercise capacity control in order to achieve balance. Each balancing order specifies a tariff, a ratio, and a price, and allows the DU to curtail subscribers to the tariff up to the specified ratio of their actual usage, for the stated price/kwh. Brokers must submit their balancing orders before the customer models run, and the DU runs its balancing process after customer consumption is known for the current timeslot. The DU can determine the actual quantities available for each balancing order by querying `capacityControlService.getCurtailableUsage(order)`. 
@@ -26,4 +26,4 @@ The next step is to set prices for each order that is to be exercised. This is d
 
 Because the last order exercised (b5 in this case) is in general not completely exercised, we price it by considering it to be two orders, one that is exercised and one that is not, then pricing only the one that is fully exercised. That means, for example, that if we use less than half of the last order, its exercise price will be the same as its order price.
 
-After the pricing is complete, we have the DU cost value needed to solve the quadratic optimization in Equation 15. That value is the actual cost to the DU for the balancing, which is the sum of the costs of the exercised orders.
+After the pricing is complete, we have residual imbalances (after exercising balancing orders) for each broker, and the residual overall imbalance, which must be settled using Eq. 15.
