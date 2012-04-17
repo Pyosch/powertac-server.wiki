@@ -10,8 +10,8 @@ With controllable capacity, brokers can submit _balancing orders_ that allow the
 
 Equation 16 is solved through a VCG clearing mechanism. Given a set of balancing orders, the DU:
 
-* Discards the ones that cannot contribute to the solution; if overall balance is negative, then only consumption curtailment is used, and if overall balance is positive, then only production curtailment is used.
-* Includes a "dummy" order with essentially infinite capacity that represents procurement or sale of power in the regulating market.
+* Discards the ones that cannot contribute to the solution; if overall balance is negative (up-regulation needed), then only consumption curtailment is used, and if overall balance is positive, then only production curtailment is used.
+* Includes a "dummy" order with essentially infinite capacity that represents procurement or sale of power in the regulating market. For up-regulation, this is P+; for down-regulation it is P-
 * Sorts the remaining orders by price, with the lowest first. 
 
 Figure 1 shows this situation graphically:
@@ -20,10 +20,14 @@ Figure 1 shows this situation graphically:
 
 We see here six balancing orders b1-b6, and the dummy order RM. At this point, the current imbalance will fall within the range of one of the orders, in this case b5. All orders with lower prices will be exercised, and b5 will be partially exercised.
 
-The next step is to set prices for each order that is to be exercised. This is done with the VCG mechanism. For each order that is to be exercised, we must discover the price that would have to be paid for its capacity if it were not in the mix. The pricing of order b3 is shown below:
+The next step is to set prices for each broker's orders that are to be exercised. This is done with the VCG mechanism. For each broker that has orders to be exercised, we must discover the price that would have to be paid for its capacity if its orders were not in the mix. To see how this works, assume that we have three broker agents A1, A2, and A3, and that the orders are as follows: b1=(A1, 3.5 kwh, 0.03/kwh); b2=(A3, 2.0 kwh, .042/kwh); b3=(A2, 6.7kwh, .051/kwh), b4=(A3, 3.9kwh, .062/kwh); b5=(A2, 3.0kwh, .08/kwh); b6=(A1, 6.2kwh, 0.91/kwh); RM=(DU, xx kwh, 0.1/kwh). The currentImbalance is 18.0 kwh.
+
+The pricing of orders for broker A2 is as follows: 
+
+1. The total cost of achieving balance is the integral of the bid prices from capacity=0 out to capacity=currentImbalance.
+2. From this, we remove the area under orders b3 and the used portion of b5 (the orders from A2) and add the missing capacity (8.7 kwh).
+3. The price for exercising these orders, then, is their marginal value to the overall solution, shown as the shaded area in the following figure.
 
 [[figures/balancing-vcg.png|align=center]]
-
-Because the last order exercised (b5 in this case) is in general not completely exercised, we price it by considering it to be two orders, one that is exercised and one that is not, then pricing only the one that is fully exercised. That means, for example, that if we use less than half of the last order, its exercise price will be the same as its order price.
 
 After the pricing is complete, we have residual imbalances (after exercising balancing orders) for each broker, and the residual overall imbalance, which must be settled using Eq. 15.
