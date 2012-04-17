@@ -15,9 +15,9 @@
    version="1.1"
    inkscape:version="0.47 r22583"
    sodipodi:docname="balancing-vcg.svg"
-   inkscape:export-filename="/home/jcollins/development/powertac/powertac-server.wiki/figures/balancing-mkt.png"
-   inkscape:export-xdpi="80"
-   inkscape:export-ydpi="80">
+   inkscape:export-filename="/home/jcollins/development/powertac/powertac-server.wiki/figures/balancing-vcg.png"
+   inkscape:export-xdpi="99.908821"
+   inkscape:export-ydpi="99.908821">
   <defs
      id="defs4">
     <marker
@@ -71,8 +71,8 @@
      inkscape:snap-global="false"
      inkscape:window-width="1099"
      inkscape:window-height="997"
-     inkscape:window-x="138"
-     inkscape:window-y="0"
+     inkscape:window-x="142"
+     inkscape:window-y="24"
      inkscape:window-maximized="0">
     <inkscape:grid
        type="xygrid"
