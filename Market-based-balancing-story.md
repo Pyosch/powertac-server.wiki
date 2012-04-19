@@ -32,4 +32,4 @@ The pricing of orders for broker A2 is as follows:
 
 This gives a price for broker A2 of (1.0 * .08 + 6.2 * .091 + 1.5 * 0.1)/8.7 or .0913/kwh. This price applies to both b3 and the exercised portion of b5.
 
-After the pricing is complete, we use the original imbalances (before exercising balancing orders) for each broker, which must be settled using Eq. 15.
+After the pricing is complete, we use the original imbalances (before exercising balancing orders) for each broker, which must be settled using Eq. 15. 
