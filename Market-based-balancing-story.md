@@ -32,4 +32,6 @@ The pricing of orders for broker A2 is as follows:
 
 This gives a price for broker A2 of (1.0 * .08 + 6.2 * .091 + 1.5 * 0.1)/8.7 or .0913/kwh. This price applies to both b3 and the exercised portion of b5.
 
+These VCG prices ensure for a single (isolated) time slot that brokers cannot gain from pricing their orders higher or lower than their real costs, and that they often gain (and never lose) from placing orders for curtailment if they have any.
+
 After the pricing is complete, we use the original imbalances (before exercising balancing orders) for each broker to determine the charge in the same way as for Scenario 1. 
