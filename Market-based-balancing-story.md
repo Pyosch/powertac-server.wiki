@@ -3,7 +3,7 @@
 The process is described in Section 6 of the spec. We support two balancing schemes, without (Section 6.2.2) and with (Section 6.2.3) controllable capacity. 
 
 ## Scenario 1: No controllable capacity
-The charges for individual brokers are derived from Equation 15. P+ is the highest price at which energy has traded for the current timeslot, and P- is the lowest. The x_i values are the individual imbalance quantities, positive if the broker's market position is greater than the actual usage of its subscribed customers. The c_0 value is the cost the DU incurs for running the process, normally a small fraction of P+. It is not currently a function of the size of the imbalance.
+The charge for an individual broker i is set equal to the costs (or profits) the DU incurs for balancing its individual imbalance quantity x_i. The x_i values are the individual imbalance quantities, positive if the broker's market position is greater than the actual usage of its subscribed customers. In general the costs for the DU for balancing x are given by c_0(x). In PowerTAC we let c_0(x_i) = - x_i * P+ when x_i < 0 and c_0(x_i) = - x_i * P- when x_i >= 0, where P+ is  the highest price at which energy has been traded for that time slot, and P- is the lowest. These charges ensure that it is never better to let your imbalance be resolved by the DU.
 
 ## Scenario 2: With controllable capacity
 With controllable capacity, brokers can submit _balancing orders_ that allow the DU to exercise capacity control in order to achieve balance. Each balancing order specifies a tariff, a ratio, and a price, and allows the DU to curtail subscribers to the tariff up to the specified ratio of their actual usage, for the stated price/kwh. Brokers must submit their balancing orders before the customer models run, and the DU runs its balancing process after customer consumption is known for the current timeslot. The DU can determine the actual quantities available for each balancing order by querying `capacityControlService.getCurtailableUsage(order)`. 
@@ -32,4 +32,4 @@ The pricing of orders for broker A2 is as follows:
 
 This gives a price for broker A2 of (1.0 * .08 + 6.2 * .091 + 1.5 * 0.1)/8.7 or .0913/kwh. This price applies to both b3 and the exercised portion of b5.
 
-After the pricing is complete, we use the original imbalances (before exercising balancing orders) for each broker, which must be settled using Eq. 15. 
+After the pricing is complete, we use the original imbalances (before exercising balancing orders) for each broker to determine the charge in the same way as for Scenario 1. 
