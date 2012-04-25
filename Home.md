@@ -6,7 +6,7 @@ This space is for managing the development of the server for the Power TAC compe
 This space is for discussing and communicating design and implementation details of the server. At the [[powertac.org|http://www.powertac.org]] site you will find an overview and public wiki that is primarily focused on the needs of potential participants. 
 
 ## Resources
-* **Issues**: Please use the github issue tracker for each specific repository.
+* **Issues**: We use the [powertac-server issue-tracker](../issues) for tracking issues across all elements of the project. All other modules should have their issue-trackers disabled; if some do not, it's a mistake.
 * **Discussions**: Please subscribe to the developers mailing list at [[http://power-tac-developers.975333.n3.nabble.com/]].
 * **Papers**: Can be found at [[http://www.powertac.org]].
 * **Data**: Ryan and Erik have written up info on accessing public [[weather data|Weather-Data-Instructions]] and [[wholesale price data|Energy-Price-Data-Instructions]].
@@ -14,6 +14,8 @@ This space is for discussing and communicating design and implementation details
 
     * [common](http://tac04.cs.umn.edu:8080/job/common/ws/target/site/api/html/index.html)
     * [server](http://tac04.cs.umn.edu:8080/job/powertac-server/ws/target/site/api/html/index.html)
+
+* **Continuous integration** We use the [Jenkins CI platform at Minnesota](http://tac04.cs.umn.edu:8080/) to run a continuous integration process. Each time the master branch of a module is updated, it will be pulled into jenkins and rebuilt, and all tests run. This system also generates up-to-date javadocs using doxygen.
 
 ## [[Getting Started]]
 Find out how to set up a development environment and hook up to the various tools that we use to share and coordinate our work.
