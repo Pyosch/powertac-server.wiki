@@ -17,7 +17,9 @@ This needs to be a major thrust of our preparation for the 2012 competition.
 
 Example is the SCM tournament scheduler. Must include agent registration.
 
-### Generation and display of tournament results
+### [Generation and display of tournament results](Performance-summaries)
+
+When folks are watching games and tournaments, what can we show them about the relative performance of the agents?
 
 ### Web app for experiment scheduling
 
