@@ -33,7 +33,10 @@ Once a game has begun, the Tournament Scheduler will provide a graphical visuali
 Since there are potentially multiple servers running on a set of specific machines, the cleanest way to hook up visualizers to them is to load one visualizer for each machine that could run a game. Each visualizer must be configured with the URL of its server and the name of its queue (queue names must be hidden from brokers so they are not tempted to "listen in"), and the corresponding server must be configured to use a remote visualizer.
 
 ### Configuring the visualizer
-TBD
+If the file `visualizer.properties` is found in the visualizer's root directory, then it should look like this:
+
+    visualizerService.serverUrl = server-url
+    visualizerService.queueName = name-of-visualizer-queue
 
 ### Configuring the server
 There are two configuration options that must be set on the server to talk to a remote visualizer:
