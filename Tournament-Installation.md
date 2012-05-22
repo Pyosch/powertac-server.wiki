@@ -41,7 +41,7 @@ mysql -u _yourdbusername_ -h _yourdbhostname_ -p < make-powertac-db.sql
 
 This command will prompt you for your database password for this particular user. Type your password and press enter, if no errors occur the tables have been successfully defined.
 
-### Step 1: Set up Tomcat
+### Step 3: Set up Tomcat
 
 1. Download Apache Tomcat 7 [here](http://tomcat.apache.org/download-70.cgi)
 
@@ -63,7 +63,7 @@ chmod 670 tomcat-users.xml
 
 7. Now you may start tomcat, navigate to {Tomcat}/bin/startup.sh and run it. To test if you have succeed navigate to http://localhost:8080/ to see the tomcat splash page.
 
-### Deploy the Tournament Scheduler WebApp
+### Step 4: Deploy the Tournament Scheduler WebApp
 
 1. If you have set everything up correctly the command to deploy the Tournament Scheduler is very easy. Simple type the following command:
 
@@ -73,7 +73,7 @@ This will deploy the Tournament Scheduler to http://localhost:8080/TournamentSch
 
 2. Ensure that you can navigate to the User Login screen in the Tournament Scheduler.
 
-### Install Jenkins 
+### Step 5: Install Jenkins 
 
 1. Run the script called "install-jenkins.sh" located in the {Tournament-Scheduler}/install directory. Note you must have an instance of Apache Tomcat 7 running for this script to succeed.
 
