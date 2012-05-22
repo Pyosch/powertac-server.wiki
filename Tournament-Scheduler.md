@@ -12,6 +12,9 @@ The Tournament Scheduler has various responsibities:
 * Provide visualization of games in-progress
 * Communication with Jenkins as a [[Backend server controller]] to start the server, to clean up failed games, and to clean up successful games (via Jenkins REST api)
 
+# Tournament Scheduler Installation
+
+A complete guide to installing your own instance of the Tournament Scheduler is provided here. This guide provide specific step by step instructions for installation include tomcat 7 configuration and jenkins configuration.
 
 # Broker Registration
 
