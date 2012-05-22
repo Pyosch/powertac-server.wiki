@@ -63,3 +63,13 @@ chmod 670 tomcat-users.xml
 
 7. Now you may start tomcat, navigate to {Tomcat}/bin/startup.sh and run it. To test if you have succeed navigate to http://localhost:8080/ to see the tomcat splash page.
 
+### Deploy the Tournament Scheduler WebApp
+
+1. If you have set everything up correctly the command to deploy the Tournament Scheduler is very easy. Simple type the following command:
+
+mvn tomcat:redeploy
+
+This will deploy the Tournament Scheduler to http://localhost:8080/TournamentScheduler/
+
+2. Ensure that you can navigate to the User Login screen in the Tournament Scheduler.
+
