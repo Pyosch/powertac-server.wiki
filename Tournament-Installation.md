@@ -91,6 +91,17 @@ http://localhost:8080/jenkins/
 
 7. Click on "Manage Nodes", and click "New Node"
 
-8. We want to create "dumb nodes" which are remote machines to run sims and bootstraps on, I suggest that you don't use password authentication but ssh keys.
+8. We want to create "dumb nodes" which are remote machines to run sims and bootstraps on, we suggest that you don't use password authentication but ssh keys.
 
+9. We recommend that you use /export/scratch/jenkins-node as your "Remote FS Root" especially if you are running on a network filesystem as this is very slow.
+
+10. Create a node for every machine you want to run a sim or a bootstrap.
+
+### Step 6: Configure Jenkins
+
+1. Located the {Tournament-Scheduler}/install/configure-jenkins.sh script and run it. This script takes one command line argument ./configure-jenkins.sh {apache-url:8080} (Usually localhost:8080)
+
+2. Navigate to http://localhost:8080/jenkins/ and ensure that a new job was created called "start-server-instance"
+
+### Step 7: Tournament Scheduler Set Up
 
