@@ -16,6 +16,20 @@ git clone git://github.com/powertac/powertac-tournament-scheduler.git
 
 2. Open src/main/resources/tournament.properties and modify your database connection parameters to fit your local configuration. (Ignore the fileUploadLocation, weatherServerLocation, and destination parameters for now). Currently the only dbms officially supported is MySQL.
 
+3. Open your pom.xml and navigate to this portion:
+
+...
+<groupId>org.codehaus.mojo</groupId>
+ <artifactId>tomcat-maven-plugin</artifactId>
+   <configuration>
+	<url>http://localhost:8080/manager/text</url>
+	<username>admin</username>
+	<password>admin</password>
+	<path>/TournamentScheduler</path>
+   </configuration>
+...
+
+Note that this is your tomcat script username and password, change these to something more secure. Leave the path element alone.
 
 ### Step 2: Install the Powertac Tournament Scheduler Database
 
@@ -30,5 +44,7 @@ This command will prompt you for your database password for this particular user
 ### Step 1: Set up Tomcat
 
 1. Download Apache Tomcat 7 [here](http://tomcat.apache.org/download-70.cgi)
-2. 
-
+2. Replace the {Tomcat}/bin/startup.sh with {Tournament-Scheduler}/install/startup.sh. The default Tomcat startup script does not start with enough heap space to function properly, so we must replace it.
+3. Once you have replaced the script run the following command:
+chmod 770 startup.sh
+4.
