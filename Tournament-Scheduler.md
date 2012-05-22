@@ -44,6 +44,8 @@ There are two configuration options that must be set on the server to talk to a 
     server.visualizerProxyService.remoteVisualizer = true
     server.visualizerProxyService.visualizerQueueName = name-of-visualizer-queue
 
+Note that it does not work to set remoteVisualizer = true for a bootstrap session, unless there's a visualizer waiting to suck up the data. In fact, this setting does not work in general without an active visualizer subscribed to the queue.
+
 # Post Game 
 
 After each game, the Tournament Scheduler will provide public temporary links to the game logs for analysis. The Tournament Scheduler will also indicate the scores and winning broker of the game.
