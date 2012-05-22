@@ -14,7 +14,7 @@ The Tournament Scheduler has various responsibities:
 
 # Tournament Scheduler Installation
 
-A complete guide to installing your own instance of the Tournament Scheduler is provided here. This guide provide specific step by step instructions for installation include tomcat 7 configuration and jenkins configuration.
+A complete guide to installing your own instance of the Tournament Scheduler is provided [here](Tournament-Installation). This guide provide specific step by step instructions for installation include tomcat 7 configuration and jenkins configuration.
 
 # Broker Registration
 
