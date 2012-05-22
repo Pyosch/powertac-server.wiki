@@ -27,3 +27,9 @@ The latest version of the PowerTac Sample Broker contains the BrokerTournamentSe
 
 [[ts-installation/brokerlogin/SampleProperties.png|align=center|width=600]]
 
+
+## Running your broker
+
+If the properties options are set, the broker will automatically attempt to login. Type the following command:
+
+mvn exec:exec
