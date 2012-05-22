@@ -1,4 +1,4 @@
-## Brokers and the Tournament Scheduler 
+
 
 The latest version of the PowerTac Sample Broker contains the BrokerTournamentService which will handle all of the communication to login to a simulation via the Tournament Scheduler. Essentially this service will attempt to login to the tournament scheduler and one of three things can happen:
 
