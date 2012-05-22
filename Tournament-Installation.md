@@ -83,5 +83,14 @@ http://localhost:8080/jenkins/
 
 3. Click on the "Manage Jenkins" link 
 
-4. Click on add Node
+4. Click on "Manage Plugins"
+
+5. Search Available Plugins for the "NodeLabel Parameter Plugin" and install it without restart.
+
+6. Click on "Manage Jenkins" again.
+
+7. Click on "Manage Nodes", and click "New Node"
+
+8. We want to create "dumb nodes" which are remote machines to run sims and bootstraps on, I suggest that you don't use password authentication but ssh keys.
+
 
