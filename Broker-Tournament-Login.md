@@ -13,8 +13,13 @@ The latest version of the PowerTac Sample Broker contains the BrokerTournamentSe
 
 1. Create a login in the Tournament Scheduler 
 
-2. Create a broker in your account page.
+2. Navigate to your account page.
+(ts-installation/brokerlogin/AccountPage.png
+
+3. Create a broker name authorization token pair.
+(ts-installation/brokerlogin/AddBroker.png)
+(ts-installation/brokerlogin/AddedBroker.png)
 
 3. Modify local broker properties file.
-
+(ts-installation/brokerlogin/SampleProperties.png)
 
