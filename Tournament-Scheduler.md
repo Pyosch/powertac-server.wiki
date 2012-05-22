@@ -30,6 +30,17 @@ Experiment communications are still being evaluated.
 
 Once a game has begun, the Tournament Scheduler will provide a graphical visualization of the ongoing games to watched live. The visualization aspect will allow insight into the performance of the brokers relative to each other. The visualization will include all relevant game information.
 
+Since there are potentially multiple servers running on a set of specific machines, the cleanest way to hook up visualizers to them is to load one visualizer for each machine that could run a game. Each visualizer must be configured with the URL of its server and the name of its queue (queue names must be hidden from brokers so they are not tempted to "listen in"), and the corresponding server must be configured to use a remote visualizer.
+
+### Configuring the visualizer
+TBD
+
+### Configuring the server
+There are two configuration options that must be set on the server to talk to a remote visualizer:
+
+    server.visualizerProxyService.remoteVisualizer = true
+    server.visualizerProxyService.visualizerQueueName = name-of-visualizer-queue
+
 # Post Game 
 
 After each game, the Tournament Scheduler will provide public temporary links to the game logs for analysis. The Tournament Scheduler will also indicate the scores and winning broker of the game.
