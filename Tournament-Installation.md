@@ -75,11 +75,13 @@ This will deploy the Tournament Scheduler to http://localhost:8080/TournamentSch
 
 ### Step 5: Install Jenkins 
 
-1. Run the script called "install-jenkins.sh" located in the {Tournament-Scheduler}/install directory. Note you must have an instance of Apache Tomcat 7 running for this script to succeed.
+1. Run the script called "install-jenkins.sh" located in the {Tournament-Scheduler}/install directory. Note you must have an instance of Apache Tomcat 7 running for this script to succeed. This script takes three command line arguments ./install-jenkins.sh {apache-tomcat-turl:8080} {apache-username} {apache-password}.
 
 2. Once Jenkins is up and running navigate to the following url:
 
 http://localhost:8080/jenkins/
 
-3. 
+3. Click on the "Manage Jenkins" link 
+
+4. Click on add Node
 
