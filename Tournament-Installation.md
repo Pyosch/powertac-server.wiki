@@ -21,8 +21,14 @@ git clone git://github.com/powertac/powertac-tournament-scheduler.git
 
 1. In the top-level directory of the Tournament Scheduler there is file called make-powertac-db.sql, this file contains all of the table definitions used by the Tournament Scheduler.
 
+2. You can import the database and table definitions with the following command:
+
+mysql -u _yourdbusername_ -h _yourdbhostname_ -p < make-powertac-db.sql
+
+This command will prompt you for your database password for this particular user. Type your password and press enter, if no errors occur the tables have been successfully defined.
+
 ### Step 1: Set up Tomcat
 
-1. Download Apache Tomcat 7 (here)[http://tomcat.apache.org/download-70.cgi]
+1. Download Apache Tomcat 7 [here](http://tomcat.apache.org/download-70.cgi)
 2. 
 
