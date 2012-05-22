@@ -44,7 +44,22 @@ This command will prompt you for your database password for this particular user
 ### Step 1: Set up Tomcat
 
 1. Download Apache Tomcat 7 [here](http://tomcat.apache.org/download-70.cgi)
+
 2. Replace the {Tomcat}/bin/startup.sh with {Tournament-Scheduler}/install/startup.sh. The default Tomcat startup script does not start with enough heap space to function properly, so we must replace it.
+
 3. Once you have replaced the script run the following command:
+
 chmod 770 startup.sh
-4.
+
+4. Navigate to {Tomcat}/conf/tomcat-users.xml and replace it with {Tournament-Scheduler}/install/tomcat-users.xml.
+
+5. Once you have replaced the xml file run the following command:
+
+chmod 670 tomcat-users.xml
+
+6. Open up tomcat-users.xml, set your username and password the same as the username and password values located in your pom.xml file.
+
+<user username="admin" password="admin" roles="admin-gui,manager-gui,manager-script"/>
+
+7. Now you may start tomcat, navigate to {Tomcat}/bin/startup.sh and run it. To test if you have succeed navigate to http://localhost:8080/ to see the tomcat splash page.
+
