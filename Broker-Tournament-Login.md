@@ -1,4 +1,3 @@
-
 The latest version of the PowerTac Sample Broker contains the BrokerTournamentService which will handle all of the communication to login to a simulation via the Tournament Scheduler. See below for instructions to modify an existing broker to work in this environment.
 
 Essentially this service will attempt to login to the tournament scheduler and one of three things can happen:
@@ -41,4 +40,4 @@ As of 21 May 2012, the sample broker contains the necessary code to log in as de
 * There is a new module `org.powertac.samplebroker.core.BrokerTournamentService`.
 * There is a new `pom.xml` file. If you have not modified `pom.xml`, you can use the one in the source bundle, otherwise you can [see what was changed](https://github.com/powertac/sample-broker/commit/1db34cd3fed185f219dc576e772694d3063f622c).
 * There are four additional properties settings in the `broker.properties` file. Three of these will need to be set up for the specific competition.
-* There are a few changes to `org.powertac.samplebroker.core.PowerTacBroker`. Assuming you have not changed this file in your broker, you can use the one in the source package; otherwise you can [see what changed](https://github.com/powertac/sample-broker/commit/c85dbfa4b8271e0bc377c59c0faa1e86e62e6a76#diff-2).
+* There are a few changes to `org.powertac.samplebroker.core.PowerTacBroker`. Assuming you have not changed this file in your broker, you can use the one in the source package; otherwise you can [see what changed](https://github.com/powertac/sample-broker/commit/c85dbfa4b8271e0bc377c59c0faa1e86e62e6a76#diff-2). There is also a [second change](https://github.com/powertac/sample-broker/commit/5ce5f31fe77a97b39aa6caf207ea7afd96e9964a).
