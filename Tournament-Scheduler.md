@@ -18,16 +18,11 @@ A complete guide to installing your own instance of the Tournament Scheduler is 
 
 # Broker Registration
 
-In order for a broker to participate in a competition, the group wishing to submit a broker must register with the Tournament Scheduler. The registration process is a simple web form to provide basic information about your group and broker. Once registered with the Tournament Scheduler you will be provided with an authentication token that your broker will use to communicate with the Tournament Scheduler. A common REST api will be provided soon that details the broker to Tournament Scheduler communication details.
+In order for a broker to participate in a competition, the group wishing to submit a broker must register with the Tournament Scheduler. The registration process is a simple web form to provide basic information about your group and broker. Once registered with the Tournament Scheduler you will be provided with an authentication token that your broker will use to communicate with the Tournament Scheduler. This token must be copied into the configuration file of the broker. If you are using the core classes from the sample broker, the token is the value of the property ```samplebroker.core.powerTacBroker.authToken```.
 
-In the context of a tournament a broker will connect to the Tournament Scheduler via the common REST api and receive the information relevant to its next game such as:
+In a tournament setting, brokers do not log in directly to a simulation server, because there may be a number of servers running different games, and they will very likely exit and be restarted between games. Instead, brokers will connect to the Tournament Scheduler via a REST api and request to be connected to a game. In general, there will not be a game waiting for this broker, and so the broker will be asked to delay for some period and try again. Once a game is ready for the broker, the Tournament Scheduler will respond with the URL for the game server, as well as the name of the queue on which the broker must listen for messages from the server. The broker must then send the ```BrokerAuthentication``` message to the game server; the server's response to the login will be sent on this queue. This is outlined in the following timing diagram, in which http interactions are shown in blue, and jms interactions in red.
 
-* The URI of the server
-* The start time of the game
-* The timeout information to connect to the game
-* The authorization token to use will connecting to the server for this game
-
-Experiment communications are still being evaluated.
+[[figures/ts-broker-login.png|alt="tournament scheduler login"|align="center"]]
 
 # Game Visualization
 
