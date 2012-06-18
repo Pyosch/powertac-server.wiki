@@ -1,0 +1,705 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="744.09448819"
+   height="1052.3622047"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.47 r22583"
+   sodipodi:docname="ts-broker-login.svg"
+   inkscape:export-filename="/home/jcollins/development/powertac/powertac-server.wiki/figures/ts-broker-login.png"
+   inkscape:export-xdpi="100"
+   inkscape:export-ydpi="100">
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1"
+     inkscape:cx="194"
+     inkscape:cy="558"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:snap-global="false"
+     inkscape:window-width="1141"
+     inkscape:window-height="929"
+     inkscape:window-x="1393"
+     inkscape:window-y="43"
+     inkscape:window-maximized="0" />
+  <defs
+     id="defs4">
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow1Lend"
+       style="overflow:visible;">
+      <path
+         id="path3678"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1.0pt;marker-start:none;"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective10" />
+    <inkscape:perspective
+       id="perspective3612"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3612-7"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3647"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3647-4"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4130"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-9"
+       style="overflow:visible">
+      <path
+         id="path3678-5"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       id="perspective4166"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-0"
+       style="overflow:visible">
+      <path
+         id="path3678-52"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1LendY"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow1LendY"
+       style="overflow:visible;">
+      <path
+         id="path4202"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="marker-start:none;stroke:#0056b7;stroke-width:1.0pt;fill:#0056b7;fill-rule:evenodd"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lendq"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow1Lendq"
+       style="overflow:visible;">
+      <path
+         id="path4284"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="marker-start:none;stroke:#0056b7;stroke-width:1.0pt;fill:#0056b7;fill-rule:evenodd"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend0"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow1Lend0"
+       style="overflow:visible;">
+      <path
+         id="path4369"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="marker-start:none;stroke:#0056b7;stroke-width:1.0pt;fill:#0056b7;fill-rule:evenodd"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       id="perspective4647" />
+    <marker
+       inkscape:stockid="Arrow1LendY"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1LendY-4"
+       style="overflow:visible">
+      <path
+         id="path4202-8"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill:#0056b7;fill-rule:evenodd;stroke:#0056b7;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       id="perspective4685" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-0-6"
+       style="overflow:visible">
+      <path
+         id="path3678-52-6"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       id="perspective4713" />
+    <marker
+       inkscape:stockid="Arrow1Lend0"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend0-5"
+       style="overflow:visible">
+      <path
+         id="path4369-6"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill:#0056b7;fill-rule:evenodd;stroke:#0056b7;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lendq"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lendq-3"
+       style="overflow:visible">
+      <path
+         id="path4284-3"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill:#0056b7;fill-rule:evenodd;stroke:#0056b7;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       id="perspective4762" />
+    <marker
+       inkscape:stockid="Arrow1LendY"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1LendY-0"
+       style="overflow:visible">
+      <path
+         id="path4202-83"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill:#0056b7;fill-rule:evenodd;stroke:#0056b7;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       id="perspective4794" />
+    <marker
+       inkscape:stockid="Arrow1Lend0"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend0-8"
+       style="overflow:visible">
+      <path
+         id="path4369-2"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill:#0056b7;fill-rule:evenodd;stroke:#0056b7;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       id="perspective4826" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-0-9"
+       style="overflow:visible">
+      <path
+         id="path3678-52-0"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend-0-9L"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-0-9L"
+       style="overflow:visible">
+      <path
+         id="path5325"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="marker-start:none;stroke:#dc0000;stroke-width:1pt;fill:#dc0000;fill-rule:evenodd"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       id="perspective5487"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective5512"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend-0-9L"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-0-9L-6"
+       style="overflow:visible">
+      <path
+         id="path5325-8"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill:#dc0000;fill-rule:evenodd;stroke:#dc0000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <inkscape:perspective
+       id="perspective5552"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-0-1"
+       style="overflow:visible">
+      <path
+         id="path3678-52-2"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+  </defs>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#d1ff64;fill-opacity:1;stroke:#000000;stroke-width:0.29199052;stroke-miterlimit:10;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2816"
+       width="66.208008"
+       height="26.20801"
+       x="56.895996"
+       y="230.25818" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="59.374023"
+       y="247.09021"
+       id="text3590"><tspan
+         sodipodi:role="line"
+         id="tspan3592"
+         x="59.374023"
+         y="247.09021"
+         style="font-size:11px">bob:Broker</tspan></text>
+    <rect
+       style="fill:#d1ff64;fill-opacity:1;stroke:#000000;stroke-width:0.30061364;stroke-miterlimit:10;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2816-6"
+       width="70.199387"
+       height="26.199387"
+       x="208.90031"
+       y="230.2625" />
+    <rect
+       style="fill:#d1ff64;fill-opacity:1;stroke:#000000;stroke-width:0.29199052;stroke-miterlimit:10;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2816-8"
+       width="66.208008"
+       height="26.20801"
+       x="368.896"
+       y="230.25818" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="211.44043"
+       y="240.6864"
+       id="text3594"><tspan
+         sodipodi:role="line"
+         id="tspan3596"
+         x="211.44043"
+         y="240.6864"
+         style="font-size:11px">Tournament</tspan><tspan
+         sodipodi:role="line"
+         x="211.44043"
+         y="254.4364"
+         id="tspan3598"
+         style="font-size:11px">Scheduler</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="375.08813"
+       y="247.09021"
+       id="text3600"><tspan
+         sodipodi:role="line"
+         id="tspan3602"
+         x="375.08813"
+         y="247.09021"
+         style="font-size:11px">Simulator</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:6,6;stroke-dashoffset:0"
+       d="m 91,257.36218 0,257"
+       id="path3637" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:6, 6;stroke-dashoffset:0"
+       d="m 245,256.86218 0,257"
+       id="path3637-0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:6, 6;stroke-dashoffset:0"
+       d="m 402,258.86218 0,257"
+       id="path3637-4" />
+    <path
+       style="stroke-linejoin:miter;marker-end:url(#Arrow1Lendq);stroke-opacity:1;stroke:#0056b7;stroke-linecap:butt;stroke-width:1px;fill:none"
+       d="m 89,285.36218 155,0"
+       id="path3670" />
+    <path
+       style="stroke-linejoin:miter;marker-end:url(#Arrow1Lend0);stroke-opacity:1;stroke-dashoffset:0;stroke:#0056b7;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:4, 4;stroke-width:1;fill:none"
+       d="m 245.5,304.36218 -155,0"
+       id="path3670-0" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="134"
+       y="282.36218"
+       id="text4150"><tspan
+         sodipodi:role="line"
+         id="tspan4152"
+         x="134"
+         y="282.36218">login(un, pw)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="136"
+       y="301.36218"
+       id="text4154"><tspan
+         sodipodi:role="line"
+         id="tspan4156"
+         x="136"
+         y="301.36218">delay(n sec)</tspan></text>
+    <path
+       style="fill:none;stroke:#0056b7;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1LendY)"
+       d="m 400.5,322.36218 -155,0"
+       id="path3670-8" />
+    <text
+       id="text4435"
+       y="319.36218"
+       x="303"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       xml:space="preserve"><tspan
+         y="319.36218"
+         x="303"
+         id="tspan4437"
+         sodipodi:role="line">end(n-1)</tspan></text>
+    <text
+       id="text4439"
+       y="287.36218"
+       x="422"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       xml:space="preserve"><tspan
+         y="287.36218"
+         x="422"
+         id="tspan4441"
+         sodipodi:role="line">previous game ends</tspan></text>
+    <path
+       id="path4443"
+       d="m 441,291.36218 -35,29"
+       style="fill:none;stroke:#000000;stroke-width:0.50000000000000000;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#Arrow1Lend-0)" />
+    <path
+       style="fill:none;stroke:#0056b7;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1LendY)"
+       d="m 246.5,352.36218 155,0"
+       id="path3670-8-9" />
+    <text
+       id="text4667"
+       y="350.36218"
+       x="308"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       xml:space="preserve"><tspan
+         y="350.36218"
+         x="308"
+         id="tspan4669"
+         sodipodi:role="line">start(n)</tspan></text>
+    <text
+       id="text4671"
+       y="318.36218"
+       x="439"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       xml:space="preserve"><tspan
+         y="318.36218"
+         x="439"
+         id="tspan4673"
+         sodipodi:role="line">start game that</tspan><tspan
+         id="tspan4675"
+         y="330.86218"
+         x="439"
+         sodipodi:role="line">includes bob</tspan></text>
+    <path
+       id="path4443-8"
+       d="m 439.5,321.86218 -35,29"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Lend-0)" />
+    <path
+       style="fill:none;stroke:#0056b7;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lendq)"
+       d="m 89.75,419.91101 155,0"
+       id="path3670-85" />
+    <path
+       style="fill:none;stroke:#0056b7;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0;marker-end:url(#Arrow1Lend0)"
+       d="m 246.25,438.91101 -155,0"
+       id="path3670-0-4" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="134.75"
+       y="416.91101"
+       id="text4150-1"><tspan
+         sodipodi:role="line"
+         id="tspan4152-3"
+         x="134.75"
+         y="416.91101">login(un, pw)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="126.75"
+       y="435.91101"
+       id="text4154-2"><tspan
+         sodipodi:role="line"
+         id="tspan4156-9"
+         x="126.75"
+         y="435.91101">accept(url, qName)</tspan></text>
+    <path
+       style="fill:none;stroke:#0056b7;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1LendY)"
+       d="m 400.5,375.36218 -155,0"
+       id="path3670-8-3" />
+    <text
+       id="text4782"
+       y="373.36218"
+       x="299"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       xml:space="preserve"><tspan
+         y="373.36218"
+         x="299"
+         id="tspan4784"
+         sodipodi:role="line">getConfig()</tspan></text>
+    <path
+       style="fill:none;stroke:#0056b7;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0;marker-end:url(#Arrow1Lend0)"
+       d="m 246.5,400.36218 155,0"
+       id="path3670-0-3" />
+    <text
+       id="text4814"
+       y="398.36218"
+       x="291"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       xml:space="preserve"><tspan
+         y="398.36218"
+         x="291"
+         id="tspan4816"
+         sodipodi:role="line">configuration</tspan></text>
+    <path
+       id="path4443-8-0"
+       d="m 438.5,369.86218 -35,29"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Lend-0)" />
+    <text
+       id="text4846"
+       y="365.36218"
+       x="437"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       xml:space="preserve"><tspan
+         y="365.36218"
+         x="437"
+         id="tspan4848"
+         sodipodi:role="line">includes  names</tspan><tspan
+         id="tspan4850"
+         y="377.86218"
+         x="437"
+         sodipodi:role="line">and queue names</tspan><tspan
+         id="tspan4856"
+         y="390.36218"
+         x="437"
+         sodipodi:role="line">for brokers</tspan></text>
+    <path
+       id="path4858"
+       d="m 402,413.36218 38,0 0,24 -38,0"
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-0-9)" />
+    <text
+       id="text5068"
+       y="410.36218"
+       x="418"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       xml:space="preserve"><tspan
+         y="410.36218"
+         x="418"
+         id="tspan5070"
+         sodipodi:role="line">create queues</tspan></text>
+    <path
+       id="path5072"
+       d="m 90,476.36218 311,0"
+       style="stroke-linejoin:miter;marker-end:url(#Arrow1Lend-0-9L);stroke-opacity:1;stroke:#dc0000;stroke-linecap:butt;stroke-width:1px;fill:none" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="249.08008"
+       y="474.12097"
+       id="text4150-1-7"><tspan
+         sodipodi:role="line"
+         id="tspan4152-3-0"
+         x="249.08008"
+         y="474.12097">BrokerAuth(un, queueName)</tspan></text>
+    <path
+       id="path5072-5"
+       d="m 401.5,497.36218 -311,0"
+       style="fill:none;stroke:#dc0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-0-9L)" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="138"
+       y="495.36218"
+       id="text5532"><tspan
+         sodipodi:role="line"
+         id="tspan5534"
+         x="138"
+         y="495.36218">BrokerAccept</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="436"
+       y="462.36218"
+       id="text5536"><tspan
+         sodipodi:role="line"
+         id="tspan5538"
+         x="436"
+         y="462.36218">If auth fails, sim</tspan><tspan
+         sodipodi:role="line"
+         x="436"
+         y="474.86218"
+         id="tspan5540">creates queue,</tspan><tspan
+         sodipodi:role="line"
+         x="436"
+         y="487.36218"
+         id="tspan5542">sends BrokerReject,</tspan><tspan
+         sodipodi:role="line"
+         x="436"
+         y="499.86218"
+         id="tspan5572">deletes queue.</tspan></text>
+    <path
+       id="path4443-8-0-7"
+       d="m 438.5,466.86218 -35,29"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Lend-0)" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:#006ddc;stroke-opacity:1;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="60"
+       y="288.36218"
+       id="text5574"><tspan
+         sodipodi:role="line"
+         id="tspan5576"
+         x="60"
+         y="288.36218">http</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:#dc0000;stroke-opacity:1;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
+       x="64"
+       y="478.36218"
+       id="text5578"><tspan
+         sodipodi:role="line"
+         id="tspan5580"
+         x="64"
+         y="478.36218">jms</tspan></text>
+  </g>
+</svg>
