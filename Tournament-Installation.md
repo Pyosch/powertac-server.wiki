@@ -4,7 +4,7 @@
 ### Requirements:
 
 * Tournament Scheduler JSF Web Application
-* Apache Tomacat 7 
+* Apache Tomcat 7 
 * Apache Maven 3.X.X 
 * MySQL or equivalent dbms
 
