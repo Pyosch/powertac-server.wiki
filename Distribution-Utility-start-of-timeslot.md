@@ -13,6 +13,8 @@ The balancing market must satisfy three goals:
 
 The Balancing Market must be a separate plugin component, because a goal of the project is to test alternative market mechanisms. The result of running the market is a set of financial transactions against the individual Brokers, and a set of balancing actions against individual TariffSubscriptions.
 
+Update summer 2012: The [current implementation of the balancing market](Market-based-balancing-story) is integrated with the DU, but could be split out.
+
 ## Post financial transactions
 There are two types of transactions that must be posted, to be processed by the Accounting Service:
 
