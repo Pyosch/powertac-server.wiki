@@ -34,8 +34,8 @@
      inkscape:snap-global="false"
      inkscape:window-width="1141"
      inkscape:window-height="929"
-     inkscape:window-x="1393"
-     inkscape:window-y="43"
+     inkscape:window-x="1444"
+     inkscape:window-y="0"
      inkscape:window-maximized="0" />
   <defs
      id="defs4">
@@ -368,7 +368,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -556,13 +556,13 @@
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:Bitstream Charter"
-       x="126.75"
+       x="106.75"
        y="435.91101"
        id="text4154-2"><tspan
          sodipodi:role="line"
          id="tspan4156-9"
-         x="126.75"
-         y="435.91101">accept(url, qName)</tspan></text>
+         x="106.75"
+         y="435.91101">accept(url, brokerQ, serverQ)</tspan></text>
     <path
        style="fill:none;stroke:#0056b7;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1LendY)"
        d="m 400.5,375.36218 -155,0"
@@ -604,7 +604,7 @@
          y="365.36218"
          x="437"
          id="tspan4848"
-         sodipodi:role="line">includes  names</tspan><tspan
+         sodipodi:role="line">includes  broker names</tspan><tspan
          id="tspan4850"
          y="377.86218"
          x="437"
@@ -612,7 +612,7 @@
          id="tspan4856"
          y="390.36218"
          x="437"
-         sodipodi:role="line">for brokers</tspan></text>
+         sodipodi:role="line">for brokers and server</tspan></text>
     <path
        id="path4858"
        d="m 402,413.36218 38,0 0,24 -38,0"
@@ -640,7 +640,7 @@
          sodipodi:role="line"
          id="tspan4152-3-0"
          x="249.08008"
-         y="474.12097">BrokerAuth(un, queueName)</tspan></text>
+         y="474.12097">BrokerAuth(un, brokerQ)</tspan></text>
     <path
        id="path5072-5"
        d="m 401.5,497.36218 -311,0"
@@ -664,19 +664,19 @@
          sodipodi:role="line"
          id="tspan5538"
          x="436"
-         y="462.36218">If auth fails, sim</tspan><tspan
+         y="462.36218">Auth should fail only</tspan><tspan
          sodipodi:role="line"
          x="436"
          y="474.86218"
-         id="tspan5540">creates queue,</tspan><tspan
+         id="tspan4544">in case of late login,</tspan><tspan
          sodipodi:role="line"
          x="436"
          y="487.36218"
-         id="tspan5542">sends BrokerReject,</tspan><tspan
+         id="tspan5572">because broker knows</tspan><tspan
          sodipodi:role="line"
          x="436"
          y="499.86218"
-         id="tspan5572">deletes queue.</tspan></text>
+         id="tspan4542">server queue name.</tspan></text>
     <path
        id="path4443-8-0-7"
        d="m 438.5,466.86218 -35,29"
