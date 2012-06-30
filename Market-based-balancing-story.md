@@ -30,7 +30,7 @@ The pricing of orders for broker A2 is as follows:
 
 [[figures/balancing-vcg.png|align=center]]
 
-This gives a price for broker A2 of (200*.08 + 980*.091 + 320*(.086 + .091)/2 + 240*(.091 + .096)/2)/1740 or .0896/kwh. This price applies to both b3 and the exercised portion of b5.
+This gives a price for broker A2 of (200 * .08 + 980 * .091 + 320 * (.086 + .091)/2 + 240 * (.091 + .096)/2)/1740 or .0896/kwh. This price applies to both b3 and the exercised portion of b5.
 
 These VCG prices ensure for a single (isolated) time slot that brokers cannot gain from pricing their orders higher or lower than their real costs, and that they often gain (and never lose) from placing orders for curtailment if they have any.
 
