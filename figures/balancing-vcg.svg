@@ -83,9 +83,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1.4142136"
-     inkscape:cx="264.35429"
-     inkscape:cy="728.10765"
+     inkscape:zoom="2.8284272"
+     inkscape:cx="312.43755"
+     inkscape:cy="764.8772"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -115,11 +115,13 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1">
-    <path
-       style="fill:#efecb3;stroke:#000000;stroke-width:0.50000000000000000;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:0.50000000000000000, 3;stroke-dashoffset:0;fill-opacity:1"
-       d="m 279.30718,331.82037 0,-78.48885 12.72792,0 0,-7.43503 11.75221,-5.67369 50.45777,-0.14409 13.42963,-4.18222 -0.68629,96.04521 -87.68124,-0.12133 z"
-       id="path4910"
-       sodipodi:nodetypes="ccccccccc" />
+    <rect
+       style="fill:#f7f5d5;fill-opacity:1;stroke:none"
+       id="rect5298"
+       width="85.931305"
+       height="95.477242"
+       x="279.88406"
+       y="236.47339" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;font-size:11"
        d="m 100,152.36218 0,200"
