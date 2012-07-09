@@ -1,8 +1,5 @@
 ### BrooksideHomes
-        A prototypical multicontracting consumer population of 30000 households in a suburban area 
-        with consumption peaking in the morning and evening. The aggregate capacity is generated 
-        using a timeseries forecasting model learned from a fine-grained model based on the MEREGIO 
-        project household model developed by Gottwalt, et al.
+A prototypical multicontracting consumer population of 30000 households in a suburban area with consumption peaking in the morning and evening. The aggregate capacity is generated using a timeseries forecasting model learned from a fine-grained model based on the MEREGIO project household model developed by Gottwalt, et al.
 
 ### CentervilleHomes
         A multicontracting consumer population of 20000 households that is similar to BrooksideHomes in many aspects. 
