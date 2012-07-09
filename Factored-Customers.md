@@ -2,7 +2,7 @@
 A prototypical multicontracting consumer population of 30000 households in a suburban area with consumption peaking in the morning and evening. The aggregate capacity is generated using a timeseries forecasting model learned from a fine-grained model based on the MEREGIO project household model developed by Gottwalt, et al.
 
 ### CentervilleHomes
-        A multicontracting consumer population of 20000 households that is similar to BrooksideHomes in many aspects. 
+A multicontracting consumer population of 20000 households that is similar to BrooksideHomes in many aspects. 
         There are three key distinctions: (i) the capacities for these customers are generated using a population 
         distribution model instead of a timeseries forecastign model, (ii) the capacities exhibit decision-theoretic 
         adaptive behavior whereby they adjust the time-shifting of capacities dynamically when presented with TOU tariffs, 
