@@ -122,7 +122,6 @@ Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases
    * For a module that depends on other modules, edit the pom.xml to depend on the release version, then commit.
    * Run `mvn release:prepare -DdevelopmentVersion=0.2.0-SNAPSHOT -DreleaseVersion=0.1.0` - this will prompt you for your gpg passphrase partway through.
    * Run `mvn release:perform` and again supply your passphrase if asked. At this point, the release should show up as staged on the Nexus server.
-   * Because the module is not yet released, you need to install it locally to support the next module. You do this by editing the version number in the pom.xml back to the release version, then running `mvn install`. Afterward, do a `git checkout -- pom.xml` to get back to the development version.
    * Edit the powertac dependencies in the pom.xml to the development version (0.2.0-SNAPSHOT in this case) and commit.
 1. Close and release all the modules using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
 1. Finally, update the version numbers in server-master/server-distribution/pom.xml. 
