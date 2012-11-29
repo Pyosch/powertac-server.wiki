@@ -30,9 +30,11 @@ Essentially this service will attempt to login to the tournament scheduler and o
 
 ## Running your broker
 
-If the properties options are set, the broker will automatically attempt to login. Type the following command:
+If the properties options are set correctly, the broker will automatically attempt to login. Details on the use of the broker's command-line arguments are included in the README file that comes with the sample-broker package. For a tournament login, you need to specify either a duration or a repeat-count so the broker will play in repeated games without manual intervention. To get the broker to play 50 games before stopping, the command is
 
-mvn exec:exec
+```
+mvn exec:exec -Dexec.args="--repeat-count 50"
+```
 
 ## Modifying an existing broker to work with the Tournament Scheduler
 As of 21 May 2012, the sample broker contains the necessary code to log in as described above. You can [pull it from github](../../sample-broker), or you can [grab the source bundle](https://github.com/downloads/powertac/powertac-server/sample-broker-0.6.0-SNAPSHOT.tgz). The changes from an earlier sample broker are in four places:
