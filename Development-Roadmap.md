@@ -12,7 +12,7 @@ This could be a wrapper for the logtool that uses the existing Visualizer
 
 ### Wind-park genco model
 
-### Storage model
+### [Storage model](Storage model)
 
 Needed as a foundation for an Electric Vehicle model
 
