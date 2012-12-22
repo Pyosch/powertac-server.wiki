@@ -10,6 +10,12 @@ Each entry should give name, location, role, and tasks they have committed to. P
 * Participating: Fall 2011 - 
 * Responsibilities: Visualizer development
 
+### Govert Buijs
+* Location: Rotterdam, Netherlands (Erasmus University)
+* Roles: Professional developer
+* Participating: Summer 2011 -
+* Responsibilities: Project web presence, Tournament Scheduler, Support
+
 ### Antonios Chrysopoulos
 * Location: Thessaloniki, Greece at Aristotle University of Thessaloniki (AUTH)
 * Roles: PhD Candidate in Electrical & Computer Engineering Faculty of Aristotle University of Thessaloniki (AUTH).Part of the implementation team.
@@ -35,6 +41,7 @@ Each entry should give name, location, role, and tasks they have committed to. P
 ### Shashank Pande
 * Location: Minneapolis, USA
 * Roles: Interested professional with energy-system experience
+* Participating: Fall 2011 -
 * Responsibilities: Wind-park genco model
 
 ### Vedran Podobnik
