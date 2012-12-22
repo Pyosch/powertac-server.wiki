@@ -17,3 +17,9 @@ Down-regulation can be accomplished by increasing the charge rate as long as cha
 
 ### Vehicle batteries and other disconnectable storage devices.
 When a vehicle is attached, it may have a non-zero charge level. The need to re-charge the battery to a given level at a given time can be modeled by manipulating the internal discharge rate and the visible allowable charge rate, and managing the capacity and charge level to represent the portion of stored energy that is available for external control (balancing or economic controls).
+
+### Tariff representation
+Lots of questions to be resolved:
+* Is a battery a PowerType?
+* If it is a Storage type, then is a water heater also a storage device?
+* Are there controllable capacities that are not storage devices?
