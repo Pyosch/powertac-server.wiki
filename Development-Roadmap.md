@@ -6,32 +6,19 @@ Therefore, we will try to manage by targeting individual stories. These represen
 
 ### Repast agent framework
 
-### Java agent framework
-
 ### Game viewer for recorded state
 
-### [New and updated customer models](Customer-models)
-This needs to be a major thrust of our preparation for the 2012 competition.
+This could be a wrapper for the logtool that uses the existing Visualizer
 
-### Web app for tournament scheduling
+### Storage model
 
-Example is the SCM tournament scheduler. Must include agent registration.
+Needed as a foundation for an Electric Vehicle model
 
-### [Generation and display of tournament results](Performance-summaries)
-
-When folks are watching games and tournaments, what can we show them about the relative performance of the agents?
+### Electric Vehicle model
 
 ### Web app for experiment scheduling
 
 Example is the MinneTAC experiment manager. This could probably be constructed as a stripped-down version of the tournament scheduler.
-
-### Web app for access to game data
-
-Usable for both long-term access to tournament results, and for experimental data
-
-### [Backend server controller for tournaments and experiments](Backend-server-controller)
-
-Example is the MinneTAC experiment manager. One possible tool for this is jenkins
 
 ### Genco model driven by real-world bid data, correlated with weather data
 
@@ -40,6 +27,23 @@ Example is the MinneTAC experiment manager. One possible tool for this is jenkin
 ### Long-term procurement contracts between brokers and gencos
 
 ## Completed Stories
+
+### Java agent framework
+
+### [New and updated customer models](Customer-models)
+This needs to be a major thrust of our preparation for the 2012 competition.
+
+### Web app for tournament scheduling
+
+Example is the SCM tournament scheduler. Must include agent registration.
+
+### [Backend server controller for tournaments and experiments](Backend-server-controller)
+
+Example is the MinneTAC experiment manager. One possible tool for this is jenkins
+
+### [Generation and display of tournament results](Performance-summaries)
+
+When folks are watching games and tournaments, what can we show them about the relative performance of the agents?
 
 ### Update Grails agent framework
 
