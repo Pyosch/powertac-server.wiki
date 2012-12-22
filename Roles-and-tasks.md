@@ -4,12 +4,6 @@ This is a place for team members to identify themselves and describe what they a
 
 Each entry should give name, location, role, and tasks they have committed to. Please sort by last name.
 
-### Mehdi Benyebka
-* Location: Minneapolis
-* Roles: MSSE Alum
-* Participating: Spring 2012 -
-* Responsibilities: Admin web-app for research deployment
-
 ### Jurica Babic
 * Location: Zagreb, Croatia (University of Zagreb)
 * Roles: Student under Vedran Podobnik
@@ -33,50 +27,21 @@ Each entry should give name, location, role, and tasks they have committed to. P
   * Project management (with Wolf)
   * Leader of the Minnesota Power TAC group
 
-### Josh Edeen
-* Location: Minneapolis, USA (Minnesota)
-* Roles: UofM undergrad student, working with Erik Onarheim
-* Participating: Fall 2010 -
-* Responsibilities:
-   * Weather model
-   * Tournament manager
-
-### Ryan Finneman
-* Location: Minneapolis, USA (Minnesota)
-* Roles: UofM grad student working on Power TAC
-* Participating: Fall 2010 -
-* Responsibilities: Physical Environment Model
-
 ### Wolf Ketter
 * Location: Rotterdam, Netherlands (RSM/Erasmus)
 * Roles: Co-founder of the project, with Carsten Block and John Collins; Associate Professor, RSM
 * Responsibilities: Project leadership, funding, publicity
 
-### Nguyen Nguyen
-* Location: Minneapolis
-* Roles: MSSE Alum
-* Participating: Spring 2011 -
-* Responsibilities: JMS communication, serialization, logfile management
-
-### Erik Onarheim
-* Location: Minneapolis, USA (Minnesota)
-* Roles: UofM student working on Power TAC.
-* Participating: Fall 2010 - 
-* Responsibilities:
-   * Weather Model
-   * Tournament Manager
+### Shashank Pande
+* Location: Minneapolis, USA
+* Roles: Interested professional with energy-system experience
+* Responsibilities: Wind-park genco model
 
 ### Vedran Podobnik
 * Location: Zagreb, Croatia (University of Zagreb)
 * Roles: Assistant professor at Department of Telecommunications, working on multi-agent systems, electronic markets and social networks.
 * Participating: Fall 2009 - 
 * Responsibilities: Visualizer design and implementation
-
-### Kailash Ramanathan
-* Location: University of Minnesota
-* Roles: Masters student
-* Participating: Spring 2012 -
-* Responsibilities: Tournament scheduling
 
 ### Prashant Reddy
 * Location: Pittsburgh, USA (Carnegie Mellon)
@@ -96,6 +61,12 @@ Each entry should give name, location, role, and tasks they have committed to. P
   * Implementation of the consumers simulation agents.
 
 # Alumni
+
+### Mehdi Benyebka
+* Location: Minneapolis
+* Roles: MSSE Alum
+* Participating: Spring 2012 -
+* Responsibilities: Admin web-app for research deployment
 
 ### Carsten Block
 * Location: Freiburg, Germany
@@ -135,6 +106,20 @@ Each entry should give name, location, role, and tasks they have committed to. P
   * Overall and server architecture (Grails version) and development
   * Demo broker agent
 
+### Josh Edeen
+* Location: Minneapolis, USA (Minnesota)
+* Roles: UofM undergrad student, working with Erik Onarheim
+* Participating: Fall 2010 -
+* Responsibilities:
+   * Weather model
+   * Tournament manager
+
+### Ryan Finneman
+* Location: Minneapolis, USA (Minnesota)
+* Roles: UofM grad student working on Power TAC
+* Participating: Fall 2010 -
+* Responsibilities: Physical Environment Model
+
 ### Christoph Flath
 * Location: Karlsruhe, Germany (KIT, FZI)
 * Roles: PhD student
@@ -150,6 +135,26 @@ Each entry should give name, location, role, and tasks they have committed to. P
 * Roles: MSc student at Department of Telecommunications working on Power TAC.
 * Participating: Fall 2010 - Summer 2011
 * Responsibilities: Visualizer design and implementation
+
+### Nguyen Nguyen
+* Location: Minneapolis
+* Roles: MSSE Alum
+* Participating: Spring 2011 -
+* Responsibilities: JMS communication, serialization, logfile management
+
+### Erik Onarheim
+* Location: Minneapolis, USA (Minnesota)
+* Roles: UofM student working on Power TAC.
+* Participating: Fall 2010 - 
+* Responsibilities:
+   * Weather Model
+   * Tournament Manager
+
+### Kailash Ramanathan
+* Location: University of Minnesota
+* Roles: Masters student
+* Participating: Spring 2012 -
+* Responsibilities: Tournament scheduling
 
 ### Daniel Schnurr
 * Location: Karlsruhe, Germany (KIT)
