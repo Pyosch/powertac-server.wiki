@@ -16,4 +16,4 @@ Up-regulation can be accomplished by reducing the charge rate, or by discharging
 Down-regulation can be accomplished by increasing the charge rate as long as charge level < capacity.
 
 ### Vehicle batteries and other disconnectable storage devices.
-When a vehicle is attached, it may have a non-zero charge level. The need to re-charge the battery to a given level at a given time can be modeled by manipulating the internal discharge rate, and managing the capacity and charge level to represent the portion of stored energy that is available for external control (balancing or economic controls).
+When a vehicle is attached, it may have a non-zero charge level. The need to re-charge the battery to a given level at a given time can be modeled by manipulating the internal discharge rate and the visible allowable charge rate, and managing the capacity and charge level to represent the portion of stored energy that is available for external control (balancing or economic controls).
