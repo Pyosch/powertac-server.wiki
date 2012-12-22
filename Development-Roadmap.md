@@ -10,6 +10,8 @@ Therefore, we will try to manage by targeting individual stories. These represen
 
 This could be a wrapper for the logtool that uses the existing Visualizer
 
+### Wind-park genco model
+
 ### Storage model
 
 Needed as a foundation for an Electric Vehicle model
