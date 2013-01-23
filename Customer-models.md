@@ -8,5 +8,6 @@ This is needed for further development of the balancing market in the DU.
 ## Enhanced customer behavior (preference model)
 
 ## Electric vehicles
-The may belong to household customers but their storage will be treated as a separate capacity (controllable). 
+They may belong to household customers but their storage will be treated as a separate capacity (controllable). 
 The tariff selection module will use the logit model used for the population models, parametrized for various degrees of rationality.
+The tariffs targeting to them will be charging tariffs and will look similar to the tariffs for controllable capacities.
