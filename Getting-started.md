@@ -4,8 +4,6 @@ The instructions on this page are for those who wish to operate the Power TAC se
 
 If you do not need source, you can operate the server from a [binary release or snapshot distribution](http://www.powertac.org/wiki/index.php/Getting_Started).
 
-Setup information is also available for the older [Grails version of the server](Getting-started-Grails).
-
 ## Prerequisites
 
 * Required software
@@ -30,6 +28,7 @@ There are 10 git modules that are needed to run the server, but you only need to
 
 * powertac-server: `git clone --recursive git://github.com/powertac/powertac-server.git` - this is the server and all its modules other than common. Inside the directory, there is a "master" pom.xml that maven uses to resolve dependencies for all the server components. If you are doing development or using the latest development branch, you need to get this installed in your local maven repo. You can do this with `cd powertac-server/server-master; mvn install`.
 * common: `git clone git://github.com/powertac/common.git` - you don't need this unless you want to look at the code or you need to make changes. Maven will download the binary for you when you build the server, or when you compile an agent that depends on it. You can make the server use your local version of common by calling `mvn install` on it, which will place it in your local maven repo.
+* server-distribution: This is needed only if you want to run the server from the command-line rather than from STS. Get it with `git://github.com/powertac/server-distribution.git`. To use it with a server source environment, you have to do a local install of the server modules.
 
 This process will give you read-only access to github for each module. Unless you are a committer in the project team, this is sufficient; you can still fork a repo, make changes, and request that your updates be pulled into the master branch. However, if you want full read-write access to github from the start, you can change the urls in .gitmodules before running the submodule-setup script, but it's probably easier to just blow away the individual component directories and replace them with read-write clones from github. 
 
