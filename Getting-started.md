@@ -66,7 +66,7 @@ The server runs the Power TAC simulation in two modes:
 
 If you want to use a web-based gui to control the server, you can download one additional module, the [Visualizer](https://github.com/powertac/visualizer). Documentation for using it are included with the sources.
 
-For most testing purposes, it makes more sense to run the server from the command line. The main class is `org.powertac.server.PowerTacServer` in the server-main project. Command-line arguments and other configuration details are described on the [[Server-configuration]] page.
+For most testing purposes, it makes more sense to run the server from the command line. The easiest way to do this is to use the [server-distribution](https://github.com/powertac/server-distribution) package, which contains a pom.xml that automates the process. Instructions are included in the package. Otherwise, the main class is `org.powertac.server.PowerTacServer` in the server-main project. Command-line arguments and other configuration details are described on the [[Server-configuration]] page.
 
 ### Setting up a run configuration in Eclipse/STS
 
