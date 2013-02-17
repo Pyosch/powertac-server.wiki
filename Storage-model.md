@@ -17,6 +17,7 @@ Some parameters apply to the device (or a population of devices) and some to the
 * Capacity Available apart from driving
 * Capacity need from driving needs in a 24h horizon
 
+
 ### Operation
 Up-regulation can be accomplished by reducing the charge rate, or by discharging if the max discharge rate is greater than zero. Charge rate can be below the internal discharge rate as long as charge level > 0.
 
@@ -24,6 +25,9 @@ Down-regulation can be accomplished by increasing the charge rate as long as cha
 
 ### Vehicle batteries and other disconnectable storage devices.
 When a vehicle is attached, it may have a non-zero charge level. The need to re-charge the battery to a given level at a given time can be modeled by manipulating the internal discharge rate and the visible allowable charge rate, and managing the capacity and charge level to represent the portion of stored energy that is available for external control (balancing or economic controls).
+
+Charging Availability represents the time intervals that the EV is close to a plug and needs to charge the battery. The battery can be charged up to the max charge rate or less, depending on the duration of the charging availability and the particular driving needs of the customer. Typically customers can charge when they are at home or at work.
+Discharging Availability represents the time intervals that the EV is close to a plug for discharging power back to the grid. The max discharge rate is determined by the max Capacity needed for driving, the Discharging Availability duration and mostly occurs when the customer - EV owner is at home. He may need to discharge part of his battery to offset household consumption during peak hours.
 
 ### Tariff representation
 Lots of questions to be resolved:
