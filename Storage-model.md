@@ -20,6 +20,9 @@ When a vehicle is attached, it may have a non-zero charge level. The need to re-
 
 ### Tariff representation
 Lots of questions to be resolved:
-* Is a battery a PowerType?
+* Is a battery a PowerType? Or is it just a consumption device with a curtailment capacity > 1?
 * If it is a Storage type, then is a water heater also a storage device?
 * Are there controllable capacities that are not storage devices?
+* How do we specify curtailment for a storage device, when it could be either production curtailment or consumption curtailment? Do we just allow negative values? Do we have to specify a range?
+* How do we specify tiered rates for storage devices? Are there separate production and consumption tiers?
+* Is an EV just a consumption device with a high curtailment factor? If so, then perhaps a solar array with an attached battery is a production device with a high curtailment factor.
