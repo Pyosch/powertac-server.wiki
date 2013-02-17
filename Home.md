@@ -29,8 +29,13 @@ Coding/Documentation guidelines, issue tracking, testing and committing code.
 
 ## [[Architecture]]
 
+## [[Models]]
+
 ## [[Roles and Tasks]]
 Who is working on what?
+
+## [[History]]
+Older content, mostly obsolete
 
 ## [[Server refactoring]]
 Ideas and discussion, leading to policy and process, for refactoring the Power TAC server away from Grails toward a Java/Spring platform. The refactoring was completed in late 2011, so this material is primarily of historical interest.
