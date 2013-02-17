@@ -12,10 +12,10 @@ Some parameters apply to the device (or a population of devices) and some to the
 
 
 ### Specific Parameters for Electric Vehicles
-*Charging Availability
-*Discharging Availability
-*Capacity Available apart from driving
-*Capacity need from driving needs in a 24h horizon
+* Charging Availability
+* Discharging Availability
+* Capacity Available apart from driving
+* Capacity need from driving needs in a 24h horizon
 
 ### Operation
 Up-regulation can be accomplished by reducing the charge rate, or by discharging if the max discharge rate is greater than zero. Charge rate can be below the internal discharge rate as long as charge level > 0.
