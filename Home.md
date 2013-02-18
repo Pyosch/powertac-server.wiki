@@ -24,10 +24,13 @@ Find out how to set up a development environment and hook up to the various tool
 Coding/Documentation guidelines, issue tracking, testing and committing code.
 
 ## [[Game Design|http://www.powertac.org/wiki/index.php/Game_Design]]
+Discussion of game design on the participant's wiki. Mostly older material.
 
 ## [[Architecture]]
+Details on the structure of the Power TAC software system.
 
 ## [[Models]]
+Information about the various models that are part of the Power TAC simulation
 
 ## [[Roles and Tasks]]
 Who is working on what?
