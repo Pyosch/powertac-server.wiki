@@ -30,6 +30,8 @@ Charging Availability represents the time intervals that the EV is close to a pl
 
 Discharging Availability represents the time intervals that the EV is close to a plug for discharging power back to the grid. The max discharge rate is determined by the max Capacity needed for driving, the Discharging Availability duration and mostly occurs when the customer - EV owner is at home. He may need to discharge part of his battery to offset household consumption during peak hours.
 
+The model evaluates the tariffs using the logit model used for the population models, for various rationality rates.
+
 ### Tariff representation
 Lots of questions to be resolved:
 * Is a battery a PowerType? Or is it just a consumption device with a curtailment capacity > 1?
