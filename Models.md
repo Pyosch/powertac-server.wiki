@@ -1,5 +1,8 @@
 Information about the various models in the Power TAC simulation.
 
+## Distribution Utility
+Includes the [Balancing Market](Market-based-balancing-story) and the [Default Broker].
+
 ## [[Customer models]]
 
 ## [[Wind park genco]]
