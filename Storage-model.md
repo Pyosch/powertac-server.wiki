@@ -40,3 +40,8 @@ Lots of questions to be resolved:
 * How do we specify curtailment for a storage device, when it could be either production curtailment or consumption curtailment? Do we just allow negative values? Do we have to specify a range?
 * How do we specify tiered rates for storage devices? Are there separate production and consumption tiers?
 * Is an EV just a consumption device with a high curtailment factor? If so, then perhaps a solar array with an attached battery is a production device with a high curtailment factor.
+
+### Proposal 1: Batteries are a kind of consumption
+Could we use consumption tariffs for batteries? A non-ideal battery loses some energy on every charge cycle, so the net power flow long-term is into the battery. Electric vehicles use most of the battery capacity for driving. 
+
+So one way to think about a storage tariff (including thermal storage) is to assume that there is a certain amount of power usage.
