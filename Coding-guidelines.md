@@ -3,7 +3,7 @@ This style guide is a set of suggestions for program layout and formatting. Unif
 
 Here are the most important highlights:
 
-   1. The basic indentation is two spaces. You should be able to get your editor to do that for you, but **please don't** set the tab length to two. Leave it at 8 so the code is correctly formatted in everyone's IDE and on the printer. In *IntelliJ IDEA*, configure your *Code Style > General* settings as follows: (check) Use the same settings for all file types. Tab size: 2, Indent: 2, Continuation indent: 4, Label indent: 0. Leave all other boxes unchecked.
+   1. The basic indentation is two spaces. You should be able to get your editor to do that for you, but **please don't** set the tab length to two. Leave it at 8 so the code is correctly formatted in everyone's IDE and on the printer. If you are using STS, you should configure the style with `powertac-server/powertac-style.xml` - you can import it under Window->Preferences->Java->CodeStyle->Formatter. In *IntelliJ IDEA*, configure your *Code Style > General* settings as follows: (check) Use the same settings for all file types. Tab size: 2, Indent: 2, Continuation indent: 4, Label indent: 0. Leave all other boxes unchecked.
    2. Package names are all lowercase, and preferably short - six characters or less.
    3. Variable and method names are camel-case, beginning with a lowercase letter. Don't use uppercase acronyms like RFQ in names - instead, use rfq at the beginning of a name, or Rfq in the middle.
    4. Short variable names like i or k should be used only for loop indices or other very limited scopes, and then only for scopes that are short enough to read without scrolling.
