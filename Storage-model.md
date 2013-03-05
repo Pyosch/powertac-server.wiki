@@ -32,6 +32,8 @@ Discharging Availability represents the time intervals that the EV is close to a
 
 The model evaluates the tariffs using the logit model used for the population models, for various rationality rates.
 
+The lowest State of Charge (SOC) for the battery is 20%. Lower than this percentage destroys the battery's lifetime.
+
 ### Tariff representation
 Lots of questions to be resolved:
 * Is a battery a PowerType? Or is it just a consumption device with a curtailment capacity > 1?
