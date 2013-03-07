@@ -44,9 +44,10 @@ Lots of questions to be resolved:
 * Is an EV just a consumption device with a high curtailment factor? If so, then perhaps a solar array with an attached battery is a production device with a high curtailment factor.
 
 ### Real World Tariff Examples
-1. * On peak rate: $ 0.18195 per KWh (9 am-11pm) Mon.-Fri.
-   * Off peak rate: $ 0.07695 per KWh (11pm-9 am) Mon.-Fri. & All day Sat., Sun.
-2. 
+1. **On peak** rate: $ 0.18195 per KWh (9 am-11pm) Mon.-Fri. **Off peak** rate: $ 0.07695 per KWh (11pm-9 am) Mon.-Fri. & All day Sat., Sun.
+2. $40 a month per vehicle (Limited to 250 customers)
+3. **Summer**: July 1- September 30, 10 p.m. to 6 a.m. 	$ 0.05648 kWh. **Winter**: October 1 - June 30, 10 p.m. to 6 a.m.
+4. **Off peak** rate: $ 0.16 per KWh (5 am-12pm & 6pm- 12am).  **On peak** rate: $ 0.26 per KWh (12pm-6 pm). **Super Off peak** $ 0.14 per KWh (12am-6 am)
 
 
 ### Proposal 1: Batteries are a kind of consumption
