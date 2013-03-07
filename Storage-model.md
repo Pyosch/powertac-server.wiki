@@ -43,6 +43,12 @@ Lots of questions to be resolved:
 * How do we specify tiered rates for storage devices? Are there separate production and consumption tiers?
 * Is an EV just a consumption device with a high curtailment factor? If so, then perhaps a solar array with an attached battery is a production device with a high curtailment factor.
 
+### Real World Tariff Examples
+1. * On peak rate: $ 0.18195 per KWh (9 am-11pm) Mon.-Fri.
+   * Off peak rate: $ 0.07695 per KWh (11pm-9 am) Mon.-Fri. & All day Sat., Sun.
+2. 
+
+
 ### Proposal 1: Batteries are a kind of consumption
 Could we use consumption tariffs for batteries? A non-ideal battery loses some energy on every charge cycle, so the net power flow long-term is into the battery. Electric vehicles use most of the battery capacity for driving. 
 
