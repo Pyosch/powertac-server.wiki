@@ -12,34 +12,46 @@
 
 1. First clone the repo with this command: 
 
-git clone git://github.com/powertac/powertac-tournament-scheduler.git
+    $ git clone git://github.com/powertac/powertac-tournament-scheduler.git
 
-2. Open src/main/resources/tournament.properties and modify your database connection parameters to fit your local configuration. (Ignore the fileUploadLocation, weatherServerLocation, and destination parameters for now). Currently the only dbms officially supported is MySQL.
+2. Create a directory where all TS-related files will stored (each type in their own sub-dir).<br/>
+The TS needs directories for storing logs, boots, and poms. It's convenient to put those in the same parent dir. In this parent, create 'boot', 'log' and 'pom'. It might be helpful to create another dir for the TS-log files (see 3, log4j.properties).
 
-3. Open your pom.xml and navigate to this portion:
+3. Copy all 3 files in src/main/resources/ without the .template extension.<br/>
+ In hibernate.cfg.xml change the hibernate.connection.username and -password, and change the hibernate.connection.url if needed. Currently the only dbms officially supported is MySQL.<br/><br/>
+ In log4j.properties, change to location for log4j.appender.File.File and log4j.appender.Hibernate.File.<br/><br/>
+ In tournament.properties, set the parameters for your Jenkins install.<br/>
+Leave user/pass empty if your install doesn't require authentication.<br/>
+If you want notifications when boots or sims are stuck, you have to enter the recipients email address in 'scheduler.mailRecipient'. In order for the TS to be able to send mail, create a Gmail account, and enter the user/pass.<br/>
+Change the boot/log/pom locations to the locations defined under 2.<br/>
+The rest of the settings probably don't need editing.
 
-...
-<groupId>org.codehaus.mojo</groupId>
- <artifactId>tomcat-maven-plugin</artifactId>
-   <configuration>
-	<url>http://localhost:8080/manager/text</url>
-	<username>admin</username>
-	<password>admin</password>
-	<path>/TournamentScheduler</path>
-   </configuration>
-...
+4. Open your pom.xml and navigate to this portion:
+
+    ```<groupId>org.apache.tomcat.maven</groupId>
+      <artifactId>tomcat7-maven-plugin</artifactId>
+      <version>2.0</version>
+      <configuration>
+        <url>http://localhost:8080/manager/text</url>
+        <username>admin</username>
+        <password>admin</password>
+        <path>/TournamentScheduler</path>
+        <update>true</update>
+      </configuration>```
 
 Note that this is your tomcat script username and password, change these to something more secure. Leave the path element alone.
 
 ### Step 2: Install the Powertac Tournament Scheduler Database
 
-1. In the top-level directory of the Tournament Scheduler there is file called make-powertac-db.sql, this file contains all of the table definitions used by the Tournament Scheduler.
+1. Create a db 'tourney', or the name that's in hibernate.cfg.xml.
 
-2. You can import the database and table definitions with the following command:
+    $ mysqladmin create tourney -u _yourdbusername_ -p
 
-mysql -u _yourdbusername_ -h _yourdbhostname_ -p < make-powertac-db.sql
+Give the required privileges to the user as defined in hibernate.cfg.xml.
 
-This command will prompt you for your database password for this particular user. Type your password and press enter, if no errors occur the tables have been successfully defined.
+2. In the top-level directory of the Tournament Scheduler there is file called make-powertac-db.sql, this file contains all of the table definitions used by the Tournament Scheduler. You can import the database and table definitions with the following command:
+
+    $ mysql -u _yourdbusername_ -p < make-powertac-db.sql
 
 ### Step 3: Set up Tomcat
 
@@ -49,13 +61,13 @@ This command will prompt you for your database password for this particular user
 
 3. Once you have replaced the script run the following command:
 
-chmod 770 startup.sh
+    $ chmod 770 startup.sh
 
 4. Navigate to {Tomcat}/conf/tomcat-users.xml and replace it with {Tournament-Scheduler}/install/tomcat-users.xml.
 
 5. Once you have replaced the xml file run the following command:
 
-chmod 670 tomcat-users.xml
+    $ chmod 670 tomcat-users.xml
 
 6. Open up tomcat-users.xml, set your username and password the same as the username and password values located in your pom.xml file.
 
@@ -67,7 +79,7 @@ chmod 670 tomcat-users.xml
 
 1. If you have set everything up correctly the command to deploy the Tournament Scheduler is very easy. Simple type the following command:
 
-mvn tomcat:redeploy
+    $ mvn tomcat7:deploy
 
 This will deploy the Tournament Scheduler to http://localhost:8080/TournamentScheduler/
 
@@ -75,7 +87,9 @@ This will deploy the Tournament Scheduler to http://localhost:8080/TournamentSch
 
 ### Step 5: Install Jenkins 
 
-1. Run the script called "install-jenkins.sh" located in the {Tournament-Scheduler}/install directory. Note you must have an instance of Apache Tomcat 7 running for this script to succeed. This script takes three command line arguments ./install-jenkins.sh {apache-tomcat-turl:8080} {apache-username} {apache-password}.
+1. Run the script called "install-jenkins.sh" located in the {Tournament-Scheduler}/install directory. Note you must have an instance of Apache Tomcat 7 running for this script to succeed. This script optionally takes three command line arguments. Without arguments localhost without authentication will be used.
+
+    $ ./install-jenkins.sh {apache-tomcat-turl:8080} {apache-username} {apache-password}.
 
 2. Once Jenkins is up and running navigate to the following url:
 
@@ -85,7 +99,7 @@ http://localhost:8080/jenkins/
 
 4. Click on "Manage Plugins"
 
-5. Search Available Plugins for the "NodeLabel Parameter Plugin" and install it without restart.
+5. Search Available Plugins for the "NodeLabel Parameter Plugin" and the "Throttle Concurrent Builds Plugin". Install it without restart.
 
 6. Click on "Manage Jenkins" again.
 
@@ -101,7 +115,4 @@ http://localhost:8080/jenkins/
 
 1. Located the {Tournament-Scheduler}/install/configure-jenkins.sh script and run it. This script takes one command line argument ./configure-jenkins.sh {apache-url:8080} (Usually localhost:8080)
 
-2. Navigate to http://localhost:8080/jenkins/ and ensure that a new job was created called "start-server-instance"
-
-### Step 7: Tournament Scheduler Set Up
-
+2. Navigate to http://localhost:8080/jenkins/ and ensure that 4 new jobs were created, called "start-sim-server", "start-boot-server", "abort-server-instance" and "kill-server-instance".
