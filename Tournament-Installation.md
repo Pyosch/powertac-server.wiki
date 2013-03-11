@@ -43,11 +43,11 @@ Note that this is your tomcat script username and password, change these to some
 
 ### Step 2: Install the Powertac Tournament Scheduler Database
 
-1. Create a db 'tourney', or the name that's in hibernate.cfg.xml.
+1. Create a db 'tourney', or the name that's in hibernate.cfg.xml.<br/>
+Give the required privileges to the user as defined in hibernate.cfg.xml.
 
     $ mysqladmin create tourney -u _yourdbusername_ -p
 
-Give the required privileges to the user as defined in hibernate.cfg.xml.
 
 2. In the top-level directory of the Tournament Scheduler there is file called make-powertac-db.sql, this file contains all of the table definitions used by the Tournament Scheduler. You can import the database and table definitions with the following command:
 
@@ -71,17 +71,15 @@ Give the required privileges to the user as defined in hibernate.cfg.xml.
 
 6. Open up tomcat-users.xml, set your username and password the same as the username and password values located in your pom.xml file.
 
-<user username="admin" password="admin" roles="admin-gui,manager-gui,manager-script"/>
+    ```<user username="admin" password="admin" roles="admin-gui,manager-gui,manager-script"/>```
 
 7. Now you may start tomcat, navigate to {Tomcat}/bin/startup.sh and run it. To test if you have succeed navigate to http://localhost:8080/ to see the tomcat splash page.
 
 ### Step 4: Deploy the Tournament Scheduler WebApp
 
-1. If you have set everything up correctly the command to deploy the Tournament Scheduler is very easy. Simple type the following command:
+1. If you have set everything up correctly the command to deploy the Tournament Scheduler is very easy. The following command will deploy the Tournament Scheduler to http://localhost:8080/TournamentScheduler/ :
 
     $ mvn tomcat7:deploy
-
-This will deploy the Tournament Scheduler to http://localhost:8080/TournamentScheduler/
 
 2. Ensure that you can navigate to the User Login screen in the Tournament Scheduler.
 
@@ -93,7 +91,7 @@ This will deploy the Tournament Scheduler to http://localhost:8080/TournamentSch
 
 2. Once Jenkins is up and running navigate to the following url:
 
-http://localhost:8080/jenkins/
+    http://localhost:8080/jenkins/
 
 3. Click on the "Manage Jenkins" link 
 
