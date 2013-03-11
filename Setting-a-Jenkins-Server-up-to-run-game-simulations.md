@@ -1,14 +1,20 @@
-by Philippe G S M Ribeiro -
-questions? problems? please email me at ribei017@umn.edu
+For questions or problems : [Powertac Developer List](http://power-tac-developers.975333.n3.nabble.com/)
 
 The use of the continuous integration tool Jenkins as a deployer and executer of Powertac games came as an idea within our group that turned out to be a great one. It saved a lot of time and simplified the problem greatly.
 
-# Installing Jenkins:
-<hr />
-I wrote a python script called installJenkins.py (download it here: [installJenkins.py](https://github.com/downloads/powertac/powertac-server/installJenkins.py)). As python is a cross platform, you can use any python version 2.6+. Place the script where you've like to have your Jenkins' home directory. The script will download the latest version of Jenkins and tomcat (which is needed to have a Jenkins server running locally). After the script finish its work, you have a Jenkins server running at your local machine at localhost:8080.
+# Installing Jenkins
+You need to have Apache Tomcat installed and working. These instructions were tested with 7.0.37.<br/>
+Download the latest version of [Jenkins](http://mirrors.jenkins-ci.org/war/latest/jenkins.war), and deploy it in Tomcat.<br/>
+You can deploy wars via Tomcats manager interface : http://localhost:8080/manager/html, under 'Deploy', 'WAR file to deploy'.<br/>
+A script in the install-dir of powertac-tournament-scheduler, install-jenkins.sh, does the download and deploy from the command line.<br/><br/>
 To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/)
 # Installing all the plugins necessary to run a game simulation:
 <ul>
+ <li> Node and Label parameter plugin </li>
+ <li> Throttle Concurrent Builds Plugin </li>
+
+
+
  <li> Jenkins Parameterized Trigger Plugin </li>
  <li> Jenkins Slave SetupPlugin </li>
  <li> Jenkins ssh plugin </li>
@@ -20,14 +26,22 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
 # Why do I need a Jenkins' Slave?
    The reason of using Jenkins' slave is there is not the need of having a Jenkins master server (a Jenkins installation) for every machine we want to deploy a competition. A Jenkins' slave can be thought as a "thread", which takes its own configuration, and can be deployed to a machine in other to perform a job. Using slaves allow the remote deployment of jobs, which can be performed in a different machine other than the "main" one where the central Jenkins server is installed. Another advantage of slaves is its setup simplicity, and it also can stay "online", waiting for another job to be deployed. Finally, there is not the need to create a different job for each slave: The slave can be reconfigured, and redeployed to the target machine. 
   For example, in your group's simulation, we have a central Jenkins server that has multiple jobs. Each job has a competition configuration, so it allows us to run multiple competitions at the same time. Each job is assigned to a machine, and that job is deployed through a slave. 
-# Setting a Jenkins Slave:
+# Setting up a Jenkins Slave:
    To set up a new Jenkins' slave (you need to log in if your Jenkins install requires a user/password):
   <ul>
      <li> In the main Jenkins tab go to "Manage Jenkins" (on the left) -> Manage Nodes -> New Node. </li>
      <li> Give the slave a name and select the option "Dumb Slave". </li>
-     <li> Fill out the form. Some places need to be correct configured. For "# of executors" give the value 1, "launch method" you should give the url of the machine in which that slave will execute in. In order to configure, give it the private key file instead of your username / password for secure sake. In "Availability" let as it is: "Keep this slave offline as much as possible". </li>
-     <li> You are done, and you have a slave ready to run competitions. </li>
+     <li> "# of executors" must be set to 2. </li>
+     <li> "Remote FS root" is the base directory for Jenkins files. </li>
+     <li> "Labels" must be set to 'machine'. </li>
+     <li> "Usage" must be set to 'Utilize this slave as much as possible'. </li>
+     <li> "Launch method" must be set to 'Launch slave agents on Unix machines via SSH'. </li>
+     <li> "Host" must be set the URL of the machine in which that slave will execute in. </li>
+     <li> In order to configure, give it the private key file instead of your username / password for secure sake. </li>
+     <li> "Availability" must be set to 'Keep this slave on-line as much as possible'. </li>
    </ul>
+
+You are done, and you have a slave ready to run competitions.
 # Creating a local repo:
    I advise you to create a local repo, different than ~/.m2 default repo that maven uses. It will simplify a lot of things latter, and make your simulations much more stable. Somewhere in your machine, create a directory that will be used by maven as the local repo for each competition. This location will be referenced to maven during the mvn exec phase, described in the next topic.
    I advice you to create a maven repository for each machine where the slave will run a job. The reason why is because each job may have a different configuration, so there may have different results. By doing so, you keep things separated and organized.
