@@ -15,6 +15,14 @@ To learn more about Jenkins, visit its webpage: [Jenkins](http://jenkins-ci.org/
 </ul>
 Click on "Manage Jenkins", "Manage Plugins", "Available". Select the plugins and install without restart.
 
+We also need to add a multi-project throttle category : click on "Manage Jenkins", "Configure System".<br/>
+Then under "Throttle Concurrent Builds", add :<br/>
+<ul>
+  <li>Category Name = game-server</li>
+  <li>Maximum Total Concurrent Builds = 0</li>
+  <li>Maximum Concurrent Builds Per Node = 1</li>
+</ul>
+
 # Configure Jenkins
 There's a script to install all 4 jobs needed for the TS to function, which takes an optional parameter : host:port. Without arguments localhost:8080 will be used.
 
