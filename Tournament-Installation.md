@@ -99,9 +99,15 @@ More detailed directions can be found [here](https://github.com/powertac/powerta
 
 5. Search Available Plugins for the "NodeLabel Parameter Plugin" and the "Throttle Concurrent Builds Plugin". Install it without restart.
 
-6. Click on "Manage Jenkins" again.
+6. Click on "Manage Jenkins", "Configure System".
+Then under "Throttle Concurrent Builds", add :
+<ul>
+  <li>Category Name = game-server</li>
+  <li>Maximum Total Concurrent Builds = 0</li>
+  <li>Maximum Concurrent Builds Per Node = 1</li>
+</ul><br/>
 
-7. Click on "Manage Nodes", and click "New Node"
+7. Click on "Manage Jenkins" again, click on "Manage Nodes", and click "New Node"
 
 8. We want to create "dumb nodes" which are remote machines to run sims and bootstraps on, we suggest that you don't use password authentication but ssh keys.
 
