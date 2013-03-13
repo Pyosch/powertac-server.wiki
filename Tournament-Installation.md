@@ -20,7 +20,7 @@ The TS needs directories for storing logs, boots, and poms. It's convenient to p
 3. Duplicate all 3 files in src/main/resources/ without the .template extension.
     - In hibernate.cfg.xml change the hibernate.connection.username and -password, and change the hibernate.connection.url if needed. Currently the only dbms officially supported is MySQL.<br/>
     - In log4j.properties, change the locations for log4j.appender.File.File and log4j.appender.Hibernate.File.<br/>
-    - In tournament.properties, set the parameters for your Jenkins install, leave user/pass empty if your install doesn't require authentication.<br/>
+    - In tournament.properties, set the parameters for your Jenkins install, leave user/token empty if your install doesn't require authentication.<br/>
 If you want notifications when boots or sims are stuck, you have to enter the recipients email address in 'scheduler.mailRecipient'. In order for the TS to be able to send mail, fill in the user/pass of Gmail account (best to create a new account).<br/>
 Change the boot/log/pom locations to the locations defined under 2.<br/>
 The rest of the settings probably don't need editing.<br/><br/>
