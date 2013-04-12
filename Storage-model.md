@@ -1,6 +1,4 @@
-Represents an energy-storage device with some ability to remotely control charging and/or discharging. This is the most flexible type of controllable capacity. The ideal storage device is a perfect battery, but many types of imperfect batteries should be representable, as well as thermal-storage devices. The basic difference between a battery and a thermal-storage device is that the thermal-storage device cannot be discharged to obtain electrical power, but its heat is used for some purpose (water or space heating, for example). It can store energy by increasing its temperature, and can "deliver" energy by allowing its temperature to fall.
-
-Storage can be a property of either a consumption device (like a water heater or an electric vehicle), or of a production device (like a solar array with a backup battery). Storage devices 
+Represents an energy-storage device with some ability to remotely control charging and/or discharging. This is the most flexible type of controllable capacity. The ideal storage device is a perfect battery, but many types of imperfect batteries should be representable, as well as thermal-storage devices. The basic difference between a battery and a thermal-storage device is that the thermal-storage device cannot be discharged to obtain electrical power, but its heat is used for some purpose (water or space heating, for example). It can store energy by increasing its temperature, and can "deliver" energy by allowing its temperature to fall. Of course, cold-storage facilities and cooling systems with chilled-water or ice reservoirs can fill the same purpose.
 
 ### Parameters
 Some parameters apply to the device (or a population of devices) and some to the intersection of devices and tariffs. This implies that population models must be subdivided by tariff, and the subdivisions will change when customers change tariffs.
@@ -10,8 +8,7 @@ Some parameters apply to the device (or a population of devices) and some to the
 * Max charge rate (kw)
 * Default charge rate (kw)
 * Max discharge rate (kw)
-* Internal discharge rate (kw) - this is zero for an ideal battery
-
+* Internal discharge rate (kw) - this is zero for an ideal battery, and can also represent the rate of heat loss for a thermal storage device.
 
 ### Specific Parameters for Electric Vehicles
 * Charging Availability
@@ -30,17 +27,17 @@ When a vehicle is attached, it may have a non-zero charge level. The need to re-
 
 Charging Availability represents the time intervals that the EV is close to a plug and needs to charge the battery. The battery can be charged up to the max charge rate or less, depending on the duration of the charging availability and the particular driving needs of the customer. Typically customers can charge when they are at home or at work.
 
-Discharging Availability represents the time intervals that the EV is close to a plug for discharging power back to the grid. The max discharge rate is determined by the max Capacity needed for driving, the Discharging Availability duration and mostly occurs when the customer - EV owner is at home. He may need to discharge part of his battery to offset household consumption during peak hours.
+Discharging Availability represents the time intervals that the EV is close to a plug for discharging power back to the grid. The max discharge rate is determined by the max Capacity needed for driving, the Discharging Availability duration and mostly occurs when the customer - EV owner is at home. A household may decide to discharge part of its EV battery to offset household consumption during peak hours, depending on short-term expectations for energy prices.
 
 The model evaluates the tariffs using the logit model used for the population models, for various rationality rates.
 
-The lowest State of Charge (SOC) for the battery is 20%. Lower than this percentage destroys the battery's lifetime.
+The lowest State of Charge (SOC) for the battery is 20%. Lower than this percentage destroys the battery's lifetime. (Where does this come from? Do we need to represent it, or can we just derate battery capacity by 20%?)
 
 ### Tariff representation
 Lots of questions to be resolved:
-* Is a battery a PowerType? Or is it just a consumption device with a curtailment capacity > 1?
+* Is a battery a PowerType? Or is it just a consumption device with a curtailment capacity range < 0 and > 1?
 * If it is a Storage type, then is a water heater also a storage device?
-* Are there controllable capacities that are not storage devices?
+* Are there controllable capacities that are not storage devices? For example, could laundry or some types of industrial equipment be curtailable?
 * How do we specify curtailment for a storage device, when it could be either production curtailment or consumption curtailment? Do we just allow negative values? Do we have to specify a range?
 * How do we specify tiered rates for storage devices? Are there separate production and consumption tiers?
 * Is an EV just a consumption device with a high curtailment factor? If so, then perhaps a solar array with an attached battery is a production device with a high curtailment factor.
@@ -57,8 +54,10 @@ Could we use consumption tariffs for batteries? A non-ideal battery loses some e
 
 We already have the curtailment mechanism to allow the broker (or the DU) to exercise remote control. So far, we have treated curtailment as a fraction 0 <= _c_ <= 1. If _c_ = 0, then remote control is not supported. Otherwise, it's the proportion of power that would have been used in the current timeslot that can be moved to the following timeslot. Standard off-peak programs typically have _c_ = 1; they can turn off your power for several hours.
 
-One way to think about a storage tariff (including thermal storage) is to assume that there is a certain amount of power usage on some schedule determined by the model, and that curtailment can be positive or negative. In other words, -1 <= _c_ <= 1; with _c_ = -1, the battery is charging at the maximum rate, until it's full. With _c_ = 1, it's discharging at the maximum rate, until it's empty. This would also work for a thermal storage device -- a negative curtailment would pour energy into the device, raising (for a heater) or lowering (for a refrigerator) its temperature, within the temperature range set by the model. The difference is that you cannot get electrical energy back out of a thermal storage device, you have to wait until the thermal energy is used by whatever process it's connected to (someone runs a dishwasher, for example). So a positive curtailment does not get energy out, it just reduces consumption.
+One way to think about a storage tariff (including thermal storage) is to assume that there is a certain amount of power usage on some schedule determined by the model, and that curtailment can be positive or negative. In other words, -1 <= _c_ <= 1; with _c_ = -1, the battery can be made to charge at its maximum rate, until it's full. With _c_ = 0, it charges if it needs to at some default rate. With _c_ = 1, it's prevented from charging. With _c_ > 1, it is discharging into the grid until it's empty or until it reaches the minimum charge determined by the owner's preferences. If the max charge rate is equal to the max discharge rate, then the range could be -1 <= _c_ <= +2, and smaller ranges would indicate partial access to the charging/discharging capacity.
+
+This would also work for a thermal storage device -- a negative curtailment would pour energy into the device, raising (for a heater) or lowering (for a refrigerator) its temperature, within the temperature range set by the model. The difference is that you cannot get electrical energy back out of a thermal storage device, you have to wait until the thermal energy is used by whatever process it's connected to (someone runs a dishwasher, for example). But what's the range? If _c_ = 1.0 just shuts off the power, then does _c_ = -1.0 dump power in as fast as the device can take energy?
 
 The exact definition of curtailment is in the CapacityControl, TariffSubscription, and Customer model. Their interactions to support economic and balancing control are [fairly well documented](Capacity-control).
 
-The final issue (for now) is how the customer pays for power and what benefits are provided for allowing external control. Currently, the model is that customers get a discount on the consumption rate in exchange for permitting curtailment. This scheme does not seem appropriate for a battery, or for negative curtailments. One possibility is to simply use periodic payments - just pay the customer by the month for the privilege of using curtailment. Another would be to pay for negative curtailments by the kwh. The fixed payment approach is probably not practical for EVs if customers want to control how much curtailment is used. It might also be possible to compute a discount as a ratio of negative curtailments to actual usage. Are there any real-world models for this?
+The final issue (for now) is how the customer pays for power and what benefits are provided for allowing external control. Currently, the model is that customers get a discount on the consumption rate in exchange for permitting curtailment. This scheme does not seem appropriate for a battery, or for negative curtailments. One possibility is to simply use periodic payments - just pay the customer by the month for the privilege of using curtailment. Another would be to pay for positive (up-regulation) curtailments by the kwh. The fixed payment approach is probably not practical for EVs if customers want to control how much curtailment is used. It might also be possible to compute a discount as a ratio of negative curtailments to actual usage. Are there any real-world models for this?
