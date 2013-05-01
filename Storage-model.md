@@ -60,4 +60,9 @@ This would also work for a thermal storage device -- a negative curtailment woul
 
 The exact definition of curtailment is in the CapacityControl, TariffSubscription, and Customer model. Their interactions to support economic and balancing control are [fairly well documented](Capacity-control).
 
+Ideally, a Broker would like to think of controllable capacity in terms of up-regulation (curtailing energy user or supplying additional energy) and down-regulation (increasing load). Brokers already get a 2-week energy-use profile for each customer in the bootstrap data. Perhaps the CustomerInfo could contain two additional numbers:
+* The maximum up-regulation energy it can supply in a timeslot, beyond the curtailment of its load. This would be zero for thermal storage, negative for a battery (because energy is flowing away from the customer).
+* The maximum down-regulation energy it can absorb in a timeslot, beyond its normal usage. This is charging
+a battery or dumping heat (or cold) into a thermal storage system.
+
 The final issue (for now) is how the customer pays for power and what benefits are provided for allowing external control. Currently, the model is that customers get a discount on the consumption rate in exchange for permitting curtailment. This scheme does not seem appropriate for a battery, or for negative curtailments. One possibility is to simply use periodic payments - just pay the customer by the month for the privilege of using curtailment. Another would be to pay for positive (up-regulation) curtailments by the kwh. The fixed payment approach is probably not practical for EVs if customers want to control how much curtailment is used. It might also be possible to compute a discount as a ratio of negative curtailments to actual usage. Are there any real-world models for this?
