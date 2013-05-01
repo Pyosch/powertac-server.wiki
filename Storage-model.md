@@ -1,3 +1,5 @@
+[_up_](Models)
+
 Represents an energy-storage device with some ability to remotely control charging and/or discharging. This is the most flexible type of controllable capacity. The ideal storage device is a perfect battery, but many types of imperfect batteries should be representable, as well as thermal-storage devices. The basic difference between a battery and a thermal-storage device is that the thermal-storage device cannot be discharged to obtain electrical power, but its heat is used for some purpose (water or space heating, for example). It can store energy by increasing its temperature, and can "deliver" energy by allowing its temperature to fall. Of course, cold-storage facilities and cooling systems with chilled-water or ice reservoirs can fill the same purpose.
 
 ### Parameters
@@ -61,7 +63,7 @@ One way to think about a storage tariff (including thermal storage) is to assume
 
 This would also work for a thermal storage device -- a negative curtailment would pour energy into the device, raising (for a heater) or lowering (for a refrigerator) its temperature, within the temperature range set by the model. The difference is that you cannot get electrical energy back out of a thermal storage device, you have to wait until the thermal energy is used by whatever process it's connected to (someone runs a dishwasher, for example, or the heat leaks back out). But what's the range? If _c_ = 1.0 just shuts off the power, then does _c_ = -1.0 dump energy in as fast as the device can take it?
 
-The exact definition of curtailment is in the CapacityControl, TariffSubscription, and Customer model. Their interactions to support economic and balancing control are [fairly well documented](Capacity-control).
+The exact definition of curtailment is in the CapacityControl, TariffSubscription, and Customer model. Their interactions to support economic and balancing control are [fairly well documented](Controllable-capacity).
 
 Ideally, a Broker would like to think of controllable capacity in terms of up-regulation (curtailing energy user or supplying additional energy) and down-regulation (increasing load). Brokers already get a 2-week energy-use profile for each customer in the bootstrap data. Perhaps the CustomerInfo could contain three additional numbers:
 * The maximum up-regulation energy it can supply in a timeslot, beyond the curtailment of its load. This would be zero for thermal storage, negative for a battery (because energy is flowing away from the customer).
