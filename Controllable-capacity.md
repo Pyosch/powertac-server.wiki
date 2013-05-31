@@ -1,14 +1,15 @@
 [_up_](Architecture)
 
 ## Definition
-Controllable capacity (called "demand management" in much of the literature) can represent production or consumption, and can behave on a spectrum from fully-discretionary to fully-shiftable. Customers may choose tariffs specifically designed for controllable capacities, or they may choose more general tariffs that do not provide for control.
+Controllable capacity (called "demand management" in much of the literature) can represent production or consumption, usually with some amount of (thermal or electrical) storage, and can behave on a spectrum from fully-discretionary to fully-shiftable. Customers may choose tariffs specifically designed for controllable capacities, or they may choose more general tariffs that do not provide for control.
 
 * **Discretionary capacity** is energy that can be used or produced if available/needed, otherwise not. A common example is a heat pump with a gas furnace as a backup. Another example might be a water pump that could be run using an electric motor or a diesel engine (or perhaps a windmill).
 * **Shiftable capacity** is capacity that can be shifted to a later timeslot, but total energy use over some time horizon is a function of customer needs and activities (and possibly weather). Batteries, either installed primarily for energy storage or as part of an electric vehicle, are shiftable, because they must be re-charged after being discharged. A solar array with auxiliary battery storage is an example of shiftable production capacity.
 
-Many shiftable capacities are at least partially discretionary, since a water heater uses less energy overall if the temperature of the water drops, both because less heat is lost through insulation, or because at least some of the water it delivers is at a lower temperature (although in many cases more is used to compensate). In the real world, shiftable capacities also vary in the time interval over which the shifted capacity is re-introduced, and in the maximum allowable interruption interval.
+Many shiftable capacities are at least partially discretionary, since a water heater uses less energy overall if the temperature of the water drops, partly because less heat is lost through insulation, and in some cases because at least some of the water it delivers is at a lower temperature (although in many cases more is used to compensate). In the real world, shiftable capacities also vary in the time interval over which the shifted capacity is re-introduced, and in the maximum allowable interruption interval. Brokers should assume that controllable capacity is virtually all shiftable.
 
-This treatment is still incomplete, because it does not deal with domain-derived constraints such as the maximum temperature swing for a thermal storage capacity, or the minimum and maximum charge for a battery. Perhaps these factors only matter for a bottom-up model. However, for at least the first iteration, _we will ignore this distinction_. Brokers should assume that controllable capacity is virtually all shiftable.
+At any given time, a controllable device is characterized by three quantities: The rate at which it
+desires to use energy, the maximum possible rate, and the minimum acceptable rate. In the simulation, this translates to the desired energy usage in kWh in a given timeslot, the maximum usage, and the minimum usage. 
 
 ## Roles
 Three roles interact in order to expose, operate, evaluate, and control controllable capacities: Customers, Brokers, and the Distribution Utility.
