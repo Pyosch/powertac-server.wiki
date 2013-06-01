@@ -30,7 +30,7 @@ Within each customer model, each type of power capacity that might _ever_ be sub
 Brokers are motivated to offer tariffs for interruptible capacity for two reasons:
 
 * to avoid balancing charges, a broker may authorize the DU to exercise controls just in case doing so would be beneficial to the broker. Such controls are called _balancing controls_.
-* to reduce wholesale power costs, a broker may directly exercise controls for a specific timeslot. These controls are called _economic controls_. An economic control for timeslot _n_ must be received by a customer before the customer model runs in timeslot _n_. Since the customer models run very close to the start of a timeslot, the broker should communicate economic controls before the end of timeslot _n_ - 1.
+* to reduce wholesale power costs, a broker may directly exercise controls for a specific timeslot. These controls are called _economic controls_. An economic control for timeslot _n_ must be received by a customer before the customer model runs in timeslot _n_. Since the customer models run very close to the start of a timeslot, the broker should communicate economic controls before the end of timeslot _n_-1.
 
 Of course, brokers must also factor in the future cost of customer inconvenience resulting from service interruptions. 
 
@@ -46,12 +46,12 @@ To support this suite of features, some representational and behavioral issues m
 1. We could enhance PowerType to carry such information, but that would break code that depends on testing equality of PowerType instances.
 1. We could restrict ourselves to strictly shiftable and strictly discretionary interruptible power types, but that would double the number of controllable power types. 
 1. We could create a new type that wraps the controllable power types and adds a property for shiftable proportion.
-1. We could ignore this issue for the time being.
+1. We could ask `customerInfo` to carry two additional pieces of information: the maximum up-regulation capacity per member, in kWh/timeslot, and the maximum down-regulation capacity per member. Up-regulation would be expressed as a positive value, down-regulation as a negative number.
 
-The first option, upgrading PowerType to carry information about shiftability, seems most practical and parsimonious, and easiest to understand, but until there are models with variable shiftability, we will defer this issue.
+Let's assume we adopt the last approach, adding information to the `CustomerInfo` type.
 
 ###Control events
-A new domain type needs to be defined, tentatively called `ControlEvent` with subtypes `EconomicControlEvent` and `BalancingControlEvent`. These would specify a tariff. In addition,
+A new domain type `ControlEvent` is defined, with subtypes `EconomicControlEvent` and `BalancingControlEvent`. These would specify a tariff. In addition,
 
 * an `EconomicControlEvent` would specify a proportion of total consumption or production to be curtailed in the following timeslot against the specified tariff. It would be issued by a Broker, and received by the tariff market to be applied in the subsequent timeslot by the customers subscribed to that tariff. These customers would be obliged to apply the specified capacity reduction to what they would have otherwise produced or consumed in that timeslot in the absence of the control.
 * a `BalancingControlEvent` would specify a quantity of energy in kwh (positive for production capacity, negative for consumption capacity) to be curtailed in the current timeslot, after the model has run. This would be originated by the DU, applied to the tariff, and sent to the broker. The tariff (or the tariff market) would distribute the reduction over the subscribed customers in proportion to their actual usage during the current timeslot, and it would issue the additional tariff transactions needed to account for the change. The per-customer reductions would then be communicated to customers in the form of additional balancing control events.
