@@ -12,7 +12,7 @@ At any given time, a controllable device is characterized by three quantities: T
 desires to use energy, the maximum possible rate, and the minimum acceptable rate. In the simulation, this translates to the desired energy usage in kWh in a given timeslot, the maximum usage, and the minimum usage. 
 
 ## Example
-The figure below should help ground these ideas. At time `start`, an electric vehicle customer arrives home and plugs in the vehicle, which has some remaining charge level in its battery labeled as `incoming`. The customer requires at least `outgoing` charge in the battery by time `end`. The battery has a maximum charge rate, and a maximum discharge rate. The green region shows the allowable state of charge starting at time `start` and ending whenever the customer unplugs the vehicle. The battery capacity can be controlled as long as its start of charge remains within the feasible region, and as long as the maximum charge and discharge rates are respected.
+The figure below should help ground these ideas. At time `start`, an electric vehicle customer arrives home and plugs in the vehicle, which has some remaining charge level in its battery labeled as `incoming`. The customer requires at least `outgoing` charge in the battery by time `end`. The battery has a maximum charge rate, and a maximum discharge rate. The green region shows the allowable state of charge starting at time `start` and ending whenever the customer unplugs the vehicle. The battery capacity can be controlled as long as its state of charge remains within the feasible region, and as long as the maximum charge and discharge rates are respected.
 
 [[figures/ev-charge-envelope.png]]
 
@@ -22,12 +22,12 @@ If the maximum charge rate is 5 kW, the maximum discharge rate is -5kW, and the 
 Three roles interact in order to expose, operate, evaluate, and control controllable capacities: Customers, Brokers, and the Distribution Utility.
 
 ### Customers
-have loads and sources that may be controllable, and they have preferences over convenience and energy prices that will affect their evaluations of tariff offerings that propose to exercise controls.
+Customers have loads and sources that may be controllable, and they have preferences over convenience and energy prices that will affect their evaluations of tariff offerings that propose to exercise controls.
 
 Within each customer model, each type of power capacity that might _ever_ be subscribed to a separate tariff must be separately metered and reported. Therefore, a household customer with an interruptible water heater will have two meters and must essentially behave as two customers, even when both are subscribed to the same tariff, although those two "virtual" customers may of course share other properties, such as preferences. This means that such a customer will always produce two TariffTransactions for energy usage in each timeslot.
 
 ### Brokers
-Brokers are motivated to offer tariffs for interruptible capacity for two reasons:
+Brokers are motivated to offer tariffs for controllable capacity for two reasons:
 
 * to avoid balancing charges, a broker may authorize the DU to exercise controls just in case doing so would be beneficial to the broker. Such controls are called _balancing controls_.
 * to reduce wholesale power costs, a broker may directly exercise controls for a specific timeslot. These controls are called _economic controls_. An economic control for timeslot _n_ must be received by a customer before the customer model runs in timeslot _n_. Since the customer models run very close to the start of a timeslot, the broker should communicate economic controls before the end of timeslot _n_-1.
@@ -35,26 +35,26 @@ Brokers are motivated to offer tariffs for interruptible capacity for two reason
 Of course, brokers must also factor in the future cost of customer inconvenience resulting from service interruptions. 
 
 ###The Distribution Utility
-In the real world, the Distribution Utility would most likely be responsible for actually exercising capacity controls, because it controls the physical infrastructure. Balancing controls are exercised _after_ the customer models run, which means that the DU must communicate the control message to the affected brokers as well as to the customers, which in turn will need to process them during the following timeslot. It must also issue additional tariff transactions for each affected tariff subscription, to correct for over or under-reporting in the original transactions. This is ultimately done through the tariff subscription API, but may require a new bit of API on the tariff, in order to allocate the control correctly across the tariff's individual subscriptions. In other words, because the balancing control specifies a number of kwh, the tariff must be responsible for computing and communicating the impact on individual customers.
+In the real world, the Distribution Utility would most likely be responsible for actually exercising capacity controls, because it controls the physical infrastructure. Balancing controls are exercised _after_ the customer models run, which means that the DU must communicate the control message to the affected brokers as well as to the customers, which in turn will need to process them during the following timeslot. It must also issue additional tariff transactions for each affected tariff subscription, to correct for over or under-reporting in the original transactions. This is primarily done through the tariff subscription API.
 
 ##Representation and behavior
-To support this suite of features, some representational and behavioral issues must be addressed.
+To support these features, some representational and behavioral issues must be addressed.
 
 ###Power types
-`CustomerInfo` currently holds a list of `PowerType` instances. These instances are selected from a set of pre-defined static instances, so that they are nearly indistinguishable from enumerations. There are interruptible PowerTypes, but no way currently to say anything about the extent to which an interruption would be shifted.
+`CustomerInfo` currently holds a `PowerType` instance, selected from a set of pre-defined static instances so that they are nearly indistinguishable from enumerations. There are interruptible PowerTypes, but no way currently to say anything about the extent to which an interruption would be shifted.
 
 1. We could enhance PowerType to carry such information, but that would break code that depends on testing equality of PowerType instances.
 1. We could restrict ourselves to strictly shiftable and strictly discretionary interruptible power types, but that would double the number of controllable power types. 
 1. We could create a new type that wraps the controllable power types and adds a property for shiftable proportion.
-1. We could ask `customerInfo` to carry two additional pieces of information: the maximum up-regulation capacity per member, in kWh/timeslot, and the maximum down-regulation capacity per member. Up-regulation would be expressed as a positive value, down-regulation as a negative number.
+1. We could ask `customerInfo` to carry two additional pieces of information: the maximum up-regulation capacity per member (most customer models represent populations, not individual customers), in kWh/timeslot, and the maximum down-regulation capacity per member. Up-regulation would be expressed as a positive value, down-regulation as a negative number.
 
-Let's assume we adopt the last approach, adding information to the `CustomerInfo` type.
+Let's assume we adopt the last approach, by adding information to the `CustomerInfo` type.
 
 ###Control events
 A new domain type `ControlEvent` is defined, with subtypes `EconomicControlEvent` and `BalancingControlEvent`. These would specify a tariff. In addition,
 
-* an `EconomicControlEvent` would specify a proportion of total consumption or production to be curtailed in the following timeslot against the specified tariff. It would be issued by a Broker, and received by the tariff market to be applied in the subsequent timeslot by the customers subscribed to that tariff. These customers would be obliged to apply the specified capacity reduction to what they would have otherwise produced or consumed in that timeslot in the absence of the control.
-* a `BalancingControlEvent` would specify a quantity of energy in kwh (positive for production capacity, negative for consumption capacity) to be curtailed in the current timeslot, after the model has run. This would be originated by the DU, applied to the tariff, and sent to the broker. The tariff (or the tariff market) would distribute the reduction over the subscribed customers in proportion to their actual usage during the current timeslot, and it would issue the additional tariff transactions needed to account for the change. The per-customer reductions would then be communicated to customers in the form of additional balancing control events.
+* an `EconomicControlEvent` specifies a proportional adjustment to controllable consumption or production capacity in the following timeslot against the specified tariff. It is issued by a Broker, and received by the tariff market to be applied in the subsequent timeslot by the customers subscribed to that tariff. These customers would be obliged to apply the specified capacity adjustment to what they would have otherwise produced or consumed in that timeslot in the absence of the control. The allowable range of adjustment depends on the characteristics of the load or source. For a thermal storage device such as a water heater or refrigeration system, values between 0 and 1 specify up-regulation (curtailment): 0 means full curtailment for the specified timeslot, 1 means no curtailment. Values between 1 and 2 specify down-regulation: a value of 2 means full down-regulation for the specified timeslot, with the consequence that additional thermal energy is stored beyond the customer's immediate needs. For battery storage, values between 0 and -1 call for up-regulation -- discharging the battery into the grid within the constraints imposed by the model.
+* a `BalancingControlEvent` specifies a quantity of energy in kwh (positive for production capacity, negative for consumption capacity) to be adjusted in the current timeslot, after the model has run. This would be originated by the DU, applied to the tariff, and sent to the broker. The tariff (or the tariff market) would distribute the reduction over the subscribed customers in proportion to their actual usage during the current timeslot, and it would issue the additional tariff transactions needed to account for the change. The per-customer reductions would then be communicated to customers in the form of additional balancing control events.
 
 Customers must implement the necessary logic to pick up and process the pending control events at the beginning of each timeslot. Because these events are all associated with tariff subscriptions, it makes sense to keep the queue of pending control events on the tariff subscription rather than forcing the customer models to build and manage the queue.
 
