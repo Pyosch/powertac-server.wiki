@@ -11,6 +11,10 @@ Many shiftable capacities are at least partially discretionary, since a water he
 At any given time, a controllable device is characterized by three quantities: The rate at which it
 desires to use energy, the maximum possible rate, and the minimum acceptable rate. In the simulation, this translates to the desired energy usage in kWh in a given timeslot, the maximum usage, and the minimum usage. 
 
+The figure below should help ground these ideas. At time `start`, an electric vehicle customer arrives home and plugs in the vehicle, which has some remaining charge level in its battery labeled as `incoming`. The customer requires at least `outgoing` charge in the battery by time `end`. The battery has a maximum charge rate, and a maximum discharge rate. The green region shows the allowable state of charge starting at time `start` and ending whenever the customer unplugs the vehicle. The battery capacity can be controlled as long as its start of charge remains within the feasible region, and as long as the maximum charge and discharge rates are respected.
+
+[[figures/ev-charge-envelope.png]]
+
 ## Roles
 Three roles interact in order to expose, operate, evaluate, and control controllable capacities: Customers, Brokers, and the Distribution Utility.
 
