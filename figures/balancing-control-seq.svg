@@ -13,7 +13,7 @@
    height="1052.3622047"
    id="svg2"
    version="1.1"
-   inkscape:version="0.47 r22583"
+   inkscape:version="0.48.3.1 r9886"
    sodipodi:docname="balancing-control-seq.svg"
    inkscape:export-filename="/home/jcollins/development/powertac/powertac-server.wiki/figures/balancing-control-seq.png"
    inkscape:export-xdpi="90.001099"
@@ -525,13 +525,13 @@
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="287"
+       x="259"
        y="148.36218"
        id="text5010"><tspan
          sodipodi:role="line"
          id="tspan5012"
-         x="287"
-         y="148.36218">getCurtailableUsage()</tspan></text>
+         x="259"
+         y="148.36218">getUpRegulationCapacity()</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
@@ -717,18 +717,22 @@
          style="font-size:12px">CapacityControl</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 558,279.36218 60,0 0,26 -60,0"
-       id="path4504-3" />
+       d="m 558,279.36218 68,0 0,26 -68,0"
+       id="path4504-3"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccc"
+       inkscape:export-xdpi="100.03"
+       inkscape:export-ydpi="100.03" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="569"
+       x="567"
        y="299.36218"
        id="text5188"><tspan
          sodipodi:role="line"
          id="tspan5190"
-         x="569"
-         y="299.36218">curtail()</tspan></text>
+         x="567"
+         y="299.36218">regulate()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
        d="m 669.5,368.32922 -111,0"
@@ -743,7 +747,7 @@
          sodipodi:role="line"
          id="tspan4000"
          x="572"
-         y="363.32922">getCurtailment()</tspan></text>
+         y="363.32922">getRegulation()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
        d="m 671.5,413.25256 -113,0"
@@ -788,6 +792,6 @@
          sodipodi:role="line"
          id="tspan5012-0"
          x="371"
-         y="168.72763">getMaxRemainingCurtailment()</tspan></text>
+         y="168.72763">getMaxUpRegulationCapacity()</tspan></text>
   </g>
 </svg>
