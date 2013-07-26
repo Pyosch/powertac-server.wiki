@@ -47,9 +47,9 @@ Don't forget to give the required privileges to the user as defined in hibernate
 
     $ mysqladmin create tourney -u _yourdbusername_ -p
 
-2. In the top-level directory of the Tournament Scheduler there is file called make-powertac-db.sql, this file contains all of the table definitions used by the Tournament Scheduler. You can import the database and table definitions with the following command:
+2. In the top-level directory of the Tournament Scheduler there is file called make-tournament-db.sql, this file contains all of the table definitions used by the Tournament Scheduler. You can import the database and table definitions with the following command:
 
-    $ mysql -u _yourdbusername_ -p < make-powertac-db.sql
+    $ mysql -u _yourdbusername_ -p < make-tournament-db.sql
 
 ### Step 3: Set up Tomcat
 
