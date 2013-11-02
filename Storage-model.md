@@ -55,7 +55,7 @@ Lots of questions to be resolved:
 
 
 ### Proposal: Batteries are a kind of consumption
-Could we use consumption tariffs for batteries? A non-ideal battery loses some energy on every charge cycle, so the net power flow long-term is into the battery. Electric vehicles use most of the battery capacity for driving. So treading batteries as a kind of consumption makes sense, even if the net consumption over a billing cycle is zero or even a little negative.
+Could we use consumption tariffs for batteries? A non-ideal battery loses some energy on every charge cycle, so the net power flow long-term is into the battery. Electric vehicles use most of the battery capacity for driving. So treating batteries as a kind of consumption makes sense, even if the net consumption over a billing cycle is zero or even a little negative.
 
 We already have the curtailment mechanism to allow the broker (or the DU) to exercise remote control. So far, we have treated curtailment as a fraction 0 <= _c_ <= 1. If _c_ = 0, then remote control is not supported. Otherwise, it's the proportion of power that would have been used in the current timeslot that can be moved to the following timeslot. Standard off-peak programs typically have _c_ = 1; they can turn off your power for several hours.
 
