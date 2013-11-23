@@ -68,12 +68,14 @@ The exact definition of curtailment is in the CapacityControl, TariffSubscriptio
 Ideally, a Broker would like to think of controllable capacity in terms of up-regulation (curtailing energy use or supplying additional energy) and down-regulation (increasing load). Brokers already get a 2-week energy-use profile for each customer in the bootstrap data.
 
 #### CustomerInfo could contain three additional numbers:
-* The maximum up-regulation energy it can supply in a timeslot, beyond the curtailment of its load. This would be zero for thermal storage, negative for a battery (because energy is flowing away from the customer).
-* The maximum down-regulation energy it can absorb in a timeslot, beyond its normal usage. This is charging
-a battery or dumping heat (or cold) into a thermal storage system.
-* The maximum energy capacity of the device. So if a 2 kWh battery can be charged at 1 kW, it's max down-regulation would be 1 kWh, and its capacity would be 2 kWh.
+* The maximum up-regulation energy in kWh it can supply in a timeslot, beyond the curtailment of its load. This would be zero for thermal storage, negative for a battery (because energy is flowing away from the customer).
+* The maximum down-regulation energy in kWh it can absorb in a timeslot, beyond its normal usage. This is charging a battery or dumping heat (or cold) into a thermal storage system.
+* The maximum energy storage capacity of the device in kW. So if a 2 kWh battery can be charged at 1 kW, it's maximum down-regulation would be 1 kW, and its capacity would be 2 kWh.
 
 #### BalancingOrder needs to access the wider range of options:
+* Up-regulation by curtailment is specified by 0 < exerciseRatio <= 1.
+* Further up-regulation (e.g. by discharging a battery) is specified by 1 < exerciseRatio <= 2.
+* Down-regulation by charging a battery (possibly faster than its default charge rate) or by dumping thermal energy into some type of thermal storage device (e.g. making more ice or raising the temperature of a water heater) is specified by (-1 <= exerciseRatio < 0).
 
 #### TariffSpecification and Rate
 The final issue (for now) is how the customer pays for power and what benefits are provided for allowing external control. Currently, the model is that customers get a discount on the consumption rate in exchange for permitting curtailment. This scheme does not seem appropriate for a battery, or for negative curtailments. One possibility is to simply use periodic payments - just pay the customer by the month for the privilege of using curtailment. Another would be to pay for positive (up-regulation) curtailments by the kWh. The fixed payment approach is probably not practical for EVs if customers want to control how much curtailment is used. It might also be possible to compute a discount as a ratio of negative curtailments to actual usage. Are there any real-world models for this?
