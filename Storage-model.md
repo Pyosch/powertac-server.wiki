@@ -81,3 +81,14 @@ Ideally, a Broker would like to think of controllable capacity in terms of up-re
 The final issue (for now) is how the customer pays for power and what benefits are provided for allowing external control. Currently, the model is that customers get a discount on the consumption rate in exchange for permitting curtailment. This scheme does not seem appropriate for a battery, or for negative curtailments. One possibility is to simply use periodic payments - just pay the customer by the month for the privilege of using curtailment. The problem with this is that it could allow free-riding - the customer signs up for a tariff that allows for curtailment or regulation, and then either does not leave the car plugged in, or sets the parameters on its water heater so tightly that there's no real regulation capacity.
 
 Instead, we add a new type of Rate, called RegulationRate. This allows a broker to pay for positive (up-regulation) curtailments by the kWh, and for the broker to offer a discount for energy deposited with the customer during a down-regulation event. TariffSpecification instances can now include both types of Rate, freely intermixed. So there could be one or more Rates that specify energy prices by time and tier, as well as a RegulationRate that specifies payments for up-regulation and down-regulation events. In addition, there is a response-time parameter that may be either SECONDS or MINUTES to represent the fact that some types of energy storage devices cannot always react immediately to a regulation request. For example, heat pumps have minimum run-times and minimum off-times, generally in the range of 5-15 minutes.
+
+#### Customer models
+Customer models must respond to control events for both up-regulation and down-regulation.
+
+Customer models must properly evaluate tariffs that include regulation rates.
+
+#### Balancing market
+The balancing market must properly clear the market for both up-regulation and down-regulation.
+
+Ideally, the balancing market and its associated control mechanisms must simulate real-time balancing, and
+not just assume that balancing can be done at the end of an hour. One consequence of this is that both up-regulation and down-regulation would typically be used in any given timeslot. 
