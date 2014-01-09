@@ -18,7 +18,7 @@
 The TS needs directories for storing logs, boots, and poms. It's convenient to put those in the same parent dir. In this parent, create 'boot', 'log' and 'pom'. It might be helpful to create another dir for the TS-log files (see 3, log4j.properties).
 
 3. Duplicate all 3 files in src/main/resources/ without the .template extension.
-    - In hibernate.cfg.xml change the hibernate.connection.username and -password, and change the hibernate.connection.url if needed. Currently the only dbms officially supported is MySQL.<br/>
+    - In hibernate.cfg.xml change the hibernate.connection.username and -password, and change the hibernate.connection.url if needed. Currently the only dbms officially supported is MySQL. Don't change the db name, as the install script depends on it.<br/>
     - In log4j.properties, change the locations for log4j.appender.File.File and log4j.appender.Hibernate.File.<br/>
     - In tournament.properties, set the parameters for your Jenkins install, leave user/token empty if your install doesn't require authentication.<br/>
 If you want notifications when boots or sims are stuck, you have to enter the recipients email address in 'scheduler.mailRecipient'. In order for the TS to be able to send mail, fill in the user/pass of Gmail account (best to create a new account).<br/>
@@ -42,14 +42,10 @@ Note that this is your tomcat script username and password, change these to some
 
 ### Step 2: Install the Powertac Tournament Scheduler Database
 
-1. Create a db 'tourney', or the name that's in hibernate.cfg.xml.<br/>
-Don't forget to give the required privileges to the user as defined in hibernate.cfg.xml.
+Don't forget to give the required privileges to the user as defined in hibernate.cfg.xml.<br/>
+In the install directory of the Tournament Scheduler there is file called make-tournament-db.sql, this file contains all of the table definitions used by the Tournament Scheduler. You can import the database and table definitions with the following command:
 
-    $ mysqladmin create tourney -u _yourdbusername_ -p
-
-2. In the top-level directory of the Tournament Scheduler there is file called make-powertac-db.sql, this file contains all of the table definitions used by the Tournament Scheduler. You can import the database and table definitions with the following command:
-
-    $ mysql -u _yourdbusername_ -p < make-powertac-db.sql
+    $ mysql -u _yourdbusername_ -p < make-tournament-db.sql
 
 ### Step 3: Set up Tomcat
 
