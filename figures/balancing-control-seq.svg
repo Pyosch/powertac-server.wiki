@@ -369,8 +369,8 @@
      showgrid="false"
      inkscape:window-width="1247"
      inkscape:window-height="853"
-     inkscape:window-x="2251"
-     inkscape:window-y="75"
+     inkscape:window-x="2315"
+     inkscape:window-y="126"
      inkscape:window-maximized="0" />
   <metadata
      id="metadata7">
@@ -507,13 +507,13 @@
     <text
        xml:space="preserve"
        style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
-       x="142"
+       x="144"
        y="70.362183"
        id="text4764"><tspan
          sodipodi:role="line"
          id="tspan4766"
-         x="142"
-         y="70.362183">DistributionUtility</tspan></text>
+         x="144"
+         y="70.362183">BalancingMarket</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:3.2, 3.2;stroke-dashoffset:0"
        d="m 190,89.36218 0,274"
