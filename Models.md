@@ -5,6 +5,9 @@ Includes the [Balancing Market](Market-based-balancing-story) and the [Default B
 
 ## [[Customer models]]
 
+## [[Genco]]
+Utility-scale wholesale producers
+
 ## [[Wind park genco]]
 Utility-scale wind parks as wholesale sources of power
 
