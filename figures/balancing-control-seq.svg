@@ -369,8 +369,8 @@
      showgrid="false"
      inkscape:window-width="1247"
      inkscape:window-height="853"
-     inkscape:window-x="2315"
-     inkscape:window-y="126"
+     inkscape:window-x="2314"
+     inkscape:window-y="125"
      inkscape:window-maximized="0" />
   <metadata
      id="metadata7">
@@ -380,7 +380,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
