@@ -1,7 +1,7 @@
 [_up_](Architecture)
 
 ## Definition
-Controllable capacity (called "demand management" in much of the literature) can represent production or consumption, usually with some amount of (thermal or electrical) storage, and can behave on a spectrum from fully-discretionary to fully-shiftable. Customers may choose tariffs specifically designed for controllable capacities, or they may choose more general tariffs that do not provide for control.
+Controllable capacity (called "demand management" in much of the literature) can represent production or consumption. Controllable devices in general are of two types: (1) their use is discretionary, or can be carried out over some range of time (running a dishwasher, for example), or (2) they incorporate some amount of (thermal or electrical) storage. Controllable devices can behave on a spectrum from fully-discretionary to fully-shiftable. Customers with controllable capacities may choose tariffs specifically designed for controllable capacities, or they may choose more general tariffs that do not provide for control. A tariff designed for controllable capacity may not be used for non-controllable loads.
 
 * **Discretionary capacity** is energy that can be used or produced if available/needed, otherwise not. A common example is a heat pump with a gas furnace as a backup. Another example might be a water pump that could be run using an electric motor or a diesel engine (or perhaps a windmill).
 * **Shiftable capacity** is capacity that can be shifted to a later timeslot, but total energy use over some time horizon is a function of customer needs and activities (and possibly weather). Batteries, either installed primarily for energy storage or as part of an electric vehicle, are shiftable, because they must be re-charged after being discharged. A solar array with auxiliary battery storage is an example of shiftable production capacity.
@@ -41,7 +41,7 @@ In the real world, the Distribution Utility would most likely be responsible for
 To support these features, some representational and behavioral issues must be addressed.
 
 ###Power types
-`CustomerInfo` currently holds a `PowerType` instance, selected from a set of pre-defined static instances so that they are nearly indistinguishable from enumerations. There are interruptible PowerTypes, but no way currently to say anything about the extent to which an interruption would be shifted.
+`CustomerInfo` currently holds a `PowerType` instance, selected from a set of pre-defined static instances so that they are nearly indistinguishable from enumerations. There are interruptible PowerTypes, but no way currently to communicate to the broker anything about the extent to which an interruption would be shifted.
 
 1. We could enhance PowerType to carry such information, but that would break code that depends on testing equality of PowerType instances.
 1. We could restrict ourselves to strictly shiftable and strictly discretionary interruptible power types, but that would double the number of controllable power types. 
