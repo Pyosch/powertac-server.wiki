@@ -369,8 +369,8 @@
      showgrid="false"
      inkscape:window-width="1247"
      inkscape:window-height="853"
-     inkscape:window-x="2314"
-     inkscape:window-y="125"
+     inkscape:window-x="2225"
+     inkscape:window-y="92"
      inkscape:window-maximized="0" />
   <metadata
      id="metadata7">
@@ -380,7 +380,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -766,19 +766,20 @@
          y="363.32922">getRegulation()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 671.5,413.25256 -113,0"
+       d="m 671.5,443.25256 -113,0"
        id="path4314-2"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="581.5"
-       y="409.25256"
+       y="439.25256"
        id="text4500-6"><tspan
          sodipodi:role="line"
          id="tspan4502-3"
          x="581.5"
-         y="409.25256">usePower()</tspan></text>
+         y="439.25256">usePower()</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-8)"
        d="m 557,315.36218 -246,0"
@@ -812,18 +813,18 @@
     <path
        inkscape:connector-curvature="0"
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
-       d="m 672.20981,436.61431 -113,0"
+       d="m 672.20981,420.61431 -113,0"
        id="path4314-2-8"
        sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
        x="574.57129"
-       y="433.62817"
+       y="417.62817"
        id="text5010-7-9"><tspan
          sodipodi:role="line"
          id="tspan5012-0-3"
          x="574.57129"
-         y="433.62817">setRegulationCapacity()</tspan></text>
+         y="417.62817">setRegulationCapacity()</tspan></text>
   </g>
 </svg>
