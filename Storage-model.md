@@ -18,6 +18,8 @@ Some parameters apply to the device (or a population of devices) and some to the
 * Capacity Available apart from driving
 * Capacity need from driving needs in a 24h horizon
 
+### Example: Frosty Storage
+Frosty Storage is a cold-storage warehouse, one of the models in the factored-customer module. By allowing its temperature to vary, it has some energy-storage capacity, perhaps 300 kWh or more.
 
 ### Operation
 Up-regulation can be accomplished by reducing the charge rate, or by discharging if the max discharge rate is greater than zero. Charge rate can be below the internal discharge rate as long as charge level > 0.
