@@ -7,10 +7,10 @@ Some parameters apply to the device (or a population of devices) and some to the
 
 * Capacity (kwh)
 * Charge level (kwh, by tariff) - current status
-* Max charge rate (kw)
+* Max charge rate (kw) - also maximum down-regulation capacity
 * Default charge rate (kw)
-* Max discharge rate (kw)
-* Internal discharge rate (kw) - this is zero for an ideal battery, and can also represent the rate of heat loss for a thermal storage device.
+* Max discharge rate (kw) - also maximum up-regulation capacity
+* Internal discharge rate (kw) - zero for an ideal battery, represents the rate of heat loss for a thermal storage device.
 
 ### Specific Parameters for Electric Vehicles
 * Charging Availability
@@ -19,7 +19,9 @@ Some parameters apply to the device (or a population of devices) and some to the
 * Capacity need from driving needs in a 24h horizon
 
 ### Example: Frosty Storage
-Frosty Storage is a cold-storage warehouse, one of the models in the factored-customer module. By allowing its temperature to vary, it has some energy-storage capacity, perhaps 300 kWh or more.
+Frosty Storage is a cold-storage warehouse, one of the models in the factored-customer module. By allowing its temperature to vary, it has some energy-storage capacity. Maximum consumption is the rate of consumption when the refrigeration unit is continuously running; default consumption is the steady-state consumption, also the rate of heat loss to the environment plus energy needed to cool stock turnover and the people and other equipment in the building. For a frozen-goods warehouse, there is a maximum temperature and a minimum temperature. If the difference between max and min temperature is 10C, then the energy storage capacity is about 12 kWh per tonne-equivalent of water in the warehouse. So a decent-sized warehouse might store 6000 MWh. 
+
+According to an [engineering summary of large cold-storage warehouses](https://seagrant.uaf.edu/map/workshops/cold-storage/Cole.pdf), the energy cost breakdown is approximately 15-20% for battery charging (lift trucks), 70-75% cooling, and 10% other (lighting, controls, etc.).
 
 ### Operation
 Up-regulation can be accomplished by reducing the charge rate, or by discharging if the max discharge rate is greater than zero. Charge rate can be below the internal discharge rate as long as charge level > 0.
