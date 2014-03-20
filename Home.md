@@ -6,7 +6,7 @@ This space is for managing the development of the server for the Power TAC compe
 This space is for discussing and communicating design and implementation details of the server. At the [[powertac.org|http://www.powertac.org]] site you will find an overview and public wiki that is primarily focused on the needs of potential participants. 
 
 ## Resources
-* **Specification**: [2013 Power TAC game specification](wiki/spec13.pdf) final.
+* **Specification**: [2014 Power TAC game specification](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2411847).
 * **Issues**: We use the [powertac-server issue-tracker](../issues) for tracking issues across all elements of the project. All other modules should have their issue-trackers disabled; if some do not, it's a mistake.
 * **Discussions**: Please subscribe to the developers mailing list at [[http://power-tac-developers.975333.n3.nabble.com/]].
 * **Papers**: Can be found at [[http://www.powertac.org]].
