@@ -79,7 +79,31 @@ The configuration data is published to brokers in the form of a Properties insta
 ## Discovering configurable properties
 To fully take advantage of this scheme, it is necessary to somehow discover the full set of configurable properties in a set of modules. Otherwise, it remains necessary to somehow discover configurable properties by reading documentation. It is not enough to be able to save the combined configuration drawn from a set of configuration files, because this gives no guarantee of completeness or correctness.
 
+## Propagating model state from bootstrap to sim
+Some models have significant state that affects their energy use behavior or storage capacity. Failure to propagate this state from a boot session to a sim session could result in significant discontinuities and make predictions unnecessarily difficult for brokers (see Issue #755). So it seems we also need a mechanism to treat bootstrap state as configuration.
 
+### Analysis of the situation (prior to a fix for #755):
+
+* The boot record is written in `CompetitionSetupService.saveBootstrapData()`.
+* Currently, there are two clauses in the boot record. Tags are "config" and "bootstrap". Both are communicated to brokers. The config section includes a single clause, the Competition instance. The bootstrap section contains customer usage, market, and weather data.
+* In sim mode, data from the bootstrap record is read in two parts. The Competition instance is read in `CompetitionSetupService.preGame(URL)` and used to configure the current Competition instance and to initialize the clock. The bootstrap data is handled in `processBootDataset(URL)`.
+* Module initialization happens before the boot record is processed, by the call to `CSS.preGame()` at the top of `CSS.preGame(URL)`.
+
+### Alternative approaches:
+Ideally modules would encapsulate the details of their state data, and would initialize themselves from the boot record during initialization. This would require that the module-initialization data be pulled from the boot record before initialization.
+
+* Initializable modules are already subclasses of InitializationService, which is currently an interface. If it were an abstract class, it could (potentially) provide access to the boot data. However, this would require that all existing modules be changed, and would break if any of them are already subclasses of some other class.
+* The initialize() method already includes a reference to the Competition instance. Perhaps access to bootstrap data could be passed in the Competition? However, that would clutter up a domain type that is shared with brokers.
+* A new BootstrapData service could be used, with the implementation in server-main. It would be handed at least the bootstrap-state clause before module initialization. Modules would then have to recover their bootstrap-state data from this service during module initialization.
+* Perhaps the existing annotation-based configuration scheme can be extended to support bootstrap state. It might be a simple as adding a configuration clause to the boot record. That clause would then be added to the system configuration data before initializing modules.
+
+### Implementing an annotation-based approach
+This would be an extension of the existing annotation-based configuration scheme, in which bootstrap state is just another source of configuration input. 
+
+* State data must be recorded in the non-hierarchical format used by the configuration service, which is a "properties" format.
+* State data must be gathered at the end of a boot session in a manner similar to the existing `ServerPropertiesService.publishConfiguration()` method. The `publishConfiguration()` method is called by individual modules at the end of their respective initialize() methods. The cleanest way to gather state data would be to add an interface, perhaps `BootstrapState`, with a method `getBootstrapState()`. `CSS.saveBootstrapData()` would then call these methods within a "bootstrap-state" clause.
+* The `ConfigurableValue` annotation would need an additional feature called `bootstrapState` that, if true, would cause the value to be gathered up as part of the bootstrap state.
+* `common.config.Configurator.gatherPublishedConfiguration()` is used to gather config data for publication to brokers. It, or something very much like it, could presumably be used to gather state. However, it does not currently handle configured instances, which is how the cold-storage model is set up. It explicitly stops at the class name. We could use the `ConfigurableInstance` annotation, assuming it's inherited. That can be fixed by annotating the `ConfigurableInstance` annotation itself with the @Inherited meta-annotation. 
 
 ## Original (non-) design
 
