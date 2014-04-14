@@ -98,13 +98,23 @@ Ideally modules would encapsulate the details of their state data, and would ini
 * Perhaps the existing annotation-based configuration scheme can be extended to support bootstrap state. It might be a simple as adding a configuration clause to the boot record. That clause would then be added to the system configuration data before initializing modules.
 
 ### Implementing an annotation-based approach
-This would be an extension of the existing annotation-based configuration scheme, in which bootstrap state is just another source of configuration input. 
+This would be an extension of the existing annotation-based configuration scheme, in which bootstrap state is just another source of configuration input.
+
+Saving bootstrap state:
 
 * State data must be recorded in the non-hierarchical format used by the configuration service, which is a "properties" format.
 * State data must be gathered at the end of a boot session in a manner similar to the existing `ServerPropertiesService.publishConfiguration()` method. The `publishConfiguration()` method is called by individual modules at the end of their respective initialize() methods. The cleanest way to gather state data would be to add an interface, perhaps `BootstrapState`, with a method `getBootstrapState()`. `CSS.saveBootstrapData()` would then call these methods within a "bootstrap-state" clause.
 * The `ConfigurableValue` annotation would need an additional feature called `bootstrapState` that, if true, would cause the value to be gathered up as part of the bootstrap state.
 * `common.config.Configurator.gatherPublishedConfiguration()` is used to gather config data for publication to brokers. It, or something very much like it, could presumably be used to gather state. However, it does not currently handle configured instances, which is how the cold-storage model is set up. It explicitly stops at the class name. We could use the `ConfigurableInstance` annotation, assuming it's inherited. That can be fixed by annotating the `ConfigurableInstance` annotation itself with the @Inherited meta-annotation.
 * Note that in the case of configured instances, it does not make sense for the instances themselves to implement the `BootstrapState` interface, because they are not Spring services and so Spring will not find them. Instead, whatever Spring entity creates the instances should also be responsible for implementing the interface and saving their state.
+
+Restoring bootstrap state:
+
+* Data is in the bootstrap dataset in the form of an xml-serialized Properties instance.
+* Modules are initialized in `CCS.runOnce()`. The bootstrap state needs to be added to the config before this point, preferably in CSS since that's where it's gathered and that's where the configuration is built.
+* `CCS.startSimSession()` calls `preGame(bootDataset)` before calling `CCS.runOnce()`.
+* Configured instances must not initialize state variables, because this will happen after the instance is configured. At best, a state variable can have a default value of null, and be initialized just in case the value is still null in the `initialize()` method.
+
 
 ## Original (non-) design
 
