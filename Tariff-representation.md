@@ -36,5 +36,5 @@ Some clarifications and refinements arising from an ongoing exchange among John,
 * This structure does not allow a feature found in some of the British examples: "Sign-up for a 6-month contract and you get the first month free," or "get 30% off for the first two months" or some other time limited rate specification. Such conditions could be modeled with another kind of rate with an attached time interval, representing a discount applied to the "regular" rate, but the bookkeeping would be nasty if the early-withdrawal penalty involves refunding the discount, possibly pro-rated. It's unclear that this feature has research value, or whether anyone wants to build a customer model that could reason about such terms.
 
 Given the above list we can think of the following tables of requirements for customer models with respect to choosing a tariff and "optimally" responding to a given tariff.
-[[https://github.com/powertac/server/wiki/tariffchoicereqs.png|width=1024px]]
-[[https://github.com/powertac/server/wiki/consumptionchoicereqs.png|width=1024px]]
+[[tariffchoicereqs.png|width=1024px]]
+[[consumptionchoicereqs.png|width=1024px]]
