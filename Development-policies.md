@@ -125,7 +125,7 @@ Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases
    * Edit the powertac dependencies in the pom.xml to the development version (0.2.0-SNAPSHOT in this case) and commit.
 1. Close and release all the modules using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
 1. Finally, update the version numbers in server-master/server-distribution/pom.xml. 
-1. Push all changes up to github.
+1. Push all changes up to github, including the tags (use git push --tag).
 1. For major and minor releases only (not bugfix releases), you need to create the maintenance branches for each released component. You do this as follows: check out the tag that was created by maven during the release:prepare step, then create the branch locally as `git checkout -b release-a.b`, then `git push origin release-a.b`.
 
 Once all the components are available on [Maven Central](http://search.maven.org), you can create and post the actual release package. That is simply the updated content of powertac-server/server-master/server-distribution, as a .tgz, posted to [the powertac-server download page](https://github.com/powertac/powertac-server/downloads).
