@@ -123,6 +123,7 @@ Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases
    * Run `mvn release:prepare -DdevelopmentVersion=0.2.0-SNAPSHOT -DreleaseVersion=0.1.0` - this will prompt you for your gpg passphrase partway through.
    * Run `mvn release:perform` and again supply your passphrase if asked. At this point, the release should show up as staged on the Nexus server.
    * Edit the powertac dependencies in the pom.xml to the development version (0.2.0-SNAPSHOT in this case) and commit.
+1. The server-distribution module is not released using maven; rather, it's a download package. So all that's necessary it to edit the dependencies by hand, tag, commit, and push.
 1. Close and release all the modules using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
 1. Finally, update the version numbers in server-master/server-distribution/pom.xml. 
 1. Push all changes up to github, including the tags (use git push --tag).
