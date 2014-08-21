@@ -27,6 +27,9 @@ Also known as "Demand-Side Management." Customers may have some portion of their
 ## [Server configuration](Server-configuration)
 How the server is configured, how configuration information is represented and communicated to the server.
 
+## [Customer models](Customer-models)
+Structure and operation of customer models.
+
 ## [Scenarios](Scenarios)
 A collection of operational scenarios to help clarify and understand how the server works.
 
