@@ -3,8 +3,8 @@
 Much of the interesting behavior of the Power TAC simulation comes from its [customer models](Customer-models). Each model represents a population of customers with similar characteristics. Some are low-population bottom-up designs that model individual appliances and people, and some are higher-population top-down statistical models that can represent many thousands of individual customer entities.
 
 A customer model has two basic functions in the simulation:
-* Consume and produce energy, as determined by the current model state, the current tariff, and the weather; and
-* Subscribe to tariffs in the tariff market.
+* Consume and produce energy, as determined by the current model state, the current tariff, and the weather. This behavior is provided by the `step()` method, called by the simulation control during each timeslot.
+* Subscribe to tariffs in the tariff market. This behavior is provided by the `evaluateTariffs()` method called by the simulation control when new tariffs are published. Note that a customer can invoke `evaluateTariffs()` at any time, but the simulation expects it at least when new tariffs are published.
 
 Customer models are central to Power TAC, and the ability to add new customer models is an important facet of research value. However, they can be quite complex. Here are some goals for a new customer-model architecture:
 * Use the standard configuration scheme, to allow configuration in a binary environment. Currently, configuration for most models is uses files in src/main/resources. This may require some updates to the current configuration scheme.
@@ -12,3 +12,9 @@ Customer models are central to Power TAC, and the ability to add new customer mo
 * Although all existing customer models (as of August 2014) are internal to the simulation server, it would be desirable to allow for external customer models, to allow Power TAC to make use of existing behavioral models.
 
 As a starting point, we'll look at the customer-models module in release 1.1.0. It contains a set of cold-storage warehouses that can be managed for energy storage. Individual models are subclasses of AbstractCustomer, which supports tariff evaluation and access to services (repositories). The AbstractCustomer in server-interface is similar, but contains quite a bit of dead code.
+
+## customer-models architecture ##
+The current design in the customer-models module has three basic elements:
+1. `CustomerModelService` is the singleton Spring service that reads the configuration (using the server-standard configuration scheme) and instantiates individual customer models.
+1. `AbstractCustomer` is the common interface for all customer models in this module. It implements the two customer callbacks, as well as an `initialize` method called by the service.
+1. Individual customer models are created by the service at startup as specified by the configuration. Classes must be subclasses of `AbstractCustomer` in order to be configured, because the system works by finding all the subclasses and looking for configuration clauses that specify those classes.
