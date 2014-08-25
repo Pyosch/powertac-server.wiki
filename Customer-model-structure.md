@@ -15,6 +15,7 @@ As a starting point, we'll look at the customer-models module in release 1.1.0. 
 
 ## customer-models architecture ##
 The current design in the customer-models module has three basic elements:
+
 1. `CustomerModelService` is the singleton Spring service that reads the configuration (using the server-standard configuration scheme) and instantiates individual customer models.
 1. `AbstractCustomer` is the common interface for all customer models in this module. It implements the two customer callbacks, as well as an `initialize` method called by the service.
 1. Individual customer models are created by the service at startup as specified by the configuration. Classes must be subclasses of `AbstractCustomer` in order to be configured, because the system works by finding all the subclasses and looking for configuration clauses that specify those classes.
