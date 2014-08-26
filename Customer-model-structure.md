@@ -21,3 +21,12 @@ The current design in the customer-models module has three basic elements:
 1. Individual customer models are created by the service at startup as specified by the configuration. Classes must be subclasses of `AbstractCustomer` in order to be configured, because the system works by finding all the subclasses and looking for configuration clauses that specify those classes.
 
 `CustomerModelService` and `AbstractCustomer` are not specific to the models in the customer-models module; it should be possible to move these to server-interface and use them for all customer models with minimal changes. The key will be to make the configuration schemes in other customer models conform to the Apache common-configuration system used in the rest of the server.
+
+## Differences between implementations ##
+The version of `AbstractCustomer` in server-interface differs from the one described above in customer-models in a few minor and a couple major ways:
+
+* Dead code: upper and lower power cap, carbon emission rate, etc.
+* server-interface version allows multiple power-types per model, to support for example both consumption and interruptible consumption in the same model.
+* server-interface version includes `subscribeDefault()` method to subscribe to the appropriate default tariffs. This appears to be used only during initialization and in test code, and requires an extra service reference. The customer-models version puts this function in the service rather than in the customer.
+* server-interface version includes abstract methods `consumePower()` and `producePower()`. It's not clear why these are here.
+* server-interface version includes some test-support code, such as `changeSubscription()` and `unsubscribe()`.
