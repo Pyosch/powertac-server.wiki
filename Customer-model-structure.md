@@ -7,8 +7,8 @@ A customer model has two basic functions in the simulation:
 * Evaluate and subscribe to tariffs in the tariff market. This behavior is provided by the `evaluateTariffs()` method called by the simulation control when new tariffs are published. Note that a customer can invoke `evaluateTariffs()` at any time, but the simulation expects it at least when new tariffs are published.
 
 Customer models are central to Power TAC, and the ability to add new customer models is an important facet of research value. However, they can be quite complex. Here are some goals for a new customer-model architecture:
-* Use the standard configuration scheme, to allow configuration in a binary environment. Currently, configuration for most models is uses files in src/main/resources. This may require some updates to the current configuration scheme.
-* As far as possible, separate tariff-evaluation from energy consumption/production. This is already mostly done through the use of tariff evaluators.
+* Use the standard configuration scheme, to allow configuration in a binary environment. Currently, configuration for most models is using files in src/main/resources, which is packaged in the module jar files and therefore cannot be edited outside a source environment. This may require some updates to the current configuration scheme.
+* As far as possible, separate tariff evaluation from energy consumption and production. This is already mostly done through the use of tariff evaluators.
 * Although all existing customer models (as of August 2014) are internal to the simulation server, it would be desirable to allow for external customer models, to allow Power TAC to make use of existing behavioral models.
 
 As a starting point, we'll look at the customer-models module in release 1.1.0. It contains a set of cold-storage warehouses that can be managed for energy storage. Individual models are subclasses of AbstractCustomer, which supports tariff evaluation and access to services (repositories). The AbstractCustomer in server-interface is similar, but contains quite a bit of dead code.
