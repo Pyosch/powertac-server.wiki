@@ -39,6 +39,11 @@ After cloning the git repository, it's a good idea to start a new local branch b
 * For small standalone tools (shell scripts, Python programs), include a header that explains how to use your code.
 * For all other code, include a header comment that explains what the code is, what role it plays, and how to use it. 
 
+### Unit Testing
+For server and broker modules, we use JUnit 4.x as a unit-testing framework. For modules using the Maven directory layout, each class under src/test/java will be assumed to be a unit test if it has at least one method annotated with `@Test`. Maven will run them in nor particular order given the `test` goal (as in `mvn clean test`).
+
+Unit tests are normally packaged in the same packages as their targets, to allow access to package-visible resources in units under test. Thus it often makes sense to provide test-accessible attributes methods in your production code under package visibility. Most modern IDEs will generate test stubs for you, given a class with a set of methods. However, good unit testing is generally focused on features rather than just on method coverage, so a better approach is to write test methods for each significant feature, and test methods for simple variable setters and getters are mostly a waste of time.
+
 ### Package (namespace) usage
 The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages, and the project owns the powertac.org url.
 
@@ -67,12 +72,12 @@ Project leadership will assign many of the issues, and will communicate those as
 ### Working an issue
 Generally, this involves a series of steps, many of which should result in comments added to the issue so we can see your status.
 
-* Understand and confirm the issue. There can be several outcomes to this process:
+* Understand and confirm the issue. For software defects and enhancement requests, the best way to do this is to write a test case that demonstrates the issue. There can be several outcomes to this process:
   * It's not really an issue, but a misunderstanding or miscommunication. In this case, it may make sense to treat it as a documentation issue, or simply to close it after clearing up the miscommunication and adding an appropriate comment to the issue.
   * It's a duplicate of some other issue. Add a comment with the other issue number, and close it.
   * There is some other issue that must be understood and resolved before progress can be made. If this issue is already posted, then add a comment about the dependency, otherwise raise the new issue and note the dependency in the original issue. It may make sense at this point to remove the assignment.
   * It's one that you understand and can start work on. If appropriate, add a comment that describes your plan for resolving the issue, and gives an estimate of when you expect to complete the work.
-* Develop the fix. This may involve software changes as well as documentation changes. In almost all cases, your work should be done on your own fork, which you will need to [update](http://support.github.com/discussions/repos/56-howto-update-a-fork-from-its-parent) before starting work. The only exception is when the fix is very simple, you are confident that it can be fixed in a single short step, you test carefully before committing, and you have commit access to the associated repository.
+* Develop the fix. This may involve software and unit-test changes as well as documentation changes. In almost all cases, your work should be done on your own fork, which you will need to [update](http://support.github.com/discussions/repos/56-howto-update-a-fork-from-its-parent) before starting work. The only exception is when the fix is very simple, you are confident that it can be fixed in a single short step, you test carefully before committing, and you have commit access to the associated repository.
 * Once your fix is complete, add a comment to the issue describing what you did and the outcome of your testing. Also make sure any relevant documentation has been updated to reflect the changes you have made.
 * Issue a pull request to get your changes incorporated into the trunk.
 * The module gatekeeper will inspect your work and run tests, before merging your work into the trunk, and will then close the issue.
