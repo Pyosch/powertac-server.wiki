@@ -72,7 +72,7 @@ Project leadership will assign many of the issues, and will communicate those as
 ### Working an issue
 Generally, this involves a series of steps, many of which should result in comments added to the issue so we can see your status.
 
-* Understand and confirm the issue. For software defects and enhancement requests, the best way to do this is to write a test case that demonstrates the issue, under the assumption that every software defect can be traced to a missing test. There can be several outcomes to this process:
+* Understand and confirm the issue. For software defects and enhancement requests, the best way to do this is to write a test case that demonstrates the issue, under the assumption that software defects are indications of missing tests. There can be several outcomes to this process:
   * It's not really an issue, but a misunderstanding or miscommunication. In this case, it may make sense to treat it as a documentation issue, or simply to close it after clearing up the miscommunication and adding an appropriate comment to the issue.
   * It's a duplicate of some other issue. Add a comment with the other issue number, and close it.
   * There is some other issue that must be understood and resolved before progress can be made. If this issue is already posted, then add a comment about the dependency, otherwise raise the new issue and note the dependency in the original issue. It may make sense at this point to remove the assignment.
