@@ -5,3 +5,20 @@ A customer model for the Power TAC simulator must provide several capabilities:
 * Record significant events in the trace log file.
 * Evaluate and subscribe to tariffs.
 * Save model state to the bootstrap record, and reload state at the start of a sim session.
+
+## Examples
+There are two example customer models that use the structure described here. 
+
+One is the cold-storage warehouse model in the customer-models module. It models a small collection of large cold-storage facilities, treating them as consumers with configurable amounts of thermal storage. Stock is moved in and out of them, so outgoing stock reduces thermal mass, and incoming stock has to be cooled down. Weather affects thermal leakage, and therefore energy consumption. There is a residual power draw for lighting and other uses that is not affected by temperature.
+
+The other is the electric-vehicle model in the ev-customer module. It represents a collection of individual electric vehicles of various types, owned by a population across a spectrum of social and economic circumstances, with a variety of activities that involve driving. They support vehicle-to-grid behavior, in which energy stored in the vehicle's battery can be delivered back into the grid. This model is more complex than the cold-storage model because many details of population sizes and vehicle types are randomly selected at initialization, and those choices as well as the states of individual vehicles must be propagated from the end of a boot session to the start of a sim session through the bootstrap record.
+
+## Initialization
+
+## Simulation
+
+## Tariff selection
+
+## Handling the bootstrap-sim boundary
+
+## Logging
