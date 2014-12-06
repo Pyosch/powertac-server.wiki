@@ -15,13 +15,21 @@ The other is the electric-vehicle model in the ev-customer module. It represents
 
 ## Architectural context
 
-The Power TAC simulation server is a [Spring application](Server structure), composed of a set of Spring "services" that are activated by various events, such as the arrival of messages or the passage of time. Power TAC is a [discrete-time simulation](Time-management), in which each "tick" represents one hour in the simulated world. Each tick is processed in a series of "phases" to ensure consistency. The wholesale market runs in phase 1, customer models run in phase 2, the balancing market runs in phase 3, the tariff market runs in phase 4, etc. The actual assignment of services to phases is controlled by the Spring configuration file in server-main/src/main/resources/powertac.xml.
+The Power TAC simulation server is a [Spring application](Server structure), composed of a set of Spring "services" that are activated by various events, such as the arrival of messages or the passage of time. Power TAC is a [discrete-time simulation](Time-management), in which each "tick" represents one hour in the simulated world. Each tick is processed in a series of "phases" to ensure consistency. The wholesale market runs in phase 1, customer models run in phase 2, the balancing market runs in phase 3, the tariff market runs in phase 4, etc. The actual assignment of services to phases is controlled by the Spring configuration file in `server-main/src/main/resources/powertac.xml`.
 
 Many of the features needed to construct customer models are accessed through Java annotations. For example, if a class is labeled as `@Domain`, its constructor will generate a record in the state log. If a field or setter method is labeled as `@ConfigurableValue`, it can be initialized from a configuration file with little or no code other than the annotation.
 
 ## Initialization
 
+Model initialization involves constructing and configuring the various elements of the model, and setting the initial state of the model. For simple models like the cold-storage warehouse model, construction and configuration are automatic, given a properly-formed configuration file such as the one in `customer-models/src/main/resources/config/properties.xml` This file must be either a Java properties file, or an xml file that follows the format for a [commons-configuration](http://commons.apache.org/proper/commons-configuration/) XMLConfiguration file. Note that in the absence of an XML Schema, this format is more restrictive than the format used by XStream for the bootstrap record.
 
+For the curious, construction and configuration are handled by the code in `server-interface/../customer/CustomerModelService.initialize()`. The configuration must supply a list of instance names, and configurable settings for each instance. The target class must be a subclass of `customer.AbstractCustomer`, must be annotated with `@ConfigurableInstance`, and its configurable values must be annotated with `@ConfigurableValue` on either the fields or the corresponding setter methods. If a setter method is used, there is no requirement for a field with the same name.
+
+Once an instance is created and configured, the initialization process will invoke the `initialize()` method in each instance. This method must create one or more `CustomerInfo` instances to represent the entities within the model that can independently subscribe to tariffs. This data structure is communicated to brokers, and must specify the PowerType, controllable capacity (maximum curtailable usage within a single timeslot), storage capacity, and regulation capacity (maximum energy that could be sourced or sunk in a single timeslot). Model initialization must also set the initial state of the model, and must set up its `TariffEvaluator`. Once model initialization is complete, the `CustomerModelService` will subscribe each `CustomerInfo` instance to the appropriate default tariff.
+
+complex initialization
+
+boot vs. sim
 
 ## Simulation
 
