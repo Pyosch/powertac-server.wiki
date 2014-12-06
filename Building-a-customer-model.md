@@ -17,6 +17,8 @@ The other is the electric-vehicle model in the ev-customer module. It represents
 
 The Power TAC simulation server is a [Spring application](Server structure), composed of a set of Spring "services" that are activated by various events, such as the arrival of messages or the passage of time. Power TAC is a [discrete-time simulation](Time-management), in which each "tick" represents one hour in the simulated world. Each tick is processed in a series of "phases" to ensure consistency. The wholesale market runs in phase 1, customer models run in phase 2, the balancing market runs in phase 3, the tariff market runs in phase 4, etc. The actual assignment of services to phases is controlled by the Spring configuration file in server-main/src/main/resources/powertac.xml.
 
+Many of the features needed to construct customer models are accessed through Java annotations. For example, if a class is labeled as `@Domain`, its constructor will generate a record in the state log. If a field or setter method is labeled as `@ConfigurableValue`, it can be initialized from a configuration file with little or no code other than the annotation.
+
 ## Initialization
 
 
