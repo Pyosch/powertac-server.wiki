@@ -40,6 +40,7 @@ The instances created by `CustomerModelService` must be subclasses of `AbstractC
 ## Simulation
 
 Once all the elements of the simulation are initialized, the clock starts ticking. At each tick, CustomerModelService calls the `step()` method on each `AbstractCustomer` instance. Most customer models must implement three behaviors at every step of the simulation. Many of these actions involve interactions with the customer's current `TariffSubscription`.
+
 1. Find out what regulation actions were performed during the last timeslot (see the [game specification](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2411847) Section 4.2 for details), and update the model state to reflect the results of these actions. Regulation actions are allowed only for customers whose `PowerType.isInterruptible()` is true, and only if the currently subscribed tariff includes a `RegulationRate` or an ordinary `Rate` for which `maxCurtailment != 0.0`. Regulation actions effectively change the amount of energy actually consumed or produced during the previous timeslot, and therefore will change the amount of energy stored, or the temperature, or some other attribute of the customer model.
 2. Run the customer simulation forward by one timestep, update the customer state accordingly, and record the resulting energy consumption or production by calling `tariffSubscription.useEnergy()`.
 3. For storage devices, compute the available up-regulation and down-regulation capacity, and communicate the result to the system using `tariffSubscription.setRegulationCapacity()`.
