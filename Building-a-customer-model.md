@@ -27,7 +27,7 @@ For the curious, construction and configuration are handled by the code in `serv
 
 Once an instance is created and configured, the initialization process will invoke the `initialize()` method in each instance. This method must create one or more `CustomerInfo` instances to represent the entities within the model that can independently subscribe to tariffs. This data structure is communicated to brokers, and must specify the PowerType, controllable capacity (maximum curtailable usage within a single timeslot), storage capacity, and regulation capacity (maximum energy that could be sourced or sunk in a single timeslot). Model initialization must also set the initial state of the model, and must set up its `TariffEvaluator`. Once model initialization is complete, the `CustomerModelService` will subscribe each `CustomerInfo` instance to the appropriate default tariff.
 
-complex initialization
+The instances created by `CustomerModelService` must be subclasses of `AbstractCustomer`, but they need not be the types that implement the behaviors of individual customers in the model. For example, in ev-customer, they are "customer groups" which create the actual customer instances through a further configuration process.
 
 boot vs. sim
 
