@@ -14,7 +14,10 @@
    id="svg3531"
    version="1.1"
    inkscape:version="0.48.4 r9939"
-   sodipodi:docname="New document 9">
+   sodipodi:docname="genco-supply-curves.svg"
+   inkscape:export-filename="/home/jcollins/development/powertac/powertac-server.wiki/figures/genco-supply-curves.png"
+   inkscape:export-xdpi="84.800003"
+   inkscape:export-ydpi="84.800003">
   <defs
      id="defs3533" />
   <sodipodi:namedview
@@ -32,8 +35,8 @@
      showgrid="true"
      inkscape:window-width="1292"
      inkscape:window-height="804"
-     inkscape:window-x="2152"
-     inkscape:window-y="92"
+     inkscape:window-x="1992"
+     inkscape:window-y="184"
      inkscape:window-maximized="0">
     <inkscape:grid
        type="xygrid"
@@ -230,27 +233,27 @@
     <text
        xml:space="preserve"
        style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-       x="-462.36218"
-       y="60"
+       x="-602.36218"
+       y="70"
        id="text3663"
        sodipodi:linespacing="125%"
        transform="matrix(0,-1,1,0,0,0)"><tspan
          sodipodi:role="line"
          id="tspan3665"
-         x="-462.36218"
-         y="60"
+         x="-602.36218"
+         y="70"
          style="font-size:16px;font-weight:bold;-inkscape-font-specification:Sans Bold">price</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-       x="272"
-       y="715.36218"
+       x="110"
+       y="676.36218"
        id="text3667"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan3669"
-         x="272"
-         y="715.36218"
+         x="110"
+         y="676.36218"
          style="font-size:16px;font-weight:bold;-inkscape-font-specification:Sans Bold">capacity</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -374,20 +377,6 @@
        id="path3734-70-4"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
-    <g
-       id="g4572-7"
-       transform="translate(92,-254)">
-      <path
-         inkscape:connector-curvature="0"
-         id="path4568-0"
-         d="m 400,462.36218 20,20"
-         style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
-      <path
-         inkscape:connector-curvature="0"
-         id="path4570-7"
-         d="m 420,462.36218 -20,20"
-         style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
-    </g>
     <path
        style="fill:none;stroke:#0d9500;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 101,593.36218 81,0"
