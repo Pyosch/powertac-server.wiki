@@ -51,13 +51,16 @@ Once all the elements of the simulation are initialized, the clock starts tickin
 Brokers periodically publish new tariffs, and customers need to decide whether to subscribe to them. The evaluation process is described in Section 4.1 of the [game specification](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2411847). Most of the details are factored out of individual customer models in to `TariffEvaluator` and `TariffEvaluationHelper`, but customer models must set up these structures with appropriate parameters prior to using them. During a simulation session, customers are notified of new tariff offerings by the `CustomerModelService` through calls to `evaluateTariffs()` on each instance of `AbstractCustomer`. In most cases, all that is required is that the customer in turn calls `TariffEvaluator.evaluateTariffs()`. This must be done separately for each model element that can independently subscribe to tariffs. For models that represent populations rather than individual customers, it is possible to allow portions of the population to subscribe to different tariffs by setting the `multiContracting` flag in the `CustomerInfo`, and by appropriately setting the `chunkSize` in the TariffEvaluator to determine the minimum number of individuals in the population than can be grouped together for tariff evaluation purposes.
 
 Tariff selection requires determination of the expected cost of the various tariffs on offer. Computation of expected cost depends on an energy-use profile retrieved through the method `CustomerModelAccessor.getCapacityProfile(tariff)`. For flat-rate tariffs this is easily done by providing a usage profile over some representative time period under the default tariff. For time-of-use tariffs, however, the customer may be willing to change its usage patterns to take advantage of lower night or weekend rates, and the profile returned should represent the expected customer response to such a tariff. This can be done using a linear program of the form
-> min_t **c x**
+
+> min_t **c x**<br>
 > s.t. **a x** = **b**, **lb** <= **x** <= **ub**
+
 where
  * **x** is the energy usage profile over time,
  * **c** is the cost/kWh of energy in each timeslot t,
  * **lb** is the lower bound on **x** (usually {0, 0, ...}),
- * **ub** is the upper bound in each timeslot, and may depend on various factors in the model such as whether people are at home, vehicles are plugged in, etc.,
+ * **ub** is the upper bound in each timeslot, and may depend on various factors in the model such as whether people are at home, vehicles are plugged in, etc., and
+ * **a** is a two-dimensional array of 1/0 values and **b** is a vector of total energy requirements indexed by time in some way.
  
 
 ## Handling the bootstrap-sim boundary
