@@ -6,7 +6,9 @@ The Power TAC simulation server is a complex software system intended to support
 
 ## State log content and format
 
-Entries in the state log represent method calls that modify the state of the simulation. Examples include creation of a new TariffSpecification, a change in the cash position of a broker, creation of a TariffTransaction that represents power consumption by a customer, etc. Each line in the state log has a standard format:
+Entries in the state log represent method calls that modify the state of the simulation. Examples include creation of a new `TariffSpecification`, a change in the cash position of a broker, creation of a `TariffTransaction` that represents power consumption by a customer, etc. There are two types of entries in the state log corresponding to object creation and method calls. Classes that are annotated with `@Domain` have their constructor calls logged, and methods annotated with `@StateChange` generate log entries when they are called.
+
+Each line in the state log has a standard format:
 
 ```
     ms:classname::id::method::arg...
