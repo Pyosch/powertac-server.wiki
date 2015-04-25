@@ -140,7 +140,7 @@ Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases
 Once all the components are available on [Maven Central](http://search.maven.org), you can create and post the actual release package. That is simply the updated content of powertac-server/server-master/server-distribution, as a .tgz, posted to [the powertac-server download page](https://github.com/powertac/powertac-server/downloads).
 
 ### Post-release development
-After a release, there will always be a main development branch for work on the next release, and a release branch for maintenance of the release. Depending on the project state, after a release x.y.z, the pom versions on the main development branch (the master branch) will be updated to either x+1.y.0-SNAPSHOT or x.y+1.0-SNAPSHOT, depending on project plans. The pom versions on the maintenance release branch will start at x.y.1-SNAPSHOT, and only the bugfix id will be incremented as new versions of individual modules are released. The release branch will be named release-x.y.
+After a release, there will always be a main development branch for work on the next release, and a release branch for maintenance of the release. Depending on the project state, after a release x.y.z, the pom versions on the main development branch (the master branch) will be updated to either x.y+1.0-SNAPSHOT or x.y.z+1-SNAPSHOT, depending on project plans. The pom versions on the maintenance release branch will start at x.y.1-SNAPSHOT, and only the bugfix id will be incremented as new versions of individual modules are released. The release branch will be named release-x.y.
 
 ## Maintaining backward compatibility
 
