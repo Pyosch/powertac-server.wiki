@@ -1,7 +1,7 @@
 Information about the various models in the Power TAC simulation.
 
 ## Distribution Utility
-Includes the [Balancing Market](Market-based-balancing-story) and the [Default Broker].
+Includes the [Balancing Market](Market-based-balancing-story) and the [[Default Broker]]. The DU also charges for use of the distribution grid, possibly based on [peak demand](Charging-for-peak-demand).
 
 ## [[Customer models]]
 
