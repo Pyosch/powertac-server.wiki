@@ -22,3 +22,5 @@ To get a better idea of how we might make peak-demand a clearer concept, we have
 Another way of looking at this is as a histogram. Here is the distribution of overall demand in the 2015 final round.
 
 [[figures/demand-histogram-2015.png|align=center]]
+
+So if we say that the lowest net demand that qualifies as a 'peak' is one S.D. above the mean, that would be about 61.5 MW. The highest observed demand across the 230 games was about 138 MW.
