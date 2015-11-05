@@ -12,3 +12,9 @@ Power TAC has two features that complicate the application of capacity costs to 
 * Demand peaks should be measured over time horizons that make sense in the context of the Power TAC scenario, even if they are not global peaks. For example, the horizon should be more than a week, because demand is typically lower over weekends. It should be shorter than a month, because that is half the length of a tournament game.
 * Start-of-game and end-of-game effects should be carefully considered. For example, we have a 2-week bootstrap period that can be used at the start of a game; costs for peaks during the bootstrap period might be allocated based on an assumption of equal market shares. Alternatively, an end-of-game capacity payment could be assessed.
 * Since short-horizon demand peaks are in general smaller than the global peaks that actually drive capacity costs, it might make sense to pro-rate peak-demand charges based on the ratio of measured peaks to an assumed global peak, which could be a game parameter.
+
+## Data
+
+To get a better idea of how we might make peak-demand a clearer concept, we have studied demand peaks in the 230 games of the Power TAC 2015 finals. Assuming the most of the capacity costs come from the transmission system and large-scale power providers (the other side of the wholesale market from the brokers), we'll consider "net demand", the demand satisfied through the wholesale market whether it was purchased by brokers directly, or provided by the Balancing Market through the wholesale market. Here is what the net demand looks like on weekdays and weekends. The contours are percentiles. The big spread in the middle of the day is caused by the variable output of the Solar Leasing customer.
+
+[[figures/net-demand-contours-2015.png|align=center]]
