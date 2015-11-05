@@ -23,4 +23,6 @@ Another way of looking at this is as a histogram. Here is the distribution of ov
 
 [[figures/demand-histogram-2015.png|align=center]]
 
-So if we say that the lowest net demand that qualifies as a 'peak' is one S.D. above the mean, that would be about 61.5 MW. The highest observed demand across the 230 games was about 138 MW.
+So if we say that the lowest net demand that qualifies as a 'peak' is one std dev above the mean, that would be about 61.5 MW. The highest observed demand across the 230 games was about 138 MW. One might argue that the demand distribution is skewed by the high solar production, which is true - it reduces the mean, and increases the std dev. So for comparison, here's the histogram for the 2014 final round, which was 72 games and nearly the same customer population except for the solar production.
+
+[[figures/demand-histogram-2014.png|align=center]]
