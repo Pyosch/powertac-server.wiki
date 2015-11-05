@@ -1,0 +1,4830 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="744.09448819"
+   height="1052.3622047"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.4 r9939"
+   sodipodi:docname="New document 1">
+  <defs
+     id="defs4">
+    <clipPath
+       id="p5873ec822d">
+      <rect
+         id="rect6385"
+         y="44.1"
+         x="73.125"
+         width="453.375"
+         height="352.8" />
+    </clipPath>
+    <style
+       id="style5697"
+       type="text/css">
+*{stroke-linecap:butt;stroke-linejoin:round;}
+  </style>
+    <clipPath
+       id="p5873ec822d-1">
+      <rect
+         id="rect10620"
+         y="44.1"
+         x="73.125"
+         width="453.375"
+         height="352.8" />
+    </clipPath>
+    <style
+       id="style9933"
+       type="text/css">
+*{stroke-linecap:butt;stroke-linejoin:round;}
+  </style>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1"
+     inkscape:cx="396.76903"
+     inkscape:cy="533"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1173"
+     inkscape:window-height="901"
+     inkscape:window-x="47"
+     inkscape:window-y="24"
+     inkscape:window-maximized="0" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       style="stroke-linecap:butt;stroke-linejoin:round"
+       id="axes_1"
+       transform="matrix(0.7638822,0,0,0.7638822,-51.204737,291.81944)">
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="patch_2">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 73.125,396.9 453.375,0 0,-352.8 -453.375,0 z"
+           style="fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round"
+           id="path5705" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="line2d_1">
+        <path
+           inkscape:connector-curvature="0"
+           clip-path="url(#p5873ec822d)"
+           d="m 73.125,317.405 18.135,-3.532 18.135,7.313 18.135,-2.313 18.135,-8.592 18.135,-17.3 18.135,-23.153 18.135,7.162 18.135,-9.731 18.135,32.89 18.135,33.68 18.135,26.98 18.135,8.672 18.135,1.094 18.135,-13.971 18.135,-26.358 18.135,-32.361 18.135,-27.336 18.135,-46.816 18.135,14.654 18.135,11.097 18.135,14.471 18.135,18.853 18.135,12.842"
+           style="fill:none;stroke:#0000ff;stroke-linecap:square;stroke-linejoin:round"
+           id="path5708" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="line2d_2">
+        <path
+           inkscape:connector-curvature="0"
+           clip-path="url(#p5873ec822d)"
+           d="m 73.125,290.419 18.135,0.904 18.135,7.717 18.135,-0.462 18.135,-9.282 18.135,-22.691 18.135,-28.308 18.135,10.761 18.135,-18.994 18.135,36.746 18.135,38.34 18.135,31.383 18.135,10.173 18.135,1.293 18.135,-14.972 18.135,-31.412 18.135,-34.889 18.135,-24.548 18.135,-52.92 18.135,22.746 18.135,11.947 18.135,16.96 18.135,18.711 18.135,15.18"
+           style="fill:none;stroke:#008000;stroke-linecap:square;stroke-linejoin:round"
+           id="path5711" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="line2d_3">
+        <path
+           inkscape:connector-curvature="0"
+           clip-path="url(#p5873ec822d)"
+           d="m 73.125,274.106 18.135,1.418 18.135,9.352 18.135,0.257 18.135,-9.923 18.135,-25.857 18.135,-29.318 18.135,12.265 18.135,-30.325 18.135,37.355 18.135,40.293 18.135,34.869 18.135,12.675 18.135,1.296 18.135,-15.927 18.135,-34.02 18.135,-37.961 18.135,-20.806 18.135,-56.127 18.135,24.578 18.135,12.832 18.135,18.522 18.135,18.422 18.135,18.609"
+           style="fill:none;stroke:#ff0000;stroke-linecap:square;stroke-linejoin:round"
+           id="path5714" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="line2d_4">
+        <path
+           inkscape:connector-curvature="0"
+           clip-path="url(#p5873ec822d)"
+           d="m 73.125,254.786 18.135,3.736 18.135,10.196 18.135,1.152 18.135,-10.819 18.135,-29.054 18.135,-30.646 18.135,14.85 18.135,-42.118 18.135,29.59 18.135,30.941 18.135,36.983 18.135,9.259 18.135,-8.351 18.135,-14.013 18.135,-19.279 18.135,-31.598 18.135,-11.658 18.135,-60.409 18.135,28.522 18.135,13.397 18.135,20.103 18.135,18.727 18.135,20.758"
+           style="fill:none;stroke:#00bfbf;stroke-linecap:square;stroke-linejoin:round"
+           id="path5717" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="line2d_5">
+        <path
+           inkscape:connector-curvature="0"
+           clip-path="url(#p5873ec822d)"
+           d="m 73.125,221.318 18.135,3.169 18.135,8.739 18.135,1.219 18.135,-13.076 18.135,-36.29 18.135,-34.53 18.135,24.196 18.135,-65.768 18.135,24.619 18.135,29.218 18.135,19.305 18.135,1.712 18.135,8.342 18.135,-5.632 18.135,-27.733 18.135,-23.753 18.135,8.884 18.135,-70.8837 18.135,42.2947 18.135,18.971 18.135,25.404 18.135,18.866 18.135,23.028"
+           style="fill:none;stroke:#bf00bf;stroke-linecap:square;stroke-linejoin:round"
+           id="path5720" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="matplotlib.axis_1">
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_1">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_6">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 73.125,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5725" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_7">
+            <defs
+               id="defs5728">
+              <path
+                 inkscape:connector-curvature="0"
+                 d="M 0,0 0,-4"
+                 id="mc7db9fdffb"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5731">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5733" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_8">
+            <defs
+               id="defs5736">
+              <path
+                 inkscape:connector-curvature="0"
+                 d="M 0,0 0,4"
+                 id="m5a7d422ac3"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5739">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5741" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_1">
+            <!-- 0 -->
+            <defs
+               id="defs5744">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 31.7812,66.4062 q -7.6093,0 -11.4531,-7.5 Q 16.5,51.4219 16.5,36.375 q 0,-14.9844 3.8281,-22.4844 3.8438,-7.49998 11.4531,-7.49998 7.6719,0 11.5,7.49998 3.8438,7.5 3.8438,22.4844 0,15.0469 -3.8438,22.5312 -3.8281,7.5 -11.5,7.5 m 0,7.8126 q 12.2657,0 18.7344,-9.7032 6.4688,-9.6875 6.4688,-28.1406 0,-18.4062 -6.4688,-28.10938 -6.4687,-9.6875 -18.7344,-9.6875 -12.25,0 -18.7187,9.6875 -6.46875,9.70318 -6.46875,28.10938 0,18.4531 6.46875,28.1406 6.4687,9.7032 18.7187,9.7032"
+                 id="DejaVuSans-30" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,70.101562,410.01812)"
+               id="g5747">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-30"
+                 id="use5749" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_2">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_9">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 109.395,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5753" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_10">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5756">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="109.395"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5758" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_11">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5761">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="109.395"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5763" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_2">
+            <!-- 2 -->
+            <defs
+               id="defs5766">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 19.1875,8.29688 34.4219,0 0,-8.29688 -46.28128,0 0,8.29688 Q 12.9375,14.1094 22.625,23.8906 q 9.7031,9.7969 12.1875,12.6406 4.7344,5.3126 6.6094,9 1.8906,3.6876 1.8906,7.25 0,5.8126 -4.0781,9.4688 -4.0782,3.6719 -10.625,3.6719 -4.6406,0 -9.7969,-1.6094 -5.1406,-1.6094 -11,-4.8906 l 0,9.9687 q 5.9531,2.3906 11.125,3.6094 5.1875,1.2188 9.4844,1.2188 11.3281,0 18.0625,-5.6719 6.7344,-5.6563 6.7344,-15.125 0,-4.5 -1.6876,-8.5313 Q 49.8594,40.875 45.4062,35.4062 44.1875,33.9844 37.6406,27.2188 31.1094,20.4531 19.1875,8.29688"
+                 id="DejaVuSans-32" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,106.61813,410.01812)"
+               id="g5769">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-32"
+                 id="use5771" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_3">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_12">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 145.665,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5775" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_13">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5778">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="145.66499"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5780" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_14">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5783">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="145.66499"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5785" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_3">
+            <!-- 4 -->
+            <defs
+               id="defs5788">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 37.7969,64.3125 -24.9063,-38.9219 24.9063,0 z m -2.5938,8.5937 12.4063,0 0,-47.5156 10.4062,0 0,-8.2031 -10.4062,0 0,-17.1875 -9.8125,0 0,17.1875 -32.90628,0 0,9.5156 z"
+                 id="DejaVuSans-34" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,142.4775,410.01812)"
+               id="g5791">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-34"
+                 id="use5793" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_4">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_15">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 181.935,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5797" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_16">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5800">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="181.935"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5802" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_17">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5805">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="181.935"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5807" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_4">
+            <!-- 6 -->
+            <defs
+               id="defs5810">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 33.0156,40.375 q -6.6406,0 -10.5312,-4.5469 -3.875,-4.5312 -3.875,-12.4375 0,-7.8594 3.875,-12.4375 3.8906,-4.56248 10.5312,-4.56248 6.6406,0 10.5156,4.56248 3.875,4.5781 3.875,12.4375 0,7.9063 -3.875,12.4375 -3.875,4.5469 -10.5156,4.5469 m 19.5782,30.9219 0,-8.9844 q -3.7188,1.75 -7.5,2.6719 -3.7813,0.9375 -7.5,0.9375 -9.7657,0 -14.9219,-6.5938 -5.1407,-6.5937 -5.875,-19.9219 2.875,4.25 7.2187,6.5157 4.3594,2.2656 9.5782,2.2656 10.9843,0 17.3593,-6.6719 6.375,-6.6562 6.375,-18.125 0,-11.2344 -6.6406,-18.03122 -6.6406,-6.78126 -17.6719,-6.78126 -12.6562,0 -19.3437,9.6875 -6.68752,9.70318 -6.68752,28.10938 0,17.2812 8.20312,27.5625 8.2031,10.2813 22.0156,10.2813 3.7188,0 7.5,-0.7344 3.7813,-0.7344 7.8907,-2.1875"
+                 id="DejaVuSans-36" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,178.91437,410.01812)"
+               id="g5813">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-36"
+                 id="use5815" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_5">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_18">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 218.205,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5819" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_19">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5822">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="218.205"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5824" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_20">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5827">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="218.205"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5829" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_5">
+            <!-- 8 -->
+            <defs
+               id="defs5832">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 31.7812,34.625 q -7.0312,0 -11.0624,-3.7656 -4.0157,-3.7656 -4.0157,-10.3438 0,-6.5937 4.0157,-10.3594 4.0312,-3.76558 11.0624,-3.76558 7.0313,0 11.0782,3.78128 4.0625,3.7969 4.0625,10.3437 0,6.5782 -4.0313,10.3438 -4.0156,3.7656 -11.1094,3.7656 m -9.8593,4.1875 Q 15.5781,40.375 12.0312,44.7188 8.5,49.0781 8.5,55.3281 q 0,8.7344 6.2188,13.8125 6.2343,5.0782 17.0624,5.0782 10.8907,0 17.0938,-5.0782 6.2031,-5.0781 6.2031,-13.8125 0,-6.25 -3.5469,-10.6093 Q 48,40.375 41.7031,38.8125 q 7.125,-1.6563 11.0938,-6.5 3.9843,-4.8281 3.9843,-11.7969 0,-10.60935 -6.4687,-16.28122 -6.4687,-5.65626 -18.5313,-5.65626 -12.0468,0 -18.5312,5.65626 -6.46875,5.67187 -6.46875,16.28122 0,6.9688 3.99995,11.7969 4.0157,4.8437 11.1407,6.5 m -3.6094,15.5781 q 0,-5.6562 3.5313,-8.8281 3.5468,-3.1719 9.9374,-3.1719 6.3594,0 9.9376,3.1719 3.5937,3.1719 3.5937,8.8281 0,5.6719 -3.5937,8.8438 -3.5782,3.1718 -9.9376,3.1718 -6.3906,0 -9.9374,-3.1718 -3.5313,-3.1719 -3.5313,-8.8438"
+                 id="DejaVuSans-38" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,215.205,410.01812)"
+               id="g5835">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-38"
+                 id="use5837" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_6">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_21">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 254.475,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5841" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_22">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5844">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="254.47501"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5846" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_23">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5849">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="254.47501"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5851" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_6">
+            <!-- 10 -->
+            <defs
+               id="defs5854">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 12.4062,8.29688 16.1094,0 0,55.62502 -17.5312,-3.5157 0,8.9844 17.4375,3.5156 9.8593,0 0,-64.60932 16.1094,0 0,-8.29688 -41.9844,0 z"
+                 id="DejaVuSans-31" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,247.8975,410.01812)"
+               id="g5857">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31"
+                 id="use5859" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30"
+                 id="use5861" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_7">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_24">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 290.745,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5865" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_25">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5868">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="290.745"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5870" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_26">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5873">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="290.745"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5875" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_7">
+            <!-- 12 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,284.37,410.01812)"
+               id="g5878">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31"
+                 id="use5880" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-32"
+                 id="use5882" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_8">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_27">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 327.015,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5886" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_28">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5889">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="327.01501"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5891" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_29">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5894">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="327.01501"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5896" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_8">
+            <!-- 14 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,320.37563,410.01812)"
+               id="g5899">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31"
+                 id="use5901" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-34"
+                 id="use5903" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_9">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_30">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 363.285,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5907" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_31">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5910">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="363.285"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5912" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_32">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5915">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="363.285"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5917" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_9">
+            <!-- 16 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,356.68687,410.01812)"
+               id="g5920">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31"
+                 id="use5922" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-36"
+                 id="use5924" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_10">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_33">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 399.555,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5928" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_34">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5931">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="399.55499"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5933" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_35">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5936">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="399.55499"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5938" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_10">
+            <!-- 18 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,392.98969,410.01812)"
+               id="g5941">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31"
+                 id="use5943" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-38"
+                 id="use5945" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_11">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_36">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 435.825,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5949" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_37">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5952">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="435.82501"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5954" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_38">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5957">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="435.82501"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5959" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_11">
+            <!-- 20 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,429.02812,410.01812)"
+               id="g5962">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-32"
+                 id="use5964" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30"
+                 id="use5966" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_12">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_39">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 472.095,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5970" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_40">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5973">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="472.095"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5975" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_41">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5978">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="472.095"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use5980" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_12">
+            <!-- 22 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,465.50063,410.01812)"
+               id="g5983">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-32"
+                 id="use5985" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-32"
+                 id="use5987" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_13">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_42">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 508.365,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path5991" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_43">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5994">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="508.36499"
+                 xlink:href="#mc7db9fdffb"
+                 y="396.89999"
+                 id="use5996" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_44">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g5999">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="508.36499"
+                 xlink:href="#m5a7d422ac3"
+                 y="44.099998"
+                 id="use6001" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_13">
+            <!-- 24 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,501.50625,410.01812)"
+               id="g6004">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-32"
+                 id="use6006" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-34"
+                 id="use6008" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_14">
+          <!-- Hour -->
+          <defs
+             id="defs6011">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 9.8125,72.9062 9.8594,0 0,-29.8906 35.8437,0 0,29.8906 9.8594,0 0,-72.9062 -9.8594,0 0,34.7188 -35.8437,0 0,-34.7188 -9.8594,0 z"
+               id="DejaVuSans-48" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 30.6094,48.3906 q -7.2188,0 -11.4219,-5.6406 -4.2031,-5.6406 -4.2031,-15.4531 0,-9.8125 4.1718,-15.4531 4.1876,-5.64068 11.4532,-5.64068 7.1875,0 11.375,5.65628 4.2031,5.6718 4.2031,15.4375 0,9.7187 -4.2031,15.4062 -4.1875,5.6875 -11.375,5.6875 m 0,7.6094 q 11.7187,0 18.4062,-7.625 6.7032,-7.6094 6.7032,-21.0781 0,-13.4219 -6.7032,-21.07815 -6.6875,-7.64063 -18.4062,-7.64063 -11.7656,0 -18.4375,7.64063 -6.65628,7.65625 -6.65628,21.07815 0,13.4687 6.65628,21.0781 Q 18.8438,56 30.6094,56"
+               id="DejaVuSans-6f" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 41.1094,46.2969 q -1.5156,0.875 -3.2969,1.2812 Q 36.0312,48 33.8906,48 26.2656,48 22.1875,43.0469 18.1094,38.0938 18.1094,28.8125 l 0,-28.8125 -9.03128,0 0,54.6875 9.03128,0 0,-8.5 q 2.8437,4.9844 7.375,7.3906 Q 30.0312,56 36.5312,56 q 0.9219,0 2.0469,-0.125 1.125,-0.1094 2.4844,-0.3594 z"
+               id="DejaVuSans-72" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 8.5,21.5781 0,33.1094 8.9844,0 0,-32.7656 q 0,-7.7657 3.0156,-11.6563 3.0312,-3.87498 9.0938,-3.87498 7.2656,0 11.4843,4.64058 4.2344,4.6407 4.2344,12.6563 l 0,31 8.9844,0 0,-54.6875 -8.9844,0 0,8.40625 Q 42.0469,3.42188 37.7188,1 33.4062,-1.42188 27.6875,-1.42188 18.2656,-1.42188 13.375,4.4375 8.5,10.2969 8.5,21.5781 M 31.1094,56 z"
+               id="DejaVuSans-75" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.12,0,0,-0.12,285.94875,426.63187)"
+             id="g6017">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-48"
+               id="use6019" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="75.195312"
+               xlink:href="#DejaVuSans-6f"
+               id="use6021" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="136.37695"
+               xlink:href="#DejaVuSans-75"
+               id="use6023" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="199.75586"
+               xlink:href="#DejaVuSans-72"
+               id="use6025" />
+          </g>
+        </g>
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="matplotlib.axis_2">
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_1">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_45">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 73.125,396.9 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path6030" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_46">
+            <defs
+               id="defs6033">
+              <path
+                 inkscape:connector-curvature="0"
+                 d="M 0,0 4,0"
+                 id="md7965d1ba0"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6036">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0"
+                 y="396.89999"
+                 id="use6038" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_47">
+            <defs
+               id="defs6041">
+              <path
+                 inkscape:connector-curvature="0"
+                 d="M 0,0 -4,0"
+                 id="md9a1c1a7cd"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6044">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd"
+                 y="396.89999"
+                 id="use6046" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_15">
+            <!-- 0 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,63.078125,400.21125)"
+               id="g6049">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-30"
+                 id="use6051" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_2">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_48">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 73.125,332.755 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path6055" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_49">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6058">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0"
+                 y="332.75455"
+                 id="use6060" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_50">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6063">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd"
+                 y="332.75455"
+                 id="use6065" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_16">
+            <!-- 20 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,55.53125,336.0658)"
+               id="g6068">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-32"
+                 id="use6070" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30"
+                 id="use6072" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_3">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_51">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 73.125,268.609 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path6076" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_52">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6079">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0"
+                 y="268.6091"
+                 id="use6081" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_53">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6084">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd"
+                 y="268.6091"
+                 id="use6086" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_17">
+            <!-- 40 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,55.23875,271.92034)"
+               id="g6089">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-34"
+                 id="use6091" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30"
+                 id="use6093" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_4">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_54">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 73.125,204.464 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path6097" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_55">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6100">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0"
+                 y="204.46364"
+                 id="use6102" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_56">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6105">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd"
+                 y="204.46364"
+                 id="use6107" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_18">
+            <!-- 60 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,55.49,207.77489)"
+               id="g6110">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-36"
+                 id="use6112" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30"
+                 id="use6114" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_5">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_57">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 73.125,140.318 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path6118" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_58">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6121">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0"
+                 y="140.31818"
+                 id="use6123" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_59">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6126">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd"
+                 y="140.31818"
+                 id="use6128" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_19">
+            <!-- 80 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,55.465625,143.62943)"
+               id="g6131">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-38"
+                 id="use6133" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30"
+                 id="use6135" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_6">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_60">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d)"
+               d="m 73.125,76.1727 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path6139" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_61">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6142">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0"
+                 y="76.172729"
+                 id="use6144" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_62">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g6147">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd"
+                 y="76.172729"
+                 id="use6149" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_20">
+            <!-- 100 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,48.335,79.483977)"
+               id="g6152">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31"
+                 id="use6154" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30"
+                 id="use6156" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="127.24609"
+                 xlink:href="#DejaVuSans-30"
+                 id="use6158" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_21">
+          <!-- Net demand (MW) -->
+          <defs
+             id="defs6161">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 45.4062,46.3906 0,29.5938 8.9844,0 0,-75.9844 -8.9844,0 0,8.20312 Q 42.5781,3.32812 38.25,0.953125 33.9375,-1.42188 27.875,-1.42188 q -9.9062,0 -16.1406,7.90626 -6.21878,7.92182 -6.21878,20.81252 0,12.8906 6.21878,20.7969 Q 17.9688,56 27.875,56 q 6.0625,0 10.375,-2.375 4.3281,-2.3594 7.1562,-7.2344 M 14.7969,27.2969 q 0,-9.9063 4.0781,-15.5469 4.0781,-5.64062 11.2031,-5.64062 7.125,0 11.2188,5.64062 4.1093,5.6406 4.1093,15.5469 0,9.9062 -4.1093,15.5469 -4.0938,5.6406 -11.2188,5.6406 -7.125,0 -11.2031,-5.6406 -4.0781,-5.6407 -4.0781,-15.5469"
+               id="DejaVuSans-64" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="M 52,44.1875 Q 55.375,50.25 60.0625,53.125 64.75,56 71.0938,56 q 8.5468,0 13.1874,-5.9844 4.6407,-5.9687 4.6407,-17 l 0,-33.0156 -9.0313,0 0,32.7188 q 0,7.8593 -2.7968,11.6562 -2.7813,3.8125 -8.4844,3.8125 -6.9844,0 -11.0469,-4.6406 -4.0469,-4.625 -4.0469,-12.6407 l 0,-30.9062 -9.0312,0 0,32.7188 q 0,7.9062 -2.7813,11.6874 -2.7812,3.7813 -8.5937,3.7813 -6.8906,0 -10.9532,-4.6563 -4.0468,-4.6562 -4.0468,-12.625 l 0,-30.9062 -9.03128,0 0,54.6875 9.03128,0 0,-8.5 q 3.0781,5.0313 7.375,7.4219 Q 29.7812,56 35.6875,56 41.6562,56 45.8281,52.9688 50,49.9531 52,44.1875"
+               id="DejaVuSans-6d" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 9.8125,72.9062 14.7031,0 18.5938,-49.6093 18.7031,49.6093 14.7031,0 0,-72.9062 -9.625,0 0,64.0156 -18.7968,-50 -9.9063,0 -18.7969,50 0,-64.0156 -9.5781,0 z"
+               id="DejaVuSans-4d" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 3.32812,72.9062 9.95308,0 15.3282,-61.625 15.2812,61.625 11.0938,0 15.3281,-61.625 15.2813,61.625 10.0156,0 L 77.2969,0 64.8906,0 49.5156,63.2812 33.9844,0 21.5781,0 z"
+               id="DejaVuSans-57" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 8.01562,75.875 7.81248,0 Q 23.1406,64.3594 26.7812,53.3125 30.4219,42.2812 30.4219,31.3906 30.4219,20.4531 26.7812,9.375 23.1406,-1.70312 15.8281,-13.1875 l -7.81248,0 Q 14.5,-2 17.7031,9.0625 q 3.2031,11.0625 3.2031,22.3281 0,11.2813 -3.2031,22.2656 -3.2031,11 -9.68748,22.2188"
+               id="DejaVuSans-29" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="M 31,75.875 Q 24.4688,64.6562 21.2812,53.6562 18.1094,42.6719 18.1094,31.3906 18.1094,20.125 21.3125,9.0625 24.5156,-2 31,-13.1875 l -7.8125,0 Q 15.875,-1.70312 12.2344,9.375 8.59375,20.4531 8.59375,31.3906 q 0,10.8906 3.60935,21.9219 3.625,11.0469 10.9844,22.5625 z"
+               id="DejaVuSans-28" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 18.3125,70.2188 0,-15.5313 18.5,0 0,-6.9844 -18.5,0 0,-29.6875 q 0,-6.6875 1.8281,-8.59372 1.8282,-1.90626 7.4532,-1.90626 l 9.2187,0 0,-7.51562 -9.2187,0 Q 17.1875,0 13.2344,3.875 9.28125,7.76562 9.28125,18.0156 l 0,29.6875 -6.59375,0 0,6.9844 6.59375,0 0,15.5313 z"
+               id="DejaVuSans-74" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 54.8906,33.0156 0,-33.0156 -8.9844,0 0,32.7188 q 0,7.7656 -3.0312,11.6093 -3.0312,3.8594 -9.0781,3.8594 -7.2813,0 -11.4844,-4.6406 -4.2031,-4.625 -4.2031,-12.6407 l 0,-30.9062 -9.03128,0 0,54.6875 9.03128,0 0,-8.5 q 3.2344,4.9375 7.5937,7.375 Q 30.0781,56 35.7969,56 q 9.4219,0 14.25,-5.8281 4.8437,-5.8281 4.8437,-17.1563"
+               id="DejaVuSans-6e" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 9.8125,72.9062 13.2813,0 32.3281,-60.9843 0,60.9843 9.5625,0 L 64.9844,0 51.7031,0 19.3906,60.9844 19.3906,0 9.8125,0 z"
+               id="DejaVuSans-4e" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d=""
+               id="DejaVuSans-20" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 56.2031,29.5938 0,-4.3907 -41.3125,0 q 0.5938,-9.2812 5.5938,-14.1406 5,-4.85938 13.9375,-4.85938 5.1719,0 10.0312,1.26563 4.8594,1.26563 9.6563,3.81245 l 0,-8.49995 q -4.8438,-2.046875 -9.9219,-3.125 -5.0781,-1.07813 -10.2969,-1.07813 -13.0937,0 -20.7344,7.60938 -7.64058,7.625 -7.64058,20.625 0,13.4219 7.24998,21.2969 Q 20.0156,56 32.3281,56 q 11.0313,0 17.4531,-7.1094 6.4219,-7.0937 6.4219,-19.2968 m -8.9843,2.6406 q -0.0938,7.3594 -4.125,11.75 -4.0313,4.4062 -10.6719,4.4062 -7.5157,0 -12.0313,-4.25 -4.5156,-4.25 -5.2031,-11.9687 z"
+               id="DejaVuSans-65" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 34.2812,27.4844 q -10.8906,0 -15.0937,-2.4844 -4.2031,-2.4844 -4.2031,-8.5 0,-4.7812 3.1562,-7.59375 3.1563,-2.79687 8.5625,-2.79687 7.4844,0 12,5.29682 4.5157,5.2969 4.5157,14.0782 l 0,2 z m 17.9219,3.7187 0,-31.2031 -8.9843,0 0,8.29688 Q 40.1406,3.32812 35.5469,0.953125 30.9531,-1.42188 24.3125,-1.42188 q -8.3906,0 -13.3594,4.71876 Q 6,8.01562 6,15.9219 q 0,9.2187 6.1719,13.9062 6.1875,4.6875 18.4375,4.6875 l 12.6094,0 0,0.8906 q 0,6.2032 -4.0782,9.5938 -4.0781,3.3906 -11.4531,3.3906 -4.6875,0 -9.1406,-1.125 -4.4375,-1.125 -8.5313,-3.375 l 0,8.3125 q 4.9219,1.9063 9.5625,2.8438 Q 24.2188,56 28.6094,56 q 11.875,0 17.7344,-6.1562 5.8593,-6.1407 5.8593,-18.6407"
+               id="DejaVuSans-61" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0,-0.12,-0.12,0,40.839375,274.75594)"
+             id="g6175">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-4e"
+               id="use6177" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="74.804688"
+               xlink:href="#DejaVuSans-65"
+               id="use6179" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="136.32812"
+               xlink:href="#DejaVuSans-74"
+               id="use6181" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="175.53711"
+               xlink:href="#DejaVuSans-20"
+               id="use6183" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="207.32422"
+               xlink:href="#DejaVuSans-64"
+               id="use6185" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="270.80078"
+               xlink:href="#DejaVuSans-65"
+               id="use6187" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="332.32422"
+               xlink:href="#DejaVuSans-6d"
+               id="use6189" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="429.73633"
+               xlink:href="#DejaVuSans-61"
+               id="use6191" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="491.01562"
+               xlink:href="#DejaVuSans-6e"
+               id="use6193" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="554.39453"
+               xlink:href="#DejaVuSans-64"
+               id="use6195" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="617.87109"
+               xlink:href="#DejaVuSans-20"
+               id="use6197" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="649.6582"
+               xlink:href="#DejaVuSans-28"
+               id="use6199" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="688.67188"
+               xlink:href="#DejaVuSans-4d"
+               id="use6201" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="774.95117"
+               xlink:href="#DejaVuSans-57"
+               id="use6203" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="873.82812"
+               xlink:href="#DejaVuSans-29"
+               id="use6205" />
+          </g>
+        </g>
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="patch_3">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 73.125,396.9 0,-352.8"
+           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:round"
+           id="path6208" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="patch_4">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 73.125,396.9 453.375,0"
+           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:round"
+           id="path6211" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="patch_5">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 526.5,396.9 0,-352.8"
+           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:round"
+           id="path6214" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="patch_6">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 73.125,44.1 453.375,0"
+           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:round"
+           id="path6217" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="text_22">
+        <!-- Weekday net demand contours -->
+        <defs
+           id="defs6220">
+          <path
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0"
+             d="M 32.1719,-5.07812 Q 28.375,-14.8438 24.75,-17.8125 q -3.6094,-2.9844 -9.6562,-2.9844 l -7.18755,0 0,7.5157 5.28125,0 q 3.7031,0 5.75,1.7656 2.0625,1.74998 4.5469,8.29685 L 25.0938,0.875 2.98438,54.6875 l 9.51562,0 17.0938,-42.7656 17.0937,42.7656 9.5156,0 z"
+             id="DejaVuSans-79" />
+          <path
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0"
+             d="m 9.07812,75.9844 9.03128,0 0,-44.875 26.8125,23.5781 11.4687,0 -29,-25.5781 L 57.625,0 45.9062,0 18.1094,26.7031 18.1094,0 9.07812,0 z"
+             id="DejaVuSans-6b" />
+          <path
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0"
+             d="m 44.2812,53.0781 0,-8.5 q -3.7968,1.9531 -7.9062,2.9219 -4.0938,0.9844 -8.5,0.9844 -6.6875,0 -10.0312,-2.0469 Q 14.5,44.3906 14.5,40.2812 q 0,-3.125 2.3906,-4.9062 2.3906,-1.7812 9.625,-3.3906 l 3.0782,-0.6875 q 9.5624,-2.0469 13.5937,-5.7813 4.0313,-3.7344 4.0313,-10.4218 0,-7.62505 -6.0313,-12.07818 -6.0313,-4.4375 -16.5781,-4.4375 -4.3906,0 -9.1563,0.85938 Q 10.6875,0.296875 5.42188,2 l 0,9.2812 q 4.98432,-2.5937 9.81252,-3.89058 4.8281,-1.28124 9.5781,-1.28124 6.3437,0 9.75,2.17187 3.4219,2.17185 3.4219,6.12495 0,3.6563 -2.4688,5.6094 -2.4531,1.9532 -10.8125,3.7656 l -3.125,0.7344 q -8.3437,1.75 -12.06248,5.3906 -3.70312,3.6407 -3.70312,9.9844 0,7.7188 5.4687,11.9063 Q 16.75,56 26.8125,56 q 4.9687,0 9.3594,-0.7344 4.4062,-0.7187 8.1093,-2.1875"
+             id="DejaVuSans-73" />
+          <path
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0"
+             d="m 48.7812,52.5938 0,-8.4063 q -3.8124,2.1094 -7.6406,3.1563 -3.8281,1.0468 -7.7344,1.0468 -8.75,0 -13.5937,-5.5468 -4.8281,-5.5313 -4.8281,-15.5469 0,-10.0157 4.8281,-15.5625 4.8437,-5.53128 13.5937,-5.53128 3.9063,0 7.7344,1.04688 3.8282,1.04688 7.6406,3.1562 l 0,-8.31245 q -3.7656,-1.75 -7.7968,-2.625 -4.0156,-0.89063 -8.5625,-0.89063 -12.3594,0 -19.6407,7.76563 -7.26558,7.76565 -7.26558,20.95315 0,13.375 7.34378,21.0312 Q 20.2188,56 33.0156,56 q 4.1406,0 8.0938,-0.8594 3.9531,-0.8437 7.6718,-2.5468"
+             id="DejaVuSans-63" />
+        </defs>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           transform="matrix(0.144,0,0,-0.144,187.52287,39.1)"
+           id="g6226">
+          <use
+             height="1"
+             width="1"
+             y="0"
+             x="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             xlink:href="#DejaVuSans-57"
+             id="use6228" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="93.001953"
+             xlink:href="#DejaVuSans-65"
+             id="use6230" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="154.52539"
+             xlink:href="#DejaVuSans-65"
+             id="use6232" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="216.04883"
+             xlink:href="#DejaVuSans-6b"
+             id="use6234" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="273.95898"
+             xlink:href="#DejaVuSans-64"
+             id="use6236" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="337.43555"
+             xlink:href="#DejaVuSans-61"
+             id="use6238" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="398.71484"
+             xlink:href="#DejaVuSans-79"
+             id="use6240" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="457.89453"
+             xlink:href="#DejaVuSans-20"
+             id="use6242" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="489.68164"
+             xlink:href="#DejaVuSans-6e"
+             id="use6244" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="553.06055"
+             xlink:href="#DejaVuSans-65"
+             id="use6246" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="614.58398"
+             xlink:href="#DejaVuSans-74"
+             id="use6248" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="653.79297"
+             xlink:href="#DejaVuSans-20"
+             id="use6250" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="685.58008"
+             xlink:href="#DejaVuSans-64"
+             id="use6252" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="749.05664"
+             xlink:href="#DejaVuSans-65"
+             id="use6254" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="810.58008"
+             xlink:href="#DejaVuSans-6d"
+             id="use6256" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="907.99219"
+             xlink:href="#DejaVuSans-61"
+             id="use6258" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="969.27148"
+             xlink:href="#DejaVuSans-6e"
+             id="use6260" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1032.6504"
+             xlink:href="#DejaVuSans-64"
+             id="use6262" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1096.127"
+             xlink:href="#DejaVuSans-20"
+             id="use6264" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1127.9141"
+             xlink:href="#DejaVuSans-63"
+             id="use6266" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1182.8945"
+             xlink:href="#DejaVuSans-6f"
+             id="use6268" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1244.0762"
+             xlink:href="#DejaVuSans-6e"
+             id="use6270" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1307.4551"
+             xlink:href="#DejaVuSans-74"
+             id="use6272" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1346.6641"
+             xlink:href="#DejaVuSans-6f"
+             id="use6274" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1407.8457"
+             xlink:href="#DejaVuSans-75"
+             id="use6276" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1471.2246"
+             xlink:href="#DejaVuSans-72"
+             id="use6278" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1512.3379"
+             xlink:href="#DejaVuSans-73"
+             id="use6280" />
+        </g>
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="legend_1">
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="patch_7">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 423.416,161.302 95.884,0 0,-110.002 -95.884,0 0,110.002 z"
+             style="fill:#ffffff;stroke:#000000;stroke-linecap:butt;stroke-linejoin:round"
+             id="path6284" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_63">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 433.496,62.9617 20.16,0"
+             style="fill:none;stroke:#0000ff;stroke-linecap:square;stroke-linejoin:round"
+             id="path6287" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_64" />
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_23">
+          <!-- 2.0% -->
+          <defs
+             id="defs6291">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="M 10.6875,12.4062 21,12.4062 21,0 10.6875,0 z"
+               id="DejaVuSans-2e" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 72.7031,32.0781 q -4.25,0 -6.6719,-3.6093 -2.4062,-3.6094 -2.4062,-10.0626 0,-6.3437 2.4062,-9.98432 2.4219,-3.64063 6.6719,-3.64063 4.1563,0 6.5625,3.64063 2.4219,3.64062 2.4219,9.98432 0,6.4063 -2.4219,10.0313 -2.4062,3.6406 -6.5625,3.6406 m 0,6.2031 q 7.7188,0 12.25,-5.375 4.5469,-5.3593 4.5469,-14.5 0,-9.12495 -4.5625,-14.48432 -4.5625,-5.34376 -12.2344,-5.34376 -7.8125,0 -12.3593,5.34376 -4.5313,5.35937 -4.5313,14.48432 0,9.1876 4.5625,14.5313 4.5625,5.3437 12.3281,5.3437 M 22.3125,68.0156 q -4.2031,0 -6.625,-3.6406 -2.4063,-3.625 -2.4063,-9.9844 0,-6.4375 2.3907,-10.0625 2.3906,-3.6093 6.6406,-3.6093 4.25,0 6.6563,3.6093 2.4218,3.625 2.4218,10.0625 0,6.2969 -2.4375,9.9532 -2.4375,3.6718 -6.6406,3.6718 m 44.0937,6.2032 7.8126,0 -45.6094,-75.64068 -7.8125,0 z m -44.0937,0 q 7.7187,0 12.2969,-5.3438 4.5937,-5.3438 4.5937,-14.4844 0,-9.2187 -4.5625,-14.5468 -4.5625,-5.3282 -12.3281,-5.3282 -7.7656,0 -12.2813,5.3438 -4.51558,5.3594 -4.51558,14.5312 0,9.0938 4.53128,14.4532 4.5469,5.375 12.2656,5.375"
+               id="DejaVuSans-25" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.144,0,0,-0.144,469.49625,68.00175)"
+             id="g6295">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-32"
+               id="use6297" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="63.623047"
+               xlink:href="#DejaVuSans-2e"
+               id="use6299" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="95.410156"
+               xlink:href="#DejaVuSans-30"
+               id="use6301" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="159.0332"
+               xlink:href="#DejaVuSans-25"
+               id="use6303" />
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_65">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 433.496,84.0982 20.16,0"
+             style="fill:none;stroke:#008000;stroke-linecap:square;stroke-linejoin:round"
+             id="path6306" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_66" />
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_24">
+          <!-- 25.0% -->
+          <defs
+             id="defs6310">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 10.7969,72.9062 38.7187,0 0,-8.3124 -29.6875,0 0,-17.8594 q 2.1407,0.7344 4.2813,1.0937 2.1562,0.3594 4.3125,0.3594 12.2031,0 19.3281,-6.6875 7.1406,-6.6875 7.1406,-18.1094 0,-11.7656 -7.3281,-18.29685 -7.3281,-6.51563 -20.6563,-6.51563 -4.5937,0 -9.3593,0.781255 -4.75,0.78125 -9.82815,2.343745 l 0,9.92188 q 4.39065,-2.39062 9.07815,-3.5625 4.6875,-1.17188 9.9062,-1.17188 8.4531,0 13.375,4.43748 4.9375,4.4375 4.9375,12.0625 0,7.6094 -4.9375,12.0469 -4.9219,4.4531 -13.375,4.4531 -3.9531,0 -7.8906,-0.875 -3.9219,-0.875 -8.0156,-2.7344 z"
+               id="DejaVuSans-35" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.144,0,0,-0.144,469.49625,89.13825)"
+             id="g6313">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-32"
+               id="use6315" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="63.623047"
+               xlink:href="#DejaVuSans-35"
+               id="use6317" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="127.24609"
+               xlink:href="#DejaVuSans-2e"
+               id="use6319" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="159.0332"
+               xlink:href="#DejaVuSans-30"
+               id="use6321" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="222.65625"
+               xlink:href="#DejaVuSans-25"
+               id="use6323" />
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_67">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 433.496,105.235 20.16,0"
+             style="fill:none;stroke:#ff0000;stroke-linecap:square;stroke-linejoin:round"
+             id="path6326" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_68" />
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_25">
+          <!-- 50.0% -->
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.144,0,0,-0.144,469.49625,110.27475)"
+             id="g6330">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-35"
+               id="use6332" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="63.623047"
+               xlink:href="#DejaVuSans-30"
+               id="use6334" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="127.24609"
+               xlink:href="#DejaVuSans-2e"
+               id="use6336" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="159.0332"
+               xlink:href="#DejaVuSans-30"
+               id="use6338" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="222.65625"
+               xlink:href="#DejaVuSans-25"
+               id="use6340" />
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_69">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 433.496,126.371 20.16,0"
+             style="fill:none;stroke:#00bfbf;stroke-linecap:square;stroke-linejoin:round"
+             id="path6343" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_70" />
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_26">
+          <!-- 75.0% -->
+          <defs
+             id="defs6347">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 8.20312,72.9062 46.87498,0 0,-4.2031 L 28.6094,0 18.3125,0 l 24.9063,64.5938 -35.01568,0 z"
+               id="DejaVuSans-37" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.144,0,0,-0.144,469.49625,131.41125)"
+             id="g6350">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-37"
+               id="use6352" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="63.623047"
+               xlink:href="#DejaVuSans-35"
+               id="use6354" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="127.24609"
+               xlink:href="#DejaVuSans-2e"
+               id="use6356" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="159.0332"
+               xlink:href="#DejaVuSans-30"
+               id="use6358" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="222.65625"
+               xlink:href="#DejaVuSans-25"
+               id="use6360" />
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_71">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 433.496,147.508 20.16,0"
+             style="fill:none;stroke:#bf00bf;stroke-linecap:square;stroke-linejoin:round"
+             id="path6363" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_72" />
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_27">
+          <!-- 98.0% -->
+          <defs
+             id="defs6367">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 10.9844,1.51562 0,8.98438 Q 14.7031,8.73438 18.5,7.8125 q 3.8125,-0.92188 7.4844,-0.92188 9.7656,0 14.9062,6.56248 5.1563,6.5625 5.8906,19.9531 -2.8281,-4.2031 -7.1874,-6.4531 -4.3438,-2.25 -9.6094,-2.25 -10.9375,0 -17.3125,6.6094 -6.37502,6.625 -6.37502,18.1094 0,11.2187 6.64062,18 6.6406,6.7969 17.6719,6.7969 12.6562,0 19.3125,-9.7032 6.6719,-9.6875 6.6719,-28.1406 0,-17.2344 -8.1876,-27.51562 -8.1718,-10.28126 -21.9843,-10.28126 -3.7188,0 -7.5313,0.73438 -3.7968,0.734375 -7.9062,2.20312 m 19.625,30.90628 q 6.6406,0 10.5156,4.5312 3.8906,4.5469 3.8906,12.4688 0,7.8593 -3.8906,12.4219 -3.875,4.5624 -10.5156,4.5624 -6.6406,0 -10.5156,-4.5624 -3.875,-4.5626 -3.875,-12.4219 0,-7.9219 3.875,-12.4688 3.875,-4.5312 10.5156,-4.5312"
+               id="DejaVuSans-39" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.144,0,0,-0.144,469.49625,152.54775)"
+             id="g6370">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-39"
+               id="use6372" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="63.623047"
+               xlink:href="#DejaVuSans-38"
+               id="use6374" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="127.24609"
+               xlink:href="#DejaVuSans-2e"
+               id="use6376" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="159.0332"
+               xlink:href="#DejaVuSans-30"
+               id="use6378" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="222.65625"
+               xlink:href="#DejaVuSans-25"
+               id="use6380" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       style="stroke-linecap:butt;stroke-linejoin:round"
+       id="axes_1-0"
+       transform="matrix(0.7638822,0,0,0.7638822,353.31667,291.81944)">
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="patch_2-6">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 73.125,396.9 453.375,0 0,-352.8 -453.375,0 z"
+           style="fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round"
+           id="path9941" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="line2d_1-4">
+        <path
+           inkscape:connector-curvature="0"
+           clip-path="url(#p5873ec822d-1)"
+           d="m 73.125,318.694 18.135,11.136 18.135,7.549 18.135,-1.831 18.135,-9.647 18.135,-16.598 18.135,-20.956 18.135,5.875 18.135,-3.948 18.135,34.004 18.135,38.282 18.135,24.657 18.135,11.534 18.135,1.812 18.135,-11.575 18.135,-28.975 18.135,-33.997 18.135,-27.432 18.135,-51.191 18.135,11.062 18.135,6.206 18.135,13.785 18.135,16.469 18.135,15.982"
+           style="fill:none;stroke:#0000ff;stroke-linecap:square;stroke-linejoin:round"
+           id="path9944" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="line2d_2-2">
+        <path
+           inkscape:connector-curvature="0"
+           clip-path="url(#p5873ec822d-1)"
+           d="m 73.125,295.964 18.135,10.048 18.135,10.369 18.135,-0.253 18.135,-9.882 18.135,-21.075 18.135,-25.658 18.135,12.461 18.135,-17.746 18.135,39.286 18.135,44.212 18.135,30.078 18.135,12.053 18.135,1.247 18.135,-12.925 18.135,-34.013 18.135,-35.633 18.135,-24.279 18.135,-58.751 18.135,16.899 18.135,8.532 18.135,13.345 18.135,14.712 18.135,19.285"
+           style="fill:none;stroke:#008000;stroke-linecap:square;stroke-linejoin:round"
+           id="path9947" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="line2d_3-5">
+        <path
+           inkscape:connector-curvature="0"
+           clip-path="url(#p5873ec822d-1)"
+           d="m 73.125,280.636 18.135,12.676 18.135,10.683 18.135,-0.055 18.135,-10.933 18.135,-22.913 18.135,-28.695 18.135,15.465 18.135,-24.468 18.135,38.291 18.135,47.603 18.135,33.429 18.135,10.863 18.135,2.293 18.135,-14.477 18.135,-39.055 18.135,-36.778 18.135,-21.383 18.135,-59.841 18.135,15.908 18.135,8.669 18.135,11.376 18.135,17.297 18.135,21.078"
+           style="fill:none;stroke:#ff0000;stroke-linecap:square;stroke-linejoin:round"
+           id="path9950" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="line2d_4-7">
+        <path
+           inkscape:connector-curvature="0"
+           clip-path="url(#p5873ec822d-1)"
+           d="m 73.125,261.236 18.135,15.914 18.135,11.735 18.135,0.684 18.135,-11.303 18.135,-28.195 18.135,-29.69 18.135,17.474 18.135,-32.551 18.135,37.044 18.135,40.181 18.135,29.112 18.135,15.212 18.135,-3.422 18.135,-28.91 18.135,-34.254 18.135,-25.7 18.135,-4.782 18.135,-64.463 18.135,18.108 18.135,6.02 18.135,16.438 18.135,18.525 18.135,22.027"
+           style="fill:none;stroke:#00bfbf;stroke-linecap:square;stroke-linejoin:round"
+           id="path9953" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="line2d_5-5">
+        <path
+           inkscape:connector-curvature="0"
+           clip-path="url(#p5873ec822d-1)"
+           d="m 73.125,224.333 18.135,18.968 18.135,10.433 18.135,-0.209 18.135,-13.996 18.135,-37.102 18.135,-29.266 18.135,26.498 18.135,-59.203 18.135,27.047 18.135,25.241 18.135,22.339 18.135,4.631 18.135,6.033 18.135,-12.3 18.135,-28.291 18.135,-18.872 18.135,3.589 18.135,-67.07 18.135,34.058 18.135,9.756 18.135,21.239 18.135,21.033 18.135,23.394"
+           style="fill:none;stroke:#bf00bf;stroke-linecap:square;stroke-linejoin:round"
+           id="path9956" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="matplotlib.axis_1-5">
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_1-1">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_6-3">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 73.125,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path9961" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_7-5">
+            <defs
+               id="defs9964">
+              <path
+                 inkscape:connector-curvature="0"
+                 d="M 0,0 0,-4"
+                 id="mc7db9fdffb-8"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g9967">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use9969" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_8-7">
+            <defs
+               id="defs9972">
+              <path
+                 inkscape:connector-curvature="0"
+                 d="M 0,0 0,4"
+                 id="m5a7d422ac3-4"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g9975">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use9977" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_1-0">
+            <!-- 0 -->
+            <defs
+               id="defs9980">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 31.7812,66.4062 q -7.6093,0 -11.4531,-7.5 Q 16.5,51.4219 16.5,36.375 q 0,-14.9844 3.8281,-22.4844 3.8438,-7.49998 11.4531,-7.49998 7.6719,0 11.5,7.49998 3.8438,7.5 3.8438,22.4844 0,15.0469 -3.8438,22.5312 -3.8281,7.5 -11.5,7.5 m 0,7.8126 q 12.2657,0 18.7344,-9.7032 6.4688,-9.6875 6.4688,-28.1406 0,-18.4062 -6.4688,-28.10938 -6.4687,-9.6875 -18.7344,-9.6875 -12.25,0 -18.7187,9.6875 -6.46875,9.70318 -6.46875,28.10938 0,18.4531 6.46875,28.1406 6.4687,9.7032 18.7187,9.7032"
+                 id="DejaVuSans-30-4" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,70.101562,410.01812)"
+               id="g9983">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-30-4"
+                 id="use9985" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_2-4">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_9-1">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 109.395,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path9989" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_10-5">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g9992">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="109.395"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use9994" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_11-9">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g9997">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="109.395"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use9999" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_2-8">
+            <!-- 2 -->
+            <defs
+               id="defs10002">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 19.1875,8.29688 34.4219,0 0,-8.29688 -46.28128,0 0,8.29688 Q 12.9375,14.1094 22.625,23.8906 q 9.7031,9.7969 12.1875,12.6406 4.7344,5.3126 6.6094,9 1.8906,3.6876 1.8906,7.25 0,5.8126 -4.0781,9.4688 -4.0782,3.6719 -10.625,3.6719 -4.6406,0 -9.7969,-1.6094 -5.1406,-1.6094 -11,-4.8906 l 0,9.9687 q 5.9531,2.3906 11.125,3.6094 5.1875,1.2188 9.4844,1.2188 11.3281,0 18.0625,-5.6719 6.7344,-5.6563 6.7344,-15.125 0,-4.5 -1.6876,-8.5313 Q 49.8594,40.875 45.4062,35.4062 44.1875,33.9844 37.6406,27.2188 31.1094,20.4531 19.1875,8.29688"
+                 id="DejaVuSans-32-0" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,106.61813,410.01812)"
+               id="g10005">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-32-0"
+                 id="use10007" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_3-3">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_12-9">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 145.665,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10011" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_13-8">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10014">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="145.66499"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10016" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_14-3">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10019">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="145.66499"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10021" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_3-6">
+            <!-- 4 -->
+            <defs
+               id="defs10024">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 37.7969,64.3125 -24.9063,-38.9219 24.9063,0 z m -2.5938,8.5937 12.4063,0 0,-47.5156 10.4062,0 0,-8.2031 -10.4062,0 0,-17.1875 -9.8125,0 0,17.1875 -32.90628,0 0,9.5156 z"
+                 id="DejaVuSans-34-9" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,142.4775,410.01812)"
+               id="g10027">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-34-9"
+                 id="use10029" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_4-5">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_15-5">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 181.935,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10033" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_16-0">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10036">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="181.935"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10038" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_17-5">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10041">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="181.935"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10043" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_4-4">
+            <!-- 6 -->
+            <defs
+               id="defs10046">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 33.0156,40.375 q -6.6406,0 -10.5312,-4.5469 -3.875,-4.5312 -3.875,-12.4375 0,-7.8594 3.875,-12.4375 3.8906,-4.56248 10.5312,-4.56248 6.6406,0 10.5156,4.56248 3.875,4.5781 3.875,12.4375 0,7.9063 -3.875,12.4375 -3.875,4.5469 -10.5156,4.5469 m 19.5782,30.9219 0,-8.9844 q -3.7188,1.75 -7.5,2.6719 -3.7813,0.9375 -7.5,0.9375 -9.7657,0 -14.9219,-6.5938 -5.1407,-6.5937 -5.875,-19.9219 2.875,4.25 7.2187,6.5157 4.3594,2.2656 9.5782,2.2656 10.9843,0 17.3593,-6.6719 6.375,-6.6562 6.375,-18.125 0,-11.2344 -6.6406,-18.03122 -6.6406,-6.78126 -17.6719,-6.78126 -12.6562,0 -19.3437,9.6875 -6.68752,9.70318 -6.68752,28.10938 0,17.2812 8.20312,27.5625 8.2031,10.2813 22.0156,10.2813 3.7188,0 7.5,-0.7344 3.7813,-0.7344 7.8907,-2.1875"
+                 id="DejaVuSans-36-7" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,178.91437,410.01812)"
+               id="g10049">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-36-7"
+                 id="use10051" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_5-9">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_18-9">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 218.205,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10055" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_19-4">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10058">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="218.205"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10060" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_20-4">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10063">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="218.205"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10065" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_5-6">
+            <!-- 8 -->
+            <defs
+               id="defs10068">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 31.7812,34.625 q -7.0312,0 -11.0624,-3.7656 -4.0157,-3.7656 -4.0157,-10.3438 0,-6.5937 4.0157,-10.3594 4.0312,-3.76558 11.0624,-3.76558 7.0313,0 11.0782,3.78128 4.0625,3.7969 4.0625,10.3437 0,6.5782 -4.0313,10.3438 -4.0156,3.7656 -11.1094,3.7656 m -9.8593,4.1875 Q 15.5781,40.375 12.0312,44.7188 8.5,49.0781 8.5,55.3281 q 0,8.7344 6.2188,13.8125 6.2343,5.0782 17.0624,5.0782 10.8907,0 17.0938,-5.0782 6.2031,-5.0781 6.2031,-13.8125 0,-6.25 -3.5469,-10.6093 Q 48,40.375 41.7031,38.8125 q 7.125,-1.6563 11.0938,-6.5 3.9843,-4.8281 3.9843,-11.7969 0,-10.60935 -6.4687,-16.28122 -6.4687,-5.65626 -18.5313,-5.65626 -12.0468,0 -18.5312,5.65626 -6.46875,5.67187 -6.46875,16.28122 0,6.9688 3.99995,11.7969 4.0157,4.8437 11.1407,6.5 m -3.6094,15.5781 q 0,-5.6562 3.5313,-8.8281 3.5468,-3.1719 9.9374,-3.1719 6.3594,0 9.9376,3.1719 3.5937,3.1719 3.5937,8.8281 0,5.6719 -3.5937,8.8438 -3.5782,3.1718 -9.9376,3.1718 -6.3906,0 -9.9374,-3.1718 -3.5313,-3.1719 -3.5313,-8.8438"
+                 id="DejaVuSans-38-5" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,215.205,410.01812)"
+               id="g10071">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-38-5"
+                 id="use10073" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_6-7">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_21-2">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 254.475,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10077" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_22-6">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10080">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="254.47501"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10082" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_23-4">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10085">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="254.47501"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10087" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_6-8">
+            <!-- 10 -->
+            <defs
+               id="defs10090">
+              <path
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0"
+                 d="m 12.4062,8.29688 16.1094,0 0,55.62502 -17.5312,-3.5157 0,8.9844 17.4375,3.5156 9.8593,0 0,-64.60932 16.1094,0 0,-8.29688 -41.9844,0 z"
+                 id="DejaVuSans-31-6" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,247.8975,410.01812)"
+               id="g10093">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31-6"
+                 id="use10095" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30-4"
+                 id="use10097" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_7-0">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_24-2">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 290.745,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10101" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_25-7">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10104">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="290.745"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10106" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_26-5">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10109">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="290.745"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10111" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_7-3">
+            <!-- 12 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,284.37,410.01812)"
+               id="g10114">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31-6"
+                 id="use10116" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-32-0"
+                 id="use10118" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_8-8">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_27-8">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 327.015,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10122" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_28-8">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10125">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="327.01501"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10127" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_29-9">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10130">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="327.01501"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10132" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_8-6">
+            <!-- 14 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,320.37563,410.01812)"
+               id="g10135">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31-6"
+                 id="use10137" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-34-9"
+                 id="use10139" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_9-4">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_30-5">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 363.285,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10143" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_31-7">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10146">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="363.285"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10148" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_32-9">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10151">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="363.285"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10153" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_9-3">
+            <!-- 16 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,356.68687,410.01812)"
+               id="g10156">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31-6"
+                 id="use10158" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-36-7"
+                 id="use10160" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_10-7">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_33-6">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 399.555,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10164" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_34-7">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10167">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="399.55499"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10169" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_35-4">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10172">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="399.55499"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10174" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_10-5">
+            <!-- 18 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,392.98969,410.01812)"
+               id="g10177">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31-6"
+                 id="use10179" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-38-5"
+                 id="use10181" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_11-8">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_36-0">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 435.825,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10185" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_37-2">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10188">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="435.82501"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10190" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_38-5">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10193">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="435.82501"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10195" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_11-8">
+            <!-- 20 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,429.02812,410.01812)"
+               id="g10198">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-32-0"
+                 id="use10200" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30-4"
+                 id="use10202" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_12-1">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_39-9">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 472.095,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10206" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_40-4">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10209">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="472.095"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10211" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_41-8">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10214">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="472.095"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10216" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_12-7">
+            <!-- 22 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,465.50063,410.01812)"
+               id="g10219">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-32-0"
+                 id="use10221" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-32-0"
+                 id="use10223" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="xtick_13-2">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_42-0">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 508.365,396.9 0,-352.8"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10227" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_43-1">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10230">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="508.36499"
+                 xlink:href="#mc7db9fdffb-8"
+                 y="396.89999"
+                 id="use10232" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_44-9">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10235">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="508.36499"
+                 xlink:href="#m5a7d422ac3-4"
+                 y="44.099998"
+                 id="use10237" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_13-6">
+            <!-- 24 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,501.50625,410.01812)"
+               id="g10240">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-32-0"
+                 id="use10242" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-34-9"
+                 id="use10244" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_14-5">
+          <!-- Hour -->
+          <defs
+             id="defs10247">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 9.8125,72.9062 9.8594,0 0,-29.8906 35.8437,0 0,29.8906 9.8594,0 0,-72.9062 -9.8594,0 0,34.7188 -35.8437,0 0,-34.7188 -9.8594,0 z"
+               id="DejaVuSans-48-9" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 30.6094,48.3906 q -7.2188,0 -11.4219,-5.6406 -4.2031,-5.6406 -4.2031,-15.4531 0,-9.8125 4.1718,-15.4531 4.1876,-5.64068 11.4532,-5.64068 7.1875,0 11.375,5.65628 4.2031,5.6718 4.2031,15.4375 0,9.7187 -4.2031,15.4062 -4.1875,5.6875 -11.375,5.6875 m 0,7.6094 q 11.7187,0 18.4062,-7.625 6.7032,-7.6094 6.7032,-21.0781 0,-13.4219 -6.7032,-21.07815 -6.6875,-7.64063 -18.4062,-7.64063 -11.7656,0 -18.4375,7.64063 -6.65628,7.65625 -6.65628,21.07815 0,13.4687 6.65628,21.0781 Q 18.8438,56 30.6094,56"
+               id="DejaVuSans-6f-6" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 41.1094,46.2969 q -1.5156,0.875 -3.2969,1.2812 Q 36.0312,48 33.8906,48 26.2656,48 22.1875,43.0469 18.1094,38.0938 18.1094,28.8125 l 0,-28.8125 -9.03128,0 0,54.6875 9.03128,0 0,-8.5 q 2.8437,4.9844 7.375,7.3906 Q 30.0312,56 36.5312,56 q 0.9219,0 2.0469,-0.125 1.125,-0.1094 2.4844,-0.3594 z"
+               id="DejaVuSans-72-3" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 8.5,21.5781 0,33.1094 8.9844,0 0,-32.7656 q 0,-7.7657 3.0156,-11.6563 3.0312,-3.87498 9.0938,-3.87498 7.2656,0 11.4843,4.64058 4.2344,4.6407 4.2344,12.6563 l 0,31 8.9844,0 0,-54.6875 -8.9844,0 0,8.40625 Q 42.0469,3.42188 37.7188,1 33.4062,-1.42188 27.6875,-1.42188 18.2656,-1.42188 13.375,4.4375 8.5,10.2969 8.5,21.5781 M 31.1094,56 z"
+               id="DejaVuSans-75-9" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.12,0,0,-0.12,285.94875,426.63187)"
+             id="g10253">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-48-9"
+               id="use10255" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="75.195312"
+               xlink:href="#DejaVuSans-6f-6"
+               id="use10257" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="136.37695"
+               xlink:href="#DejaVuSans-75-9"
+               id="use10259" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="199.75586"
+               xlink:href="#DejaVuSans-72-3"
+               id="use10261" />
+          </g>
+        </g>
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="matplotlib.axis_2-2">
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_1-9">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_45-6">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 73.125,396.9 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10266" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_46-9">
+            <defs
+               id="defs10269">
+              <path
+                 inkscape:connector-curvature="0"
+                 d="M 0,0 4,0"
+                 id="md7965d1ba0-8"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10272">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0-8"
+                 y="396.89999"
+                 id="use10274" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_47-9">
+            <defs
+               id="defs10277">
+              <path
+                 inkscape:connector-curvature="0"
+                 d="M 0,0 -4,0"
+                 id="md9a1c1a7cd-8"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round" />
+            </defs>
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10280">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd-8"
+                 y="396.89999"
+                 id="use10282" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_15-6">
+            <!-- 0 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,63.078125,400.21125)"
+               id="g10285">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-30-4"
+                 id="use10287" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_2-8">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_48-5">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 73.125,332.755 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10291" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_49-4">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10294">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0-8"
+                 y="332.75455"
+                 id="use10296" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_50-9">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10299">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd-8"
+                 y="332.75455"
+                 id="use10301" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_16-5">
+            <!-- 20 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,55.53125,336.0658)"
+               id="g10304">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-32-0"
+                 id="use10306" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30-4"
+                 id="use10308" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_3-6">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_51-4">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 73.125,268.609 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10312" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_52-5">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10315">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0-8"
+                 y="268.6091"
+                 id="use10317" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_53-9">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10320">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd-8"
+                 y="268.6091"
+                 id="use10322" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_17-5">
+            <!-- 40 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,55.23875,271.92034)"
+               id="g10325">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-34-9"
+                 id="use10327" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30-4"
+                 id="use10329" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_4-9">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_54-7">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 73.125,204.464 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10333" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_55-2">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10336">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0-8"
+                 y="204.46364"
+                 id="use10338" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_56-1">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10341">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd-8"
+                 y="204.46364"
+                 id="use10343" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_18-8">
+            <!-- 60 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,55.49,207.77489)"
+               id="g10346">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-36-7"
+                 id="use10348" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30-4"
+                 id="use10350" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_5-5">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_57-3">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 73.125,140.318 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10354" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_58-6">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10357">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0-8"
+                 y="140.31818"
+                 id="use10359" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_59-0">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10362">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd-8"
+                 y="140.31818"
+                 id="use10364" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_19-4">
+            <!-- 80 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,55.465625,143.62943)"
+               id="g10367">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-38-5"
+                 id="use10369" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30-4"
+                 id="use10371" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="ytick_6-2">
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_60-6">
+            <path
+               inkscape:connector-curvature="0"
+               clip-path="url(#p5873ec822d-1)"
+               d="m 73.125,76.1727 453.375,0"
+               style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1, 3;stroke-dashoffset:0"
+               id="path10375" />
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_61-3">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10378">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="73.125"
+                 xlink:href="#md7965d1ba0-8"
+                 y="76.172729"
+                 id="use10380" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="line2d_62-4">
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               id="g10383">
+              <use
+                 height="1"
+                 width="1"
+                 style="stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round"
+                 x="526.5"
+                 xlink:href="#md9a1c1a7cd-8"
+                 y="76.172729"
+                 id="use10385" />
+            </g>
+          </g>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             id="text_20-5">
+            <!-- 100 -->
+            <g
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               transform="matrix(0.12,0,0,-0.12,48.335,79.483977)"
+               id="g10388">
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 x="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 xlink:href="#DejaVuSans-31-6"
+                 id="use10390" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="63.623047"
+                 xlink:href="#DejaVuSans-30-4"
+                 id="use10392" />
+              <use
+                 height="1"
+                 width="1"
+                 y="0"
+                 style="stroke-linecap:butt;stroke-linejoin:round"
+                 x="127.24609"
+                 xlink:href="#DejaVuSans-30-4"
+                 id="use10394" />
+            </g>
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_21-2">
+          <!-- Net demand (MW) -->
+          <defs
+             id="defs10397">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 45.4062,46.3906 0,29.5938 8.9844,0 0,-75.9844 -8.9844,0 0,8.20312 Q 42.5781,3.32812 38.25,0.953125 33.9375,-1.42188 27.875,-1.42188 q -9.9062,0 -16.1406,7.90626 -6.21878,7.92182 -6.21878,20.81252 0,12.8906 6.21878,20.7969 Q 17.9688,56 27.875,56 q 6.0625,0 10.375,-2.375 4.3281,-2.3594 7.1562,-7.2344 M 14.7969,27.2969 q 0,-9.9063 4.0781,-15.5469 4.0781,-5.64062 11.2031,-5.64062 7.125,0 11.2188,5.64062 4.1093,5.6406 4.1093,15.5469 0,9.9062 -4.1093,15.5469 -4.0938,5.6406 -11.2188,5.6406 -7.125,0 -11.2031,-5.6406 -4.0781,-5.6407 -4.0781,-15.5469"
+               id="DejaVuSans-64-5" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="M 52,44.1875 Q 55.375,50.25 60.0625,53.125 64.75,56 71.0938,56 q 8.5468,0 13.1874,-5.9844 4.6407,-5.9687 4.6407,-17 l 0,-33.0156 -9.0313,0 0,32.7188 q 0,7.8593 -2.7968,11.6562 -2.7813,3.8125 -8.4844,3.8125 -6.9844,0 -11.0469,-4.6406 -4.0469,-4.625 -4.0469,-12.6407 l 0,-30.9062 -9.0312,0 0,32.7188 q 0,7.9062 -2.7813,11.6874 -2.7812,3.7813 -8.5937,3.7813 -6.8906,0 -10.9532,-4.6563 -4.0468,-4.6562 -4.0468,-12.625 l 0,-30.9062 -9.03128,0 0,54.6875 9.03128,0 0,-8.5 q 3.0781,5.0313 7.375,7.4219 Q 29.7812,56 35.6875,56 41.6562,56 45.8281,52.9688 50,49.9531 52,44.1875"
+               id="DejaVuSans-6d-6" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 9.8125,72.9062 14.7031,0 18.5938,-49.6093 18.7031,49.6093 14.7031,0 0,-72.9062 -9.625,0 0,64.0156 -18.7968,-50 -9.9063,0 -18.7969,50 0,-64.0156 -9.5781,0 z"
+               id="DejaVuSans-4d-3" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 3.32812,72.9062 9.95308,0 15.3282,-61.625 15.2812,61.625 11.0938,0 15.3281,-61.625 15.2813,61.625 10.0156,0 L 77.2969,0 64.8906,0 49.5156,63.2812 33.9844,0 21.5781,0 z"
+               id="DejaVuSans-57-3" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 8.01562,75.875 7.81248,0 Q 23.1406,64.3594 26.7812,53.3125 30.4219,42.2812 30.4219,31.3906 30.4219,20.4531 26.7812,9.375 23.1406,-1.70312 15.8281,-13.1875 l -7.81248,0 Q 14.5,-2 17.7031,9.0625 q 3.2031,11.0625 3.2031,22.3281 0,11.2813 -3.2031,22.2656 -3.2031,11 -9.68748,22.2188"
+               id="DejaVuSans-29-4" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="M 31,75.875 Q 24.4688,64.6562 21.2812,53.6562 18.1094,42.6719 18.1094,31.3906 18.1094,20.125 21.3125,9.0625 24.5156,-2 31,-13.1875 l -7.8125,0 Q 15.875,-1.70312 12.2344,9.375 8.59375,20.4531 8.59375,31.3906 q 0,10.8906 3.60935,21.9219 3.625,11.0469 10.9844,22.5625 z"
+               id="DejaVuSans-28-2" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 18.3125,70.2188 0,-15.5313 18.5,0 0,-6.9844 -18.5,0 0,-29.6875 q 0,-6.6875 1.8281,-8.59372 1.8282,-1.90626 7.4532,-1.90626 l 9.2187,0 0,-7.51562 -9.2187,0 Q 17.1875,0 13.2344,3.875 9.28125,7.76562 9.28125,18.0156 l 0,29.6875 -6.59375,0 0,6.9844 6.59375,0 0,15.5313 z"
+               id="DejaVuSans-74-8" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 54.8906,33.0156 0,-33.0156 -8.9844,0 0,32.7188 q 0,7.7656 -3.0312,11.6093 -3.0312,3.8594 -9.0781,3.8594 -7.2813,0 -11.4844,-4.6406 -4.2031,-4.625 -4.2031,-12.6407 l 0,-30.9062 -9.03128,0 0,54.6875 9.03128,0 0,-8.5 q 3.2344,4.9375 7.5937,7.375 Q 30.0781,56 35.7969,56 q 9.4219,0 14.25,-5.8281 4.8437,-5.8281 4.8437,-17.1563"
+               id="DejaVuSans-6e-8" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 9.8125,72.9062 13.2813,0 32.3281,-60.9843 0,60.9843 9.5625,0 L 64.9844,0 51.7031,0 19.3906,60.9844 19.3906,0 9.8125,0 z"
+               id="DejaVuSans-4e-1" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d=""
+               id="DejaVuSans-20-6" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 56.2031,29.5938 0,-4.3907 -41.3125,0 q 0.5938,-9.2812 5.5938,-14.1406 5,-4.85938 13.9375,-4.85938 5.1719,0 10.0312,1.26563 4.8594,1.26563 9.6563,3.81245 l 0,-8.49995 q -4.8438,-2.046875 -9.9219,-3.125 -5.0781,-1.07813 -10.2969,-1.07813 -13.0937,0 -20.7344,7.60938 -7.64058,7.625 -7.64058,20.625 0,13.4219 7.24998,21.2969 Q 20.0156,56 32.3281,56 q 11.0313,0 17.4531,-7.1094 6.4219,-7.0937 6.4219,-19.2968 m -8.9843,2.6406 q -0.0938,7.3594 -4.125,11.75 -4.0313,4.4062 -10.6719,4.4062 -7.5157,0 -12.0313,-4.25 -4.5156,-4.25 -5.2031,-11.9687 z"
+               id="DejaVuSans-65-6" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 34.2812,27.4844 q -10.8906,0 -15.0937,-2.4844 -4.2031,-2.4844 -4.2031,-8.5 0,-4.7812 3.1562,-7.59375 3.1563,-2.79687 8.5625,-2.79687 7.4844,0 12,5.29682 4.5157,5.2969 4.5157,14.0782 l 0,2 z m 17.9219,3.7187 0,-31.2031 -8.9843,0 0,8.29688 Q 40.1406,3.32812 35.5469,0.953125 30.9531,-1.42188 24.3125,-1.42188 q -8.3906,0 -13.3594,4.71876 Q 6,8.01562 6,15.9219 q 0,9.2187 6.1719,13.9062 6.1875,4.6875 18.4375,4.6875 l 12.6094,0 0,0.8906 q 0,6.2032 -4.0782,9.5938 -4.0781,3.3906 -11.4531,3.3906 -4.6875,0 -9.1406,-1.125 -4.4375,-1.125 -8.5313,-3.375 l 0,8.3125 q 4.9219,1.9063 9.5625,2.8438 Q 24.2188,56 28.6094,56 q 11.875,0 17.7344,-6.1562 5.8593,-6.1407 5.8593,-18.6407"
+               id="DejaVuSans-61-7" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0,-0.12,-0.12,0,40.839375,274.75594)"
+             id="g10411">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-4e-1"
+               id="use10413" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="74.804688"
+               xlink:href="#DejaVuSans-65-6"
+               id="use10415" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="136.32812"
+               xlink:href="#DejaVuSans-74-8"
+               id="use10417" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="175.53711"
+               xlink:href="#DejaVuSans-20-6"
+               id="use10419" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="207.32422"
+               xlink:href="#DejaVuSans-64-5"
+               id="use10421" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="270.80078"
+               xlink:href="#DejaVuSans-65-6"
+               id="use10423" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="332.32422"
+               xlink:href="#DejaVuSans-6d-6"
+               id="use10425" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="429.73633"
+               xlink:href="#DejaVuSans-61-7"
+               id="use10427" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="491.01562"
+               xlink:href="#DejaVuSans-6e-8"
+               id="use10429" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="554.39453"
+               xlink:href="#DejaVuSans-64-5"
+               id="use10431" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="617.87109"
+               xlink:href="#DejaVuSans-20-6"
+               id="use10433" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="649.6582"
+               xlink:href="#DejaVuSans-28-2"
+               id="use10435" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="688.67188"
+               xlink:href="#DejaVuSans-4d-3"
+               id="use10437" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="774.95117"
+               xlink:href="#DejaVuSans-57-3"
+               id="use10439" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="873.82812"
+               xlink:href="#DejaVuSans-29-4"
+               id="use10441" />
+          </g>
+        </g>
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="patch_3-1">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 73.125,396.9 0,-352.8"
+           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:round"
+           id="path10444" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="patch_4-6">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 73.125,396.9 453.375,0"
+           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:round"
+           id="path10447" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="patch_5-4">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 526.5,396.9 0,-352.8"
+           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:round"
+           id="path10450" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="patch_6-3">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 73.125,44.1 453.375,0"
+           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:round"
+           id="path10453" />
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="text_22-5">
+        <!-- Weekend net demand contours -->
+        <defs
+           id="defs10456">
+          <path
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0"
+             d="m 9.07812,75.9844 9.03128,0 0,-44.875 26.8125,23.5781 11.4687,0 -29,-25.5781 L 57.625,0 45.9062,0 18.1094,26.7031 18.1094,0 9.07812,0 z"
+             id="DejaVuSans-6b-8" />
+          <path
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0"
+             d="m 44.2812,53.0781 0,-8.5 q -3.7968,1.9531 -7.9062,2.9219 -4.0938,0.9844 -8.5,0.9844 -6.6875,0 -10.0312,-2.0469 Q 14.5,44.3906 14.5,40.2812 q 0,-3.125 2.3906,-4.9062 2.3906,-1.7812 9.625,-3.3906 l 3.0782,-0.6875 q 9.5624,-2.0469 13.5937,-5.7813 4.0313,-3.7344 4.0313,-10.4218 0,-7.62505 -6.0313,-12.07818 -6.0313,-4.4375 -16.5781,-4.4375 -4.3906,0 -9.1563,0.85938 Q 10.6875,0.296875 5.42188,2 l 0,9.2812 q 4.98432,-2.5937 9.81252,-3.89058 4.8281,-1.28124 9.5781,-1.28124 6.3437,0 9.75,2.17187 3.4219,2.17185 3.4219,6.12495 0,3.6563 -2.4688,5.6094 -2.4531,1.9532 -10.8125,3.7656 l -3.125,0.7344 q -8.3437,1.75 -12.06248,5.3906 -3.70312,3.6407 -3.70312,9.9844 0,7.7188 5.4687,11.9063 Q 16.75,56 26.8125,56 q 4.9687,0 9.3594,-0.7344 4.4062,-0.7187 8.1093,-2.1875"
+             id="DejaVuSans-73-6" />
+          <path
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0"
+             d="m 48.7812,52.5938 0,-8.4063 q -3.8124,2.1094 -7.6406,3.1563 -3.8281,1.0468 -7.7344,1.0468 -8.75,0 -13.5937,-5.5468 -4.8281,-5.5313 -4.8281,-15.5469 0,-10.0157 4.8281,-15.5625 4.8437,-5.53128 13.5937,-5.53128 3.9063,0 7.7344,1.04688 3.8282,1.04688 7.6406,3.1562 l 0,-8.31245 q -3.7656,-1.75 -7.7968,-2.625 -4.0156,-0.89063 -8.5625,-0.89063 -12.3594,0 -19.6407,7.76563 -7.26558,7.76565 -7.26558,20.95315 0,13.375 7.34378,21.0312 Q 20.2188,56 33.0156,56 q 4.1406,0 8.0938,-0.8594 3.9531,-0.8437 7.6718,-2.5468"
+             id="DejaVuSans-63-3" />
+        </defs>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           transform="matrix(0.144,0,0,-0.144,187.46437,39.1)"
+           id="g10461">
+          <use
+             height="1"
+             width="1"
+             y="0"
+             x="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             xlink:href="#DejaVuSans-57-3"
+             id="use10463" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="93.001953"
+             xlink:href="#DejaVuSans-65-6"
+             id="use10465" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="154.52539"
+             xlink:href="#DejaVuSans-65-6"
+             id="use10467" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="216.04883"
+             xlink:href="#DejaVuSans-6b-8"
+             id="use10469" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="270.33398"
+             xlink:href="#DejaVuSans-65-6"
+             id="use10471" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="331.85742"
+             xlink:href="#DejaVuSans-6e-8"
+             id="use10473" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="395.23633"
+             xlink:href="#DejaVuSans-64-5"
+             id="use10475" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="458.71289"
+             xlink:href="#DejaVuSans-20-6"
+             id="use10477" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="490.5"
+             xlink:href="#DejaVuSans-6e-8"
+             id="use10479" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="553.87891"
+             xlink:href="#DejaVuSans-65-6"
+             id="use10481" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="615.40234"
+             xlink:href="#DejaVuSans-74-8"
+             id="use10483" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="654.61133"
+             xlink:href="#DejaVuSans-20-6"
+             id="use10485" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="686.39844"
+             xlink:href="#DejaVuSans-64-5"
+             id="use10487" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="749.875"
+             xlink:href="#DejaVuSans-65-6"
+             id="use10489" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="811.39844"
+             xlink:href="#DejaVuSans-6d-6"
+             id="use10491" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="908.81055"
+             xlink:href="#DejaVuSans-61-7"
+             id="use10493" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="970.08984"
+             xlink:href="#DejaVuSans-6e-8"
+             id="use10495" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1033.4688"
+             xlink:href="#DejaVuSans-64-5"
+             id="use10497" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1096.9453"
+             xlink:href="#DejaVuSans-20-6"
+             id="use10499" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1128.7324"
+             xlink:href="#DejaVuSans-63-3"
+             id="use10501" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1183.7129"
+             xlink:href="#DejaVuSans-6f-6"
+             id="use10503" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1244.8945"
+             xlink:href="#DejaVuSans-6e-8"
+             id="use10505" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1308.2734"
+             xlink:href="#DejaVuSans-74-8"
+             id="use10507" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1347.4824"
+             xlink:href="#DejaVuSans-6f-6"
+             id="use10509" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1408.6641"
+             xlink:href="#DejaVuSans-75-9"
+             id="use10511" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1472.043"
+             xlink:href="#DejaVuSans-72-3"
+             id="use10513" />
+          <use
+             height="1"
+             width="1"
+             y="0"
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             x="1513.1562"
+             xlink:href="#DejaVuSans-73-6"
+             id="use10515" />
+        </g>
+      </g>
+      <g
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         id="legend_1-3">
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="patch_7-9">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 423.416,161.302 95.884,0 0,-110.002 -95.884,0 0,110.002 z"
+             style="fill:#ffffff;stroke:#000000;stroke-linecap:butt;stroke-linejoin:round"
+             id="path10519" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_63-1">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 433.496,62.9617 20.16,0"
+             style="fill:none;stroke:#0000ff;stroke-linecap:square;stroke-linejoin:round"
+             id="path10522" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_64-4" />
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_23-6">
+          <!-- 2.0% -->
+          <defs
+             id="defs10526">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="M 10.6875,12.4062 21,12.4062 21,0 10.6875,0 z"
+               id="DejaVuSans-2e-3" />
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 72.7031,32.0781 q -4.25,0 -6.6719,-3.6093 -2.4062,-3.6094 -2.4062,-10.0626 0,-6.3437 2.4062,-9.98432 2.4219,-3.64063 6.6719,-3.64063 4.1563,0 6.5625,3.64063 2.4219,3.64062 2.4219,9.98432 0,6.4063 -2.4219,10.0313 -2.4062,3.6406 -6.5625,3.6406 m 0,6.2031 q 7.7188,0 12.25,-5.375 4.5469,-5.3593 4.5469,-14.5 0,-9.12495 -4.5625,-14.48432 -4.5625,-5.34376 -12.2344,-5.34376 -7.8125,0 -12.3593,5.34376 -4.5313,5.35937 -4.5313,14.48432 0,9.1876 4.5625,14.5313 4.5625,5.3437 12.3281,5.3437 M 22.3125,68.0156 q -4.2031,0 -6.625,-3.6406 -2.4063,-3.625 -2.4063,-9.9844 0,-6.4375 2.3907,-10.0625 2.3906,-3.6093 6.6406,-3.6093 4.25,0 6.6563,3.6093 2.4218,3.625 2.4218,10.0625 0,6.2969 -2.4375,9.9532 -2.4375,3.6718 -6.6406,3.6718 m 44.0937,6.2032 7.8126,0 -45.6094,-75.64068 -7.8125,0 z m -44.0937,0 q 7.7187,0 12.2969,-5.3438 4.5937,-5.3438 4.5937,-14.4844 0,-9.2187 -4.5625,-14.5468 -4.5625,-5.3282 -12.3281,-5.3282 -7.7656,0 -12.2813,5.3438 -4.51558,5.3594 -4.51558,14.5312 0,9.0938 4.53128,14.4532 4.5469,5.375 12.2656,5.375"
+               id="DejaVuSans-25-2" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.144,0,0,-0.144,469.49625,68.00175)"
+             id="g10530">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-32-0"
+               id="use10532" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="63.623047"
+               xlink:href="#DejaVuSans-2e-3"
+               id="use10534" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="95.410156"
+               xlink:href="#DejaVuSans-30-4"
+               id="use10536" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="159.0332"
+               xlink:href="#DejaVuSans-25-2"
+               id="use10538" />
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_65-1">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 433.496,84.0982 20.16,0"
+             style="fill:none;stroke:#008000;stroke-linecap:square;stroke-linejoin:round"
+             id="path10541" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_66-9" />
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_24-9">
+          <!-- 25.0% -->
+          <defs
+             id="defs10545">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 10.7969,72.9062 38.7187,0 0,-8.3124 -29.6875,0 0,-17.8594 q 2.1407,0.7344 4.2813,1.0937 2.1562,0.3594 4.3125,0.3594 12.2031,0 19.3281,-6.6875 7.1406,-6.6875 7.1406,-18.1094 0,-11.7656 -7.3281,-18.29685 -7.3281,-6.51563 -20.6563,-6.51563 -4.5937,0 -9.3593,0.781255 -4.75,0.78125 -9.82815,2.343745 l 0,9.92188 q 4.39065,-2.39062 9.07815,-3.5625 4.6875,-1.17188 9.9062,-1.17188 8.4531,0 13.375,4.43748 4.9375,4.4375 4.9375,12.0625 0,7.6094 -4.9375,12.0469 -4.9219,4.4531 -13.375,4.4531 -3.9531,0 -7.8906,-0.875 -3.9219,-0.875 -8.0156,-2.7344 z"
+               id="DejaVuSans-35-3" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.144,0,0,-0.144,469.49625,89.13825)"
+             id="g10548">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-32-0"
+               id="use10550" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="63.623047"
+               xlink:href="#DejaVuSans-35-3"
+               id="use10552" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="127.24609"
+               xlink:href="#DejaVuSans-2e-3"
+               id="use10554" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="159.0332"
+               xlink:href="#DejaVuSans-30-4"
+               id="use10556" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="222.65625"
+               xlink:href="#DejaVuSans-25-2"
+               id="use10558" />
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_67-4">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 433.496,105.235 20.16,0"
+             style="fill:none;stroke:#ff0000;stroke-linecap:square;stroke-linejoin:round"
+             id="path10561" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_68-7" />
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_25-7">
+          <!-- 50.0% -->
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.144,0,0,-0.144,469.49625,110.27475)"
+             id="g10565">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-35-3"
+               id="use10567" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="63.623047"
+               xlink:href="#DejaVuSans-30-4"
+               id="use10569" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="127.24609"
+               xlink:href="#DejaVuSans-2e-3"
+               id="use10571" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="159.0332"
+               xlink:href="#DejaVuSans-30-4"
+               id="use10573" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="222.65625"
+               xlink:href="#DejaVuSans-25-2"
+               id="use10575" />
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_69-0">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 433.496,126.371 20.16,0"
+             style="fill:none;stroke:#00bfbf;stroke-linecap:square;stroke-linejoin:round"
+             id="path10578" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_70-2" />
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_26-9">
+          <!-- 75.0% -->
+          <defs
+             id="defs10582">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 8.20312,72.9062 46.87498,0 0,-4.2031 L 28.6094,0 18.3125,0 l 24.9063,64.5938 -35.01568,0 z"
+               id="DejaVuSans-37-8" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.144,0,0,-0.144,469.49625,131.41125)"
+             id="g10585">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-37-8"
+               id="use10587" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="63.623047"
+               xlink:href="#DejaVuSans-35-3"
+               id="use10589" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="127.24609"
+               xlink:href="#DejaVuSans-2e-3"
+               id="use10591" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="159.0332"
+               xlink:href="#DejaVuSans-30-4"
+               id="use10593" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="222.65625"
+               xlink:href="#DejaVuSans-25-2"
+               id="use10595" />
+          </g>
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_71-2">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 433.496,147.508 20.16,0"
+             style="fill:none;stroke:#bf00bf;stroke-linecap:square;stroke-linejoin:round"
+             id="path10598" />
+        </g>
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="line2d_72-2" />
+        <g
+           style="stroke-linecap:butt;stroke-linejoin:round"
+           id="text_27-6">
+          <!-- 98.0% -->
+          <defs
+             id="defs10602">
+            <path
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               inkscape:connector-curvature="0"
+               d="m 10.9844,1.51562 0,8.98438 Q 14.7031,8.73438 18.5,7.8125 q 3.8125,-0.92188 7.4844,-0.92188 9.7656,0 14.9062,6.56248 5.1563,6.5625 5.8906,19.9531 -2.8281,-4.2031 -7.1874,-6.4531 -4.3438,-2.25 -9.6094,-2.25 -10.9375,0 -17.3125,6.6094 -6.37502,6.625 -6.37502,18.1094 0,11.2187 6.64062,18 6.6406,6.7969 17.6719,6.7969 12.6562,0 19.3125,-9.7032 6.6719,-9.6875 6.6719,-28.1406 0,-17.2344 -8.1876,-27.51562 -8.1718,-10.28126 -21.9843,-10.28126 -3.7188,0 -7.5313,0.73438 -3.7968,0.734375 -7.9062,2.20312 m 19.625,30.90628 q 6.6406,0 10.5156,4.5312 3.8906,4.5469 3.8906,12.4688 0,7.8593 -3.8906,12.4219 -3.875,4.5624 -10.5156,4.5624 -6.6406,0 -10.5156,-4.5624 -3.875,-4.5626 -3.875,-12.4219 0,-7.9219 3.875,-12.4688 3.875,-4.5312 10.5156,-4.5312"
+               id="DejaVuSans-39-1" />
+          </defs>
+          <g
+             style="stroke-linecap:butt;stroke-linejoin:round"
+             transform="matrix(0.144,0,0,-0.144,469.49625,152.54775)"
+             id="g10605">
+            <use
+               height="1"
+               width="1"
+               y="0"
+               x="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               xlink:href="#DejaVuSans-39-1"
+               id="use10607" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="63.623047"
+               xlink:href="#DejaVuSans-38-5"
+               id="use10609" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="127.24609"
+               xlink:href="#DejaVuSans-2e-3"
+               id="use10611" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="159.0332"
+               xlink:href="#DejaVuSans-30-4"
+               id="use10613" />
+            <use
+               height="1"
+               width="1"
+               y="0"
+               style="stroke-linecap:butt;stroke-linejoin:round"
+               x="222.65625"
+               xlink:href="#DejaVuSans-25-2"
+               id="use10615" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
