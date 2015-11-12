@@ -27,4 +27,6 @@ So if we say that the lowest net demand that qualifies as a 'peak' is one std de
 
 [[figures/demand-histogram-2014.png|align=center]]
 
+Let's look at "peak demand" over some horizon. If at every timeslot we look at the highest demand over the last 7 days, we get the distribution on the left below. If we look over a 21-day horizon, we get the distribution on the right. This one is "choppier" because fewer peak events are observed a larger number of times.
 
+[[figures/peak-distribution-2015.png|align=center]]
