@@ -31,6 +31,8 @@ Let's look at "peak demand" over some horizon. If at every timeslot we look at t
 
 [[figures/peak-demand-histograms-2015.png|align=center]]
 
+## Identifying and evaluating peak demand events
+
 There are several ways we might identify peak-demand events in order to assess capacity charges. Here are some examples:
 
 1. In each timeslot, look at net demand. If it's above a threshold (perhaps 65 MW), then a fee is computed as (peak - minPeak) * capacityCharge, and allocated to brokers according to their relative contributions to the peak.
