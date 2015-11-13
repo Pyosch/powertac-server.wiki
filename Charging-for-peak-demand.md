@@ -27,6 +27,12 @@ So if we say that the lowest net demand that qualifies as a 'peak' is one std de
 
 [[figures/demand-histogram-2014.png|align=center]]
 
-Let's look at "peak demand" over some horizon. If at every timeslot we look at the highest demand over the last 7 days, we get the distribution on the left below. If we look over a 21-day horizon, we get the distribution on the right. This one is "choppier" because fewer peak events are observed a larger number of times.
+Let's look at "peak demand" over some horizon. If at every timeslot we look at the highest demand over the last 7 days, we get the distribution on the left below. If we look over a 21-day horizon, we get the distribution on the right. This one has more density at higher values, and is "choppier" because fewer peak events are observed a larger number of times. The highest peaks are observed in every timeslot for 21 days, around 500 times.
 
 [[figures/peak-demand-histograms-2015.png|align=center]]
+
+There are several ways we might identify peak-demand events in order to assess capacity charges. Here are some examples:
+
+1. In each timeslot, look at net demand. If it's above a threshold (perhaps 65 MW), then a fee is computed as (peak - minPeak) * capacityCharge, and allocated to brokers according to their relative contributions to the peak.
+1. In each timeslot, look back at the past n timeslots (perhaps n = 336, or two weeks), the highest peak over that period is identified, and a charge is applied, perhaps computed the same way as in the previous case. By this means, smaller peaks are masked by larger peaks, and the largest peaks are observed and assessed multiple times.
+1. Every n timeslots (perhaps every two weeks, for example), the highest peak over the last n timeslots is identified and assessed. This has the advantage of #1 in which each peak is observed and assessed just once, and of #2 in which larger peaks mask lower nearby peaks.
