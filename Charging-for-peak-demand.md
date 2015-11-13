@@ -38,3 +38,7 @@ There are several ways we might identify peak-demand events in order to assess c
 1. In each timeslot, look at net demand. If it's above a threshold (perhaps 65 MW), then a fee is computed as (peak - minPeak) * capacityCharge, and allocated to brokers according to their relative contributions to the peak.
 1. In each timeslot, look back at the past n timeslots (perhaps n = 336, or two weeks), the highest peak over that period is identified, and a charge is applied, perhaps computed the same way as in the previous case. By this means, smaller peaks are masked by larger peaks, and the largest peaks are observed and assessed multiple times. This is what is plotted above.
 1. Every n timeslots (perhaps every two weeks, for example), the highest peak over the last n timeslots is identified and assessed. This has the advantage of #1 in which each peak is observed and assessed just once, and of #2 in which larger peaks mask lower nearby peaks.
+
+To get an idea of what the capacity charges might be for peak-demand events, we need to know how many there are per game and how big they are. If we want to scale the charges to the wholesale cost of energy, we also need to know what brokers are spending for energy. Here is a histogram showing the total cost of cleared trades in the wholesale market over the 230 games of the 2015 final round:
+
+[[figures/wholesale-cost-2015.png|align=center]]
