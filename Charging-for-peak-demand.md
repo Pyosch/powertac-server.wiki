@@ -43,6 +43,8 @@ To get an idea of what the capacity charges might be for peak-demand events, we 
 
 [[figures/wholesale-cost-2015.png|align=center]]
 
-Next, we look at the weighted sum of peak events over 70 MW, observed by method 3 above. The histogram shows how the weighted sum is distributed across the games of the 2015 final round:
+Next, we look at the weighted sum of peak events over 70 MW, observed by method 3 above. The histogram shows how the weighted sum is distributed across the games of the 2015 final round. Note that there about 8.5 weeks in each game, and the mean weighted sum across the games is 120.6, so there are about 14.2 weight points (difference between observed peak and minimum threshold) per week to be assessed.
 
 [[figures/periodic-peaks-70-7day-game-2015.png|align=center]]
+
+If we want the total capacity charges per game to be the same order of magnitude as the wholesale energy costs, we would have to allocate something over 1E6 Euro over 120.6 weight points per game, or about 8300 Euro per point. 
