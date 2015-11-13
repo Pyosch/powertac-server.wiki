@@ -42,3 +42,7 @@ There are several ways we might identify peak-demand events in order to assess c
 To get an idea of what the capacity charges might be for peak-demand events, we need to know how many there are per game and how big they are. If we want to scale the charges to the wholesale cost of energy, we also need to know what brokers are spending for energy. Here is a histogram showing the total cost of cleared trades in the wholesale market over the 230 games of the 2015 final round:
 
 [[figures/wholesale-cost-2015.png|align=center]]
+
+Next, we look at the weighted sum of peak events over 70 MW, observed by method 3 above. The histogram shows how the weighted sum is distributed across the games of the 2015 final round:
+
+[[figures/periodic-peaks-70-7day-game-2015.png|align=center]]
