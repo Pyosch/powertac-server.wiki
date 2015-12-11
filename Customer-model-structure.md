@@ -2,9 +2,10 @@
 
 Much of the interesting behavior of the Power TAC simulation comes from its [customer models](Customer-models). Each model represents a population of customers with similar characteristics. Some are low-population bottom-up designs that model individual appliances and people, and some are higher-population top-down statistical models that can represent many thousands of individual customer entities.
 
-A customer model has two basic functions in the simulation:
+A customer model has three basic functions in the simulation:
 * Consume and produce energy, as determined by the current model state, the current tariff, and the weather. This behavior is provided by the `step()` method, called by the simulation control during each timeslot.
 * Evaluate and subscribe to tariffs in the tariff market. This behavior is provided by the `evaluateTariffs()` method called by the simulation control when new tariffs are published. Note that a customer can invoke `evaluateTariffs()` at any time, but the simulation expects it at least when new tariffs are published.
+* Optionally provide some level of demand response. There are two types of demand response: curtailment and regulation. Interruptable devices such as water heaters can be shut off remotely or curtailed for limited periods, in exchange for lower energy prices. Interruptable and storage devices, including batteries and many types of thermal storage devices, may participate in short-term regulation, absorbing excess energy or reducing energy demand temporarily. Regulation rates specify payments for up-regulation (reducing consumption or actually delivering stored energy to the grid) and for down-regulation (absorbing additional energy).
 
 Customer models are central to Power TAC, and the ability to add new customer models is an important facet of research value. However, they can be quite complex. Here are some goals for a new customer-model architecture:
 * Use the standard configuration scheme, to allow configuration in a binary environment. Currently, configuration for most models is using files in src/main/resources, which is packaged in the module jar files and therefore cannot be edited outside a source environment. This may require some updates to the current configuration scheme.
