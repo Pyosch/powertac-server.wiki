@@ -7,7 +7,7 @@ If you do not need source, you can operate the server from a [binary release or 
 ## Prerequisites
 
 * Required software
-   * JDK 1.6 or higher
+   * JDK 1.8 or higher
    * Maven 2 (maven 3.0.3 or higher)
    * git (1.7.0.0 or later)
 * Optional software
@@ -24,7 +24,7 @@ If you do not need source, you can operate the server from a [binary release or 
 ## Downloading the server
 Note that this is for a development setup. The entire process is mostly automated with Maven and a shell script for a user setup. So far there is no Windows script for the final step.
 
-There are 10 git modules that are needed to run the server, but you only need to actually pull down the server if you just want to run the server. You should need to pull down common only if you want to edit something in it (but see [issue #433](../issues/433)). These are read-only URLs; if you have a github account and want a read-write URL, it is an easy translation. For each one, you can download the code with `git clone url`. Note that git urls come in (at least) three flavors, and the ones given here are the standard "read-only" urls, which simply means that you cannot use them to push changes back to github. You can also use a url of the form `http://github.com/powertac/module-name.git` to get a read-only clone, or `git@github.com:powertac/module-name.git` to get a read-write clone.
+There are 15 git modules that are needed to run the server, but you only need to actually pull down the server if you just want to run the server. You should need to pull down common only if you want to edit something in it (but see [issue #433](../issues/433)). Note that the default links are read-only URLs; if you have a github account and want a read-write URL, it is an easy translation. For each one, you can download the code with `git clone url`. Note that git urls come in (at least) three flavors, and the ones given here are the standard "read-only" urls, which simply means that you cannot use them to push changes back to github. You can also use a url of the form `http://github.com/powertac/module-name.git` to get a read-only clone, or `git@github.com:powertac/module-name.git` to get a read-write clone.
 
 * powertac-server: `git clone --recursive git://github.com/powertac/powertac-server.git` - this is the server and all its modules other than common. Inside the directory, there is a "master" pom.xml that maven uses to resolve dependencies for all the server components. If you are doing development or using the latest development branch, you need to get this installed in your local maven repo. You can do this with `cd powertac-server/server-master; mvn install`.
 * common: `git clone git://github.com/powertac/common.git` - you don't need this unless you want to look at the code or you need to make changes. Maven will download the binary for you when you build the server, or when you compile an agent that depends on it. You can make the server use your local version of common by calling `mvn install` on it, which will place it in your local maven repo.
@@ -41,13 +41,17 @@ Other modules are automatically pulled down by the script. These are the (read-o
 * server-interface: `git clone git://github.com/powertac/server-interface.git`
 * accounting: `git clone git://github.com/powertac/accounting.git`
 * auctioneer: `git clone git://github.com/powertac/auctioneer.git`
+* balancing-market: `git clone git://github.com/powertac/balancing-market.git`
+* customer-models: `git clone git://github.com/powertac/customer-models.git`
 * default-broker: `git://github.com/powertac/default-broker.git`
 * distribution-utility: `git://github.com/powertac/distribution-utility.git`
+* evcustomer: `git clone git://github.com/powertac/evcustomer.git`
 * factored-customer: `git clone git://github.com/powertac/factored-customer.git`
 * genco: `git://github.com/powertac/genco.git`
 * household-customer: `git://github.com/powertac/household-customer.git`
 * officecomplex-customer: `git://github.com/powertac/officecomplex-customer.git`
 * server-main: `git clone git://github.com/powertac/server-main.git`
+* visualizer: `git clone git://github.com/powertac/visualizer.git`
 
 ### If your git will not do a recursive clone
 The powertac-server project is a git archive that contains submodules. Older versions of git do not process the clone --recursive command. In that case, you need to initialize the submodules manually. If you look in the accounting, auctioneer, etc. directories, you will see that they are empty. The git commands to populate them will pull in the exact versions that were in the development environment the last time someone saved them; they are not necessarily the most recent, and in fact might not even be consistent. If you run the script `src/main/scripts/submodule-setup.sh` (from the powertac-server directory) you will pull down the latest versions of each of the projects. For Windows developers, it may be helpful, but it's not necessary, to copy `powertac-server/src/main/scripts/submodule-setup.sh` to the powertac-server directory, and run it with the Windows git console. Please do not commit the script in the powertac-server directory.
@@ -56,7 +60,9 @@ The powertac-server project is a git archive that contains submodules. Older ver
 Once you have a source setup and have been using it, you may want to periodically pull down updates from github. You have to pull updates for common separately from the rest of the server. For the server, pull powertac-server, then run `git submodule foreach git pull origin master` to get updates to all the modules. If git complains about local changes, you may need to stash or revert those changes (use `git checkout -- filename` to revert an individual file) before git will pull down an update.
 
 ## Building the server
-If you have "Build Automatically" set in STS, the server will already be built at this point. Otherwise you just have to tell STS to do the build. Alternatively, you can use maven to do the build - just run `mvn compile` in the powertac-server directory, or do `right-button->Run as->Maven build`.
+If you have "Build Automatically" set in STS, the server will already be built at this point, and can be run inside STS. If your IDE is not set up to build automatically, try `right-button->Run as->Maven build`.
+
+If you want to be able to run the server outside STS, through the command-line for example, you can either use the currently-deployed version of the current snapshot, or you can do a local install. You do that with `mvn clean install` in both common and powertac-server.
 
 ## Running the server
 The server runs the Power TAC simulation in two modes:
@@ -83,4 +89,4 @@ Some folks have had trouble figuring this out. Here is the step-by-step:
 
 If you want to run an agent in STS, it can be useful to run the server as a separate process or on a separate machine. You can do that with a [released version](http://www.powertac.org/wiki/index.php/Getting_Started) of the server, of course. but it is also very useful to be able to do it with a development version.
 
-The server is run with maven, so maven can manage dependencies and build the classpath. To run a development version of the server using maven, you need to first install each of the server components. First, if you have local changes to the common module, do `mvn clean install` in common. Then you can install all the server modules in one step using maven, with `mvn clean install` in powertac-server. If you modify one of the module and need to re-install, you can do `mvn clean install`in the individual server modules, except for common and server-interface. If you change either of these modules, you will need to do a full re-install. Once all the pieces are installed, you can go to the server-distribution directory and run it. Instructions are in server-distribution/README.md.
+The server is run with maven, so maven can manage dependencies and build the classpath. To run a development version of the server using maven, you need to first install each of the server components. First, if you have local changes to the common module, do `mvn clean install` in common. Then you can install all the server modules in one step using maven, with `mvn clean install` in powertac-server. If you modify one of the module and need to re-install, you can do `mvn clean install`in the individual server modules, except for common and server-interface. If you change either of these modules, you will need to do a full re-install. Once all the pieces are installed, you can go to the server-distribution directory and run it. Instructions are in server-distribution/README.md. Note that if you need to change the pom.xml files in server-master or webapp-dependencies, you will need to install those before building the server.
