@@ -13,8 +13,8 @@ This space is for discussing and communicating design and implementation details
 * **Data**: Ryan and Erik have written up info on accessing public [[weather data|Weather-Data-Instructions]] and [[wholesale price data|Energy-Price-Data-Instructions]].
 * **Javadoc**: We use Doxygen to generate documentation on the Minnesota Jenkins CI server. Both the sample broker and the server include the common domain model. Note that the common module has a bit more content in the server version, because the server-interface module adds some server-specific content to the common package.
 
-    * [Sample Broker](http://tac-ci.cs.umn.edu:8080/job/sample-broker/ws/target/site/api/html/index.html)
-    * [Server](http://tac-ci.cs.umn.edu:8080/job/powertac-server/ws/target/site/api/html/index.html)
+    * [Sample Broker](http://tac-ci.cs.umn.edu:8080/job/sample-broker/ws/target/site/apidocs/index.html)
+    * [Server](http://tac-ci.cs.umn.edu:8080/job/powertac-server/ws/target/site/apidocs/index.html)
 
 * **Continuous integration** We use the [Jenkins CI platform at Minnesota](http://tac-ci.cs.umn.edu:8080/) to run a continuous integration process. Each time the master branch of a module is updated, it will be pulled into jenkins and rebuilt, and all tests run. This system also generates up-to-date javadocs using doxygen.
 
