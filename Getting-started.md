@@ -64,6 +64,8 @@ If you have "Build Automatically" set in STS, the server will already be built a
 
 If you want to be able to run the server outside STS, through the command-line for example, you can either use the currently-deployed version of the current snapshot, or you can do a local install. You do that with `mvn clean install` in both common and powertac-server.
 
+*NOTE:* The server build depends on the `server-master` module. The source is packaged inside the powertac-server directory. The server build normally gets this from maven central (in the case of released versions) or from the Sonatype snapshot repository. If the version you are building depends on a version of `server-master` that is neither released (to maven central) nor deployed (to the Sonatype repo), then you will need to install server-master locally in order to build. You do that with `mvn clean install` in the `server-master` directory.
+
 ## Running the server
 The server runs the Power TAC simulation in two modes:
 
