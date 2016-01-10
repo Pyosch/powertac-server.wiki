@@ -47,4 +47,11 @@ Next, we look at the weighted sum of peak events over 70 MW, observed by method 
 
 [[figures/periodic-peaks-70-7day-game-2015.png|align=center]]
 
-If we want the total capacity charges per game to be the same order of magnitude as the wholesale energy costs, we would have to allocate something over 1E6 Euro over 120.6 weight points per game, or about 8300 Euro per point. 
+If we want the total capacity charges per game to be the same order of magnitude as the wholesale energy costs, we would have to allocate something over 1E6 Euro over 120.6 weight points per game, or about 8300 Euro per point.
+
+## Proposal
+
+With this background, here is a specific proposal:
+
+1. Brokers should pay for both capacity and for the capital and O&M costs of the distribution grid.
+1. Capacity charges will be computed periodically by finding the highest _n_ peaks that exceed a _threshold_ over an _assessmentInterval_. The _threshold_ will be computed as (_mean_ + _thresholdCoefficient_ * _stdev_).
