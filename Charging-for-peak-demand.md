@@ -62,6 +62,7 @@ Given this structure, how should the values of the various parameters be set? Id
 [[figures/peak-demand-fees.png|align=center]]
 
 Note the impact of the weekly peak-demand assessments. Cost distribution in this game is as follows:
+
 | Energy cost | balancing cost | distribution fees | capacity fees | bank interest |
 | ----------- | -------------- | ----------------- | ------------- | ------------- |
 |  -5,682,973 |  -3,781,872    |  -1,213,458       |  -3,415,098   |  5760         |
