@@ -69,6 +69,8 @@ Note the impact of the weekly peak-demand assessments. Cost distribution in this
 
 Parameters used to produce this result are as follows:
 
-| reg. premium | small-meter fee | large-meter fee | assessment int. | threshold coeff. | fee per point |
-| ------------:| ---------------:| ---------------:| ---------------:| ----------------:| -------------:|
-| 1.8          | 0.015           | 0.05            | 168             | 1.2              | -180          |
+| regulation premium | small-meter fee | large-meter fee | assessment interval | threshold coefficient | fee per point |
+| ------:| ---------:| ---------:| ---------:| ----------:| -------:|
+| 1.8    | 0.015     | 0.05      | 168       | 1.2        | -180    |
+
+where the regulation premium is the base cost of balancing energy as a proportion of the "spot" price on the wholesale market. The spot price is the highest price paid for the given timeslot, which is typically, but not always, seen in the 1-hour-ahead closing.
