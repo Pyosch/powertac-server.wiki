@@ -57,12 +57,18 @@ With this background, here is a specific proposal:
 1. Capacity charges will be computed periodically by finding the highest _n_ peaks that exceed a _threshold_ over an _assessmentInterval_. The _threshold_ would be computed as (_mean_ + _thresholdCoefficient_ * _stdev_) where the mean and std deviation are computed from the start of the bootstrap period through the assessment timeslot. For each identified peak, the total fee across all brokers would be (_peak_ - _threshold_) * _feePerPoint_, allocated to individual brokers in proportion to the relative net consumption values among their customer portfolios in that timeslot. As a result, a broker whose customers use less energy or produce more during a peak timeslot would pay a lower capacity fee.
 1. Distribution charges would be assessed in each timeslot in the form of "meter fees" -- for each individual customer, a fixed amount would be assessed in each timeslot. Customers would be divided into (at least) two categories for this purpose: small customers and large customers.
 
-Given this structure, how should the values of the various parameters be set? Ideally, they should be large enough to motivate brokers to manage the overall demand profile, preventing peaks from exceeding the thresholds computed in each assessment intervals. In addition, it has become clear that the cost of balancing services has not been high enough to motivate broker developers to take advantage of customer-side balancing resources. Therefore, one possible goal would be that the costs of capacity and balancing be at least within an order of magnitude of the cost of energy. Here is the bank balance for an example game, with a single sample-broker. This broker makes no attempt to control peak demand, and its balancing performance is very primitive, especially in the presence of significant solar production in its customer portfolio.
+Given this structure, how should the values of the various parameters be set? Ideally, they should be large enough to motivate brokers to manage the overall demand profile, preventing peaks from exceeding the thresholds computed in each assessment intervals. In addition, it has become clear that the cost of balancing services has not been high enough to motivate broker developers to take advantage of customer-side balancing resources. Therefore, one possible goal would be that the costs of capacity and balancing be at least within an order of magnitude of the cost of energy. Here is the bank balance for an example game, with a single sample-broker, using the customer population and wholesale market setup from the 2015 competition. This broker makes no attempt to control peak demand, and its balancing performance is very primitive, especially in the presence of significant solar production in its customer portfolio.
 
 [[figures/peak-demand-fees.png|align=center]]
 
 Note the impact of the weekly peak-demand assessments. Cost distribution in this game is as follows:
 
 | Energy cost | balancing cost | distribution fees | capacity fees | bank interest |
-| ----------- | -------------- | ----------------- | ------------- | ------------- |
+| -----------:| --------------:| -----------------:| -------------:| -------------:|
 |  -5,682,973 |  -3,781,872    |  -1,213,458       |  -3,415,098   |  5760         |
+
+Parameters used to produce this result are as follows:
+
+| reg. premium | small-meter fee | large-meter fee | assessment int. | threshold coeff. | fee per point |
+| ------------:| ---------------:| ---------------:| ---------------:| ----------------:| -------------:|
+| 1.8          | 0.015           | 0.05            | 168             | 1.2              | -180          |
