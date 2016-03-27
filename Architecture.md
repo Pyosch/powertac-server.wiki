@@ -30,6 +30,9 @@ How the server is configured, how configuration information is represented and c
 ## [Customer model structure](Customer-model-structure)
 Structure and operation of customer models. There's also [information on specific customer models](Customer-models).
 
+## [R-language Broker](R-broker)
+Ideas for implementing a broker framework in the R language.
+
 ## [Scenarios](Scenarios)
 A collection of operational scenarios to help clarify and understand how the server works.
 
