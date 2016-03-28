@@ -24,3 +24,60 @@ If we are to use this approach, we need a way to pass individual XML messages to
 * Use the Redis key-value database (through the rredis library) as an interchange buffer.
 
 Ultimately, it may be important to keep R and Java in the same process because otherwise the features of broker-core are lost to the broker, such as the time service.
+
+## Broker behaviors
+
+This section briefly describes the behaviors that a broker must implement. For each behavior, there is incoming data, possibly some behavior, and possibly a response. Much of the detail is in the [specification](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2714236), and the message types are all defined in the [common module](https://github.com/powertac/common) in packages org.powertac.common and org.powertac.common.msg.
+
+### Start of Game
+Broker login will presumably be handled by the existing Java code, so there is no need for the R code to see those messages. At SOG (start-of-game), the broker receives several messages that describe the game environment. The first is the `Competition` instance:
+
+```
+<competition id="0" name="t2b" pomId="1.3.1-SNAPSHOT" timeslotLength="60" bootstrapTimeslotCount="336" bootstrapDiscardedTimeslots="24" timeslotsOpen="24" deactivateTimeslotsAhead="1" minimumOrderQuantity="0.01" timezoneOffset="-6" latitude="45" simulationRate="720" simulationModulo="3600000">
+  <description></description>
+  <simulationBaseTime>
+    <iMillis>1255132800000</iMillis>
+  </simulationBaseTime>
+  <broker>default broker</broker>
+  <broker>Sample</broker>
+  <customer id="3840" name="b12" population="1" powerType="BATTERY_STORAGE" customerClass="SMALL" controllableKW="-40.0
+" upRegulationKW="-40.0" downRegulationKW="40.0" storageCapacity="90.0" multiContracting="false" canNegotiate="false"/>
+  <customer id="4096" name="HighIncome-2_10" population="1" powerType="ELECTRIC_VEHICLE" customerClass="SMALL" controllableKW="-6.6" upRegulationKW="-6.6" downRegulationKW="6.6" storageCapacity="24.0" multiContracting="false" canNegotiate="false"/>
+  <customer id="4099" name="HighIncome-2_11" population="1" powerType="ELECTRIC_VEHICLE" customerClass="SMALL" controllableKW="-6.6" upRegulationKW="-6.6" downRegulationKW="6.6" storageCapacity="24.0" multiContracting="false" canNegotiate="false"/>
+  <customer id="3332" name="DowntownOffices" population="30" powerType="CONSUMPTION" customerClass="SMALL" controllableKW="0.0" upRegulationKW="0.0" downRegulationKW="0.0" storageCapacity="0.0" multiContracting="true" canNegotiate="false"/>
+  ...
+</competition>
+```
+
+Next is a set of name-value pairs that describe details of the simulation configuration:
+
+```
+<properties>
+  <property name="distributionutility.distributionUtilityService.useMeterFee" value="true"/>
+  <property name="balancemkt.balancingMarketService.rmPremium" value="2.0"/>
+  <property name="distributionutility.distributionUtilityService.mSmall" value="-0.015"/>
+  <property name="distributionutility.distributionUtilityService.stdCoefficient" value="1.2"/>
+  <property name="auctioneer.auctionService.sellerSurplusRatio" value="0.5"/>
+  <property name="balancemkt.balancingMarketService.settlementProcess" value="static"/>
+  <property name="distributionutility.distributionUtilityService.balancingCost" value="-0.00437436129385552"/>
+  <property name="tariffmarket.tariffMarketService.publicationFee" value="-4347.774248121315"/>
+  <property name="distributionutility.distributionUtilityService.defaultSpotPrice" value="-50.0"/>
+  <property name="tariffmarket.tariffMarketService.revocationFee" value="-154.62122614659103"/>
+  <property name="distributionutility.distributionUtilityService.useCapacityFee" value="true"/>
+  <property name="distributionutility.distributionUtilityService.assessmentInterval" value="168"/>
+  <property name="balancemkt.balancingMarketService.balancingCost" value="-0.00437436129385552"/>
+  <property name="distributionutility.distributionUtilityService.distributionFee" value="0.0"/>
+  <property name="balancemkt.balancingMarketService.pMinusPrime" value="-1.0E-6"/>
+  <property name="distributionutility.distributionUtilityService.feePerPoint" value="-180.0"/>
+  <property name="balancemkt.balancingMarketService.defaultSpotPrice" value="-50.0"/>
+  <property name="distributionutility.distributionUtilityService.pPlusPrime" value="1.0E-6"/>
+  <property name="balancemkt.balancingMarketService.pPlusPrime" value="1.0E-6"/>
+  <property name="accounting.accountingService.bankInterest" value="0.1025742002067474"/>
+  <property name="auctioneer.auctionService.defaultMargin" value="0.2"/>
+  <property name="distributionutility.distributionUtilityService.mLarge" value="-0.05"/>
+  <property name="distributionutility.distributionUtilityService.pMinusPrime" value="-1.0E-6"/>
+  <property name="distributionutility.distributionUtilityService.useTransportFee" value="false"/>
+  <property name="auctioneer.auctionService.defaultClearingPrice" value="40.0"/>
+</properties>
+```
+
