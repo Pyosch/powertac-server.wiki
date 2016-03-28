@@ -461,6 +461,43 @@ Now that the broker is delivering or receiving energy from customers, there is a
 </distribution-tx>
 ```
 
+Some time later, the broker decides to issue some balancing-orders in order to take advantage of the storage and interruptible-consumption capacity is has under contract:
+
+```
+<balancing-order id="200000266" tariffId="200000008" exerciseRatio="1.0" price="0.17870133043344347">
+  <broker>Sample</broker>
+</balancing-order>
+<balancing-order id="200000267" tariffId="200000008" exerciseRatio="-1.0" price="-0.05956711014448116">
+  <broker>Sample</broker>
+</balancing-order>
+<balancing-order id="200000268" tariffId="200000012" exerciseRatio="1.0" price="0.17870133043344347">
+  <broker>Sample</broker>
+</balancing-order>
+<balancing-order id="200000269" tariffId="200000012" exerciseRatio="-1.0" price="-0.05956711014448116">
+  <broker>Sample</broker>
+</balancing-order>
+<balancing-order id="200000270" tariffId="200000022" exerciseRatio="1.0" price="0.17870133043344347">
+  <broker>Sample</broker>
+</balancing-order>
+<balancing-order id="200000271" tariffId="200000022" exerciseRatio="-1.0" price="-0.05956711014448116">
+  <broker>Sample</broker>
+</balancing-order>
+<balancing-order id="200000272" tariffId="200000005" exerciseRatio="0.5" price="-0.13402599782508262">
+  <broker>Sample</broker>
+</balancing-order>
+```
+
+Note that the exercise ratios are +1 and -1 for the storage types, and 0.5 for the interruptible-consumption type (although the up-regulation ratios should probably be 2.0 for the battery-storage types). With these orders in place (they last until revoked or superseded), we start to see balancing-controls exercised in later timeslots due to operation of the balancing market:
+
+```
+<balancing-control id="40585" tariffId="200000012" timeslotIndex="372" kwh="-396.93644178619485" payment="33.36468220891421">
+  <broker>Sample</broker>
+</balancing-control>
+<balancing-control id="40646" tariffId="200000022" timeslotIndex="372" kwh="-1200.0" payment="100.86657317360356">
+  <broker>Sample</broker>
+</balancing-control>
+```
+
 This pattern continues for the duration of the game. When the broker receives the sim-end message, the game is over:
 
 ```
