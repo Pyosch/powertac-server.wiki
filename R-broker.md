@@ -200,3 +200,267 @@ Next we see the end-of-timeslot messages including distribution and bank transac
 ```
 
 That's the end of timeslot 360. Subsequent timeslots typically have much more information, after the broker has published some tariffs, done some trading in the wholesale market, and possibly issued balancing-orders for its contracted storage and/or interruptible-consumption capacity.
+
+Timeslot 361 is the first opportunity to publish tariffs; tariffs to be published must be sent to the server before the start of ts 361. Here are the tariffs published by the sample broker:
+
+```
+<tariff-spec id="200000002" minDuration="0" powerType="CONSUMPTION" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="-0.95">
+  <broker>Sample</broker>
+  <rates>
+    <rate id="200000003" tariffId="200000002" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="-0.21273967908743271" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
+      <rateHistory/>
+    </rate>
+  </rates>
+</tariff-spec>
+<tariff-spec id="200000005" minDuration="0" powerType="INTERRUPTIBLE_CONSUMPTION" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="-0.95">
+  <broker>Sample</broker>
+  <rates>
+    <rate id="200000006" tariffId="200000005" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="-0.1489177753612029" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.4">
+      <rateHistory/>
+    </rate>
+  </rates>
+</tariff-spec>
+<tariff-spec id="200000008" minDuration="0" powerType="THERMAL_STORAGE_CONSUMPTION" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="0.0">
+  <broker>Sample</broker>
+  <rates>
+    <regulation-rate id="200000011" tariffId="200000008" response="MINUTES" upRegulationPayment="-0.17870133043344347" downRegulationPayment="0.05956711014448116"/>
+    <rate id="200000009" tariffId="200000008" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="-0.1489177753612029" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
+      <rateHistory/>
+    </rate>
+  </rates>
+</tariff-spec>
+<tariff-spec id="200000012" minDuration="0" powerType="ELECTRIC_VEHICLE" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="0.0">
+  <broker>Sample</broker>
+  <rates>
+    <regulation-rate id="200000015" tariffId="200000012" response="MINUTES" upRegulationPayment="-0.17870133043344347" downRegulationPayment="0.05956711014448116"/>
+    <rate id="200000013" tariffId="200000012" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="-0.1489177753612029" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
+      <rateHistory/>
+    </rate>
+  </rates>
+</tariff-spec>
+<tariff-spec id="200000016" minDuration="0" powerType="SOLAR_PRODUCTION" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="-0.475">
+  <broker>Sample</broker>
+  <rates>
+    <rate id="200000017" tariffId="200000016" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="0.1445028117257196" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
+      <rateHistory/>
+    </rate>
+  </rates>
+</tariff-spec>
+
+<tariff-spec id="200000019" minDuration="0" powerType="WIND_PRODUCTION" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="-0.475">
+  <broker>Sample</broker>
+  <rates>
+    <rate id="200000020" tariffId="200000019" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="0.1445028117257196" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
+      <rateHistory/>
+    </rate>
+  </rates>
+</tariff-spec>
+<tariff-spec id="200000022" minDuration="0" powerType="BATTERY_STORAGE" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="0.0">
+  <broker>Sample</broker>
+  <rates>
+    <regulation-rate id="200000025" tariffId="200000022" response="MINUTES" upRegulationPayment="-0.17870133043344347" downRegulationPayment="0.05956711014448116"/>
+    <rate id="200000023" tariffId="200000022" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="-0.1489177753612029" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
+      <rateHistory/>
+    </rate>
+  </rates>
+</tariff-spec>
+```
+
+The broker does no trading in this timeslot, although it could; there is no reason not to anticipate some subscriptions.
+
+For each tariff received by the tariff market, the broker receives a confirmation message:
+
+```
+<tariff-status id="7173" tariffId="200000002" updateId="200000002" status="success">
+  <broker>Sample</broker>
+</tariff-status>
+...
+```
+
+The next timeslot begins with a timeslot-update message, a weather report, and a 24h forecast:
+
+```
+<timeslot-update id="7186" firstEnabled="362" lastEnabled="385">
+  <postedTime>
+    <iMillis>1256432400000</iMillis>
+  </postedTime>
+</timeslot-update>
+<weather-report id="3" currentTimeslot="361" temperature="13.0" windSpeed="6.0" windDirection="240.0" cloudCover="0.0"/>
+<weather-forecast id="603" currentTimeslot="361">
+  <prediction id="50" forecastTime="1" temperature="12.9" windSpeed="6.07" windDirection="236.0" cloudCover="0.0"/>
+  <prediction id="51" forecastTime="2" temperature="14.1" windSpeed="6.07" windDirection="221.0" cloudCover="0.332"/>
+  <prediction id="52" forecastTime="3" temperature="12.7" windSpeed="3.98" windDirection="218.0" cloudCover="1.0"/>
+  <prediction id="53" forecastTime="4" temperature="12.1" windSpeed="5.52" windDirection="208.0" cloudCover="0.085"/>
+  <prediction id="54" forecastTime="5" temperature="13.1" windSpeed="6.36" windDirection="207.0" cloudCover="0.103"/>
+  <prediction id="55" forecastTime="6" temperature="14.7" windSpeed="5.5" windDirection="215.0" cloudCover="0.015"/>
+  <prediction id="56" forecastTime="7" temperature="15.6" windSpeed="6.26" windDirection="209.0" cloudCover="0.0"/>
+  <prediction id="57" forecastTime="8" temperature="16.7" windSpeed="7.13" windDirection="206.0" cloudCover="0.302"/>
+  <prediction id="58" forecastTime="9" temperature="15.9" windSpeed="6.85" windDirection="214.0" cloudCover="0.544"/>
+  <prediction id="59" forecastTime="10" temperature="15.3" windSpeed="7.75" windDirection="212.0" cloudCover="0.809"/>
+  <prediction id="60" forecastTime="11" temperature="15.2" windSpeed="8.04" windDirection="223.0" cloudCover="0.974"/>
+  <prediction id="61" forecastTime="12" temperature="15.2" windSpeed="8.03" windDirection="228.0" cloudCover="0.674"/>
+  <prediction id="62" forecastTime="13" temperature="14.1" windSpeed="7.98" windDirection="230.0" cloudCover="0.271"/>
+  <prediction id="63" forecastTime="14" temperature="12.7" windSpeed="6.84" windDirection="218.0" cloudCover="0.02"/>
+  <prediction id="64" forecastTime="15" temperature="11.9" windSpeed="7.05" windDirection="220.0" cloudCover="0.05"/>
+  <prediction id="65" forecastTime="16" temperature="11.9" windSpeed="6.79" windDirection="222.0" cloudCover="0.446"/>
+  <prediction id="66" forecastTime="17" temperature="11.9" windSpeed="5.4" windDirection="205.0" cloudCover="0.954"/>
+  <prediction id="67" forecastTime="18" temperature="11.3" windSpeed="6.66" windDirection="217.0" cloudCover="0.93"/>
+  <prediction id="68" forecastTime="19" temperature="10.9" windSpeed="6.85" windDirection="220.0" cloudCover="0.707"/>
+  <prediction id="69" forecastTime="20" temperature="10.3" windSpeed="6.92" windDirection="224.0" cloudCover="0.947"/>
+  <prediction id="70" forecastTime="21" temperature="10.2" windSpeed="5.9" windDirection="226.0" cloudCover="0.57"/>
+  <prediction id="71" forecastTime="22" temperature="10.0" windSpeed="5.95" windDirection="216.0" cloudCover="0.958"/>
+  <prediction id="72" forecastTime="23" temperature="9.7" windSpeed="7.27" windDirection="228.0" cloudCover="0.829"/>
+  <prediction id="73" forecastTime="24" temperature="10.0" windSpeed="6.37" windDirection="226.0" cloudCover="0.964"/>
+</weather-forecast>
+```
+
+Next is market clearing information. The sample broker did not issue any orders prior to the start of this timeslot, so the only wholesale market info is the orderbooks of uncleared bids/asks and cleared qty/price, one for each of the 24 cleared timeslots:
+
+```
+<orderbook id="7193" timeslot="361" clearingPrice="34.20227438010324">
+  <dateExecuted>
+    <iMillis>1256432400000</iMillis>
+  </dateExecuted>
+  <bid limitPrice="-0.25556075043479004" mWh="1956.4819681791555"/>
+  <ask limitPrice="28.5018953167527" mWh="-4.103752283876093"/>
+  <ask limitPrice="40.46175116069227" mWh="-5.391359001466194"/>
+  <ask limitPrice="52.45272846145758" mWh="-4.838545541559274"/>
+  <ask limitPrice="64.29082907680542" mWh="-4.473681357079465"/>
+  <ask limitPrice="76.3623135659059" mWh="-4.085901330126614"/>
+  ...
+</orderbook>
+<trade id="7242" timeslot="361" executionPrice="34.20227438010324" executionMWh="34.49194653189253">
+  <dateExecuted>
+    <iMillis>1256432400000</iMillis>
+  </dateExecuted>
+</trade>
+...
+```
+
+Next is the balance-report, showing the net imbalance for the timeslot after the customer models have run:
+
+```
+<balance-report id="8823" netImbalance="1600.2757110625826" timeslotIndex="361"/>
+```
+
+Since timeslot 361 is a tariff-publication timeslot, the broker receives details of all newly-published tariffs, including its own:
+
+```
+<tariff-spec id="200000008" minDuration="0" powerType="THERMAL_STORAGE_CONSUMPTION" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="0.0">
+  <broker>Sample</broker>
+  <rates>
+    <regulation-rate id="200000011" tariffId="200000008" response="MINUTES" upRegulationPayment="-0.17870133043344347" 
+downRegulationPayment="0.05956711014448116"/>
+    <rate id="200000009" tariffId="200000008" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThresho
+ld="0.0" fixed="true" minValue="-0.1489177753612029" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
+      <rateHistory/>
+    </rate>
+  </rates>
+</tariff-spec>
+...
+```
+
+For each published tariff, there is a tariff-transaction showing the publication fee:
+
+```
+<tariff-tx id="7172" postedTimeslot="360" txType="PUBLISH" customerCount="0" kWh="0.0" charge="-4347.774248121315">
+  <broker>Sample</broker>
+  <tariffSpec>200000002</tariffSpec>
+</tariff-tx>
+...
+```
+
+Customers are notified of published tariffs, and may change their subscriptions. For each subscription change among the broker's tariffs, there will be a SIGNUP or a WITHDRAW tariff-transaction:
+
+```
+<tariff-tx id="8885" postedTimeslot="361" txType="SIGNUP" customerCount="1" kWh="0.0" charge="-0.0">
+  <broker>Sample</broker>
+  <customerInfo>3675</customerInfo>
+  <tariffSpec>200000005</tariffSpec>
+</tariff-tx>
+<tariff-tx id="9715" postedTimeslot="361" txType="SIGNUP" customerCount="10" kWh="0.0" charge="-0.0">
+  <broker>Sample</broker>
+  <customerInfo>2612</customerInfo>
+  <tariffSpec>200000005</tariffSpec>
+</tariff-tx>
+<tariff-tx id="9725" postedTimeslot="361" txType="SIGNUP" customerCount="20000" kWh="0.0" charge="-0.0">
+  <broker>Sample</broker>
+  <customerInfo>3323</customerInfo>
+  <tariffSpec>200000002</tariffSpec>
+</tariff-tx>
+...
+```
+
+This is followed by the normal end-of-timeslot messages. 
+
+Now that the broker has some subscriptions, it can look up the consumption records of each customer and estimate how much energy to buy or sell for the next 24 timeslots. For each timeslot, it may issue one or more orders specifying a timeslot, a quantity, and (optionally) a limit price:
+
+```
+<order id="200000026" timeslot="362" mWh="37.519833585457">
+  <broker>Sample</broker>
+</order>
+<order id="200000027" timeslot="363" mWh="44.43617335190041" limitPrice="-70.0">
+  <broker>Sample</broker>
+</order>
+<order id="200000028" timeslot="364" mWh="47.32309339802727" limitPrice="-45.160524870026215">
+  <broker>Sample</broker>
+</order>
+...
+```
+
+At the start of the next timeslot, after the weather and market updates, the broker receives some market-transaction and market-position messages:
+
+```
+<market-tx id="10980" postedTimeslot="362" price="-186.30910847197092" mWh="5.173736192112546" timeslot="362">
+  <broker>Sample</broker>
+</market-tx>
+<market-posn id="10981" timeslot="362" bal="37.519833585457">
+  <broker>Sample</broker>
+</market-posn>
+...
+```
+
+Note that there can be many market-tx messages for a given timeslot, since the market creates a transaction for each trade between an individual bid and ask, and does not attempt to consolidate them by timeslot.
+
+Now that customers have subscriptions to the broker's tariffs, we see PERIODIC, CONSUME and PRODUCE transactions showing the customer, the energy consumed or produced, and the overall charge credited to the broker's bank account. Quantities are specified from the broker's viewpoint.
+
+```
+<tariff-tx id="12209" postedTimeslot="362" txType="CONSUME" customerCount="10" kWh="-3.85" charge="0.8190477644866159">
+  <broker>Sample</broker>
+  <customerInfo>1893</customerInfo>
+  <tariffSpec>200000002</tariffSpec>
+</tariff-tx>
+<tariff-tx id="12210" postedTimeslot="362" txType="PERIODIC" customerCount="10" kWh="0.0" charge="0.3958333333333333">
+  <broker>Sample</broker>
+  <customerInfo>1893</customerInfo>
+  <tariffSpec>200000002</tariffSpec>
+</tariff-tx>
+<tariff-tx id="12261" postedTimeslot="362" txType="PRODUCE" customerCount="50" kWh="2538.87" charge="-366.8738536060777">
+  <broker>Sample</broker>
+  <customerInfo>3397</customerInfo>
+  <tariffSpec>200000019</tariffSpec>
+</tariff-tx>
+<tariff-tx id="12262" postedTimeslot="362" txType="PERIODIC" customerCount="50" kWh="0.0" charge="0.9895833333333334">
+  <broker>Sample</broker>
+  <customerInfo>3397</customerInfo>
+  <tariffSpec>200000019</tariffSpec>
+</tariff-tx>
+...
+```
+
+Now that the broker is delivering or receiving energy from customers, there is also a balancing-transaction in each timeslot, and the distribution-transaction shows the hourly meter charges:
+
+```
+<balance-tx id="12598" postedTimeslot="362" kWh="2604.4139396176324" charge="23.447283200427005">
+  <broker>Sample</broker>
+</balance-tx>
+<distribution-tx id="12600" postedTimeslot="362" kWh="0.0" nSmall="57491" nLarge="9" charge="-862.815">
+  <broker>Sample</broker>
+</distribution-tx>
+```
+
+This pattern continues for the duration of the game. When the broker receives the sim-end message, the game is over:
+
+```
+<sim-end/>
+```
