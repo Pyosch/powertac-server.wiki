@@ -134,6 +134,8 @@ Then the game starts:
 </sim-start>
 ```
 
+### Per-timeslot
+
 A few seconds later, the first timeslot of the sim starts with a weather report and a 24h forecast:
 
 ```
