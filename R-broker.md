@@ -350,8 +350,7 @@ Since timeslot 361 is a tariff-publication timeslot, the broker receives details
 <tariff-spec id="200000008" minDuration="0" powerType="THERMAL_STORAGE_CONSUMPTION" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="0.0">
   <broker>Sample</broker>
   <rates>
-    <regulation-rate id="200000011" tariffId="200000008" response="MINUTES" upRegulationPayment="-0.17870133043344347" 
-downRegulationPayment="0.05956711014448116"/>
+    <regulation-rate id="200000011" tariffId="200000008" response="MINUTES" upRegulationPayment="-0.17870133043344347" downRegulationPayment="0.05956711014448116"/>
     <rate id="200000009" tariffId="200000008" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="-0.1489177753612029" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
       <rateHistory/>
     </rate>
