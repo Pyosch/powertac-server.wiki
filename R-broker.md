@@ -27,7 +27,7 @@ Ultimately, it may be important to keep R and Java in the same process because o
 
 ## Broker behaviors
 
-This section briefly describes the behaviors that a broker must implement. For each behavior, there is incoming data, possibly some behavior, and possibly a response. Much of the detail is in the [specification](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2714236), and the message types are all defined in the [common module](https://github.com/powertac/common) in packages org.powertac.common and org.powertac.common.msg.
+This section briefly describes the behaviors that a broker must implement. For each behavior, there is incoming data, possibly some behavior, and possibly a response. Much of the detail is in the [specification](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2714236), and the message types are all defined in the [common module](https://github.com/powertac/common) in packages org.powertac.common and org.powertac.common.msg. The xml messages shown here are extracted from the trace log of the sample broker running a solo game in development mode.
 
 ### Start of Game
 Broker login will presumably be handled by the existing Java code, so there is no need for the R code to see those messages. At SOG (start-of-game), the broker receives several messages that describe the game environment. The first is the `Competition` instance, containing some details of clock setup, the identities of competing brokers, and a list of customer instances and their properties:
@@ -151,3 +151,52 @@ A few seconds later, the first timeslot of the sim starts with a weather report 
 </weather-forecast>
 ```
 
+In the first timeslot, the broker receives the tariffs published by the default broker:
+
+```
+<tariff-spec id="1878" minDuration="0" powerType="CONSUMPTION" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="0.0">
+  <broker>default broker</broker>
+  <rates>
+    <rate id="1879" tariffId="1878" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="-0.5" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
+      <rateHistory/>
+    </rate>
+  </rates>
+</tariff-spec>
+<tariff-spec id="1881" minDuration="0" powerType="PRODUCTION" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="0.0">
+  <broker>default broker</broker>
+  <rates>
+    <rate id="1882" tariffId="1881" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="0.01" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
+      <rateHistory/>
+    </rate>
+  </rates>
+</tariff-spec>
+<tariff-spec id="1884" minDuration="0" powerType="STORAGE" signupPayment="0.0" earlyWithdrawPayment="0.0" periodicPayment="0.0">
+  <broker>default broker</broker>
+  <rates>
+    <rate id="1885" tariffId="1884" weeklyBegin="-1" weeklyEnd="-1" dailyBegin="-1" dailyEnd="-1" tierThreshold="0.0" fixed="true" minValue="-0.5" maxValue="0.0" noticeInterval="0" expectedMean="0.0" maxCurtailment="0.0">
+      <rateHistory/>
+    </rate>
+    <regulation-rate id="1887" tariffId="1884" response="MINUTES" upRegulationPayment="0.01" downRegulationPayment="-0.5"/>
+  </rates>
+</tariff-spec>
+
+```
+
+Note that the STORAGE tariff includes a regulation-rate in addition to the standard 0.50/kWh consumption rate. Note also that signs in tariff specifications are given from the customer's viewpoint, so the customer pays 0.50 for down-regulation, and is paid 0.01 for up-regulation.
+
+Next we see the end-of-timeslot messages including distribution and bank transactions, followed by current cash position and the overall distribution report:
+
+```
+<distribution-tx id="5610" postedTimeslot="360" kWh="0.0" nSmall="0" nLarge="0" charge="0.0">
+  <broker>Sample</broker>
+</distribution-tx>
+<bank-tx id="5613" postedTimeslot="360" amount="0.0">
+  <broker>Sample</broker>
+</bank-tx>
+<cash id="5614" postedTimeslot="360" balance="0.0">
+  <broker>Sample</broker>
+</cash>
+<ts-done timeslotIndex="360"/>
+```
+
+That's the end of timeslot 360. Subsequent timeslots typically have much more information, after the broker has published some tariffs, done some trading in the wholesale market, and possibly issued balancing-orders for its contracted storage and/or interruptible-consumption capacity.
