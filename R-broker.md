@@ -30,7 +30,7 @@ Ultimately, it may be important to keep R and Java in the same process because o
 This section briefly describes the behaviors that a broker must implement. For each behavior, there is incoming data, possibly some behavior, and possibly a response. Much of the detail is in the [specification](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2714236), and the message types are all defined in the [common module](https://github.com/powertac/common) in packages org.powertac.common and org.powertac.common.msg.
 
 ### Start of Game
-Broker login will presumably be handled by the existing Java code, so there is no need for the R code to see those messages. At SOG (start-of-game), the broker receives several messages that describe the game environment. The first is the `Competition` instance:
+Broker login will presumably be handled by the existing Java code, so there is no need for the R code to see those messages. At SOG (start-of-game), the broker receives several messages that describe the game environment. The first is the `Competition` instance, containing some details of clock setup, the identities of competing brokers, and a list of customer instances and their properties:
 
 ```
 <competition id="0" name="t2b" pomId="1.3.1-SNAPSHOT" timeslotLength="60" bootstrapTimeslotCount="336" bootstrapDiscardedTimeslots="24" timeslotsOpen="24" deactivateTimeslotsAhead="1" minimumOrderQuantity="0.01" timezoneOffset="-6" latitude="45" simulationRate="720" simulationModulo="3600000">
@@ -79,5 +79,75 @@ Next is a set of name-value pairs that describe details of the simulation config
   <property name="distributionutility.distributionUtilityService.useTransportFee" value="false"/>
   <property name="auctioneer.auctionService.defaultClearingPrice" value="40.0"/>
 </properties>
+```
+
+Next, for each customer, is a record of their energy consumption/production during the 2-week bootstrap period, one value for each timeslot in the bootstrap period (nominally 360 timeslots). Here is part of the data for CentervilleHomes; note that the sign indicates the direction of power flow -- negative is toward the customer, positive is toward the broker:
+
+```
+<customer-bootstrap-data id="938315" customerName="CentervilleHomes" powerType="CONSUMPTION">
+  <netUsage>-12391.35,-10114.47,-10140.86,-11078.46,-11878.63,-14476.89,-13162.94,-14258.63,-14123.5,-14169.36,-13705.84,-14090.340000000002,...</netUsage>
+</customer-bootstrap-data>
+```
+
+Next is a record of energy trading and prices in the wholesale market during the bootstrap period, one entry per timeslot; again, the signs indicate the direction of energy and money flow from a broker's viewpoint, and prices are per-MWh:
+
+```
+<market-bootstrap-data id="938607">
+  <mwh>40.95884800000005,40.328089861100096,43.10454465350664,51.85378530783136,54.49313841123366,60.92061090600654,44.605544455502276,59.36643951972485,...</mwh>
+  <marketPrice>-124.12755392710862,-17.709759037038168,-34.78745750315098,-218.34365565481434,-81.44333206309733,-205.4500215178752,-20.06859471666362,-33.03741812546915</marketPrice>
+</market-bootstrap-data>
+```
+
+Note that prices are quite volatile in the first few timeslots; they tend to settle down a bit later in the bootstrap period.
+
+Next is weather reports for each timeslot during the bootstrap period:
+
+```
+<weather-report id="626" currentTimeslot="24" temperature="11.3" windSpeed="3.0" windDirection="250.0" cloudCover="0.5"/>
+2127 INFO  core.BrokerMessageReceiver: onMessage(String) - received message:
+<weather-report id="627" currentTimeslot="25" temperature="11.7" windSpeed="3.0" windDirection="250.0" cloudCover="0.125"/>
+2127 INFO  core.BrokerMessageReceiver: onMessage(String) - received message:
+<weather-report id="628" currentTimeslot="26" temperature="10.8" windSpeed="2.0" windDirection="240.0" cloudCover="1.0"/>
+2128 INFO  core.BrokerMessageReceiver: onMessage(String) - received message:
+<weather-report id="629" currentTimeslot="27" temperature="11.5" windSpeed="2.0" windDirection="230.0" cloudCover="1.0"/>
+```
+
+Note that the first timeslot in this set is 24, because data from the first 24h of the bootstrap period is discarded.
+
+The bootstrap data ends with the final timeslot-update message of the bootstrap period:
+
+```
+<timeslot-update id="4650" firstEnabled="361" lastEnabled="384">
+  <postedTime>
+    <iMillis>1256428800000</iMillis>
+  </postedTime>
+</timeslot-update>
+```
+
+Then the game starts:
+
+```
+<sim-start>
+  <start>
+    <iMillis>1458236044364</iMillis>
+  </start>
+</sim-start>
+```
+
+A few seconds later, the first timeslot of the sim starts with a weather report and a 24h forecast:
+
+```
+<timeslot-update id="4651" firstEnabled="361" lastEnabled="384">
+  <postedTime>
+    <iMillis>1256428800000</iMillis>
+  </postedTime>
+</timeslot-update>
+<weather-report id="2" currentTimeslot="360" temperature="13.2" windSpeed="7.0" windDirection="240.0" cloudCover="0.125"/>
+<weather-forecast id="602" currentTimeslot="360">
+  <prediction id="26" forecastTime="1" temperature="13.3" windSpeed="6.07" windDirection="236.0" cloudCover="0.0"/>
+  <prediction id="27" forecastTime="2" temperature="14.4" windSpeed="6.07" windDirection="231.0" cloudCover="0.0"/>
+  <prediction id="28" forecastTime="3" temperature="13.2" windSpeed="5.98" windDirection="218.0" cloudCover="0.467"/>
+  ...
+</weather-forecast>
 ```
 
