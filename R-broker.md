@@ -500,3 +500,11 @@ This pattern continues for the duration of the game. When the broker receives th
 ```
 <sim-end/>
 ```
+
+## Architectural questions and decisions
+
+This section is intended to pose questions and explore alternatives. It may be helpful to refer to the [sample-broker javadocs](http://tac-ci.cs.umn.edu:8080/job/sample-broker/ws/target/site/apidocs/index.html) while reading this material.
+
+### Repositories
+
+Assuming the primary interface between the broker-core and the R application code is XML, that means there is no need to un-marshal (xml->java) most of the incoming messages, nor to marshal outgoing messages. But if we do not generate the Java objects, we cannot use the various repositories that come with the Power TAC domain model. These are in the common module in the common.repo package, including BrokerRepo, CustomerRepo, OrderbookRepo, TariffRepo, TimeslotRepo, WeatherForecastRepo, WeatherRepo. At the least, these can return lists of objects and translate numeric ID values into the corresponding Java objects. Some do more than that: CustomerRepo can return customers with a given [PowerType](http://tac-ci.cs.umn.edu:8080/job/sample-broker/ws/target/site/apidocs/org/powertac/common/enumerations/PowerType.html), TariffRepo keeps track of the [Rates](http://tac-ci.cs.umn.edu:8080/job/sample-broker/ws/target/site/apidocs/org/powertac/common/Rate.html), [RegulationRates](http://tac-ci.cs.umn.edu:8080/job/sample-broker/ws/target/site/apidocs/org/powertac/common/RegulationRate.html), and [BalancingOrders](http://tac-ci.cs.umn.edu:8080/job/sample-broker/ws/target/site/apidocs/org/powertac/common/msg/BalancingOrder.html) associated with Tariffs and associates Tariffs with Brokers and with [PowerTypes](http://tac-ci.cs.umn.edu:8080/job/sample-broker/ws/target/site/apidocs/org/powertac/common/enumerations/PowerType.html), TimeslotRepo can translate a timeslot index to a time or vice-versa.
