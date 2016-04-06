@@ -49,7 +49,7 @@ Broker login will presumably be handled by the existing Java code, so there is n
 </competition>
 ```
 
-Next is a set of name-value pairs that describe details of the simulation configuration:
+Next is a set of name-value pairs that describe details of the simulation configuration. Note that the names are package.class, so if you go to the Java source, you can see that each of these is mapped to a variable or method tagged with `@ConfigurableValue`. The Java sources are in the modules distribution-utility, balancing-market, auctioneer, and accounting:
 
 ```
 <properties>
