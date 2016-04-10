@@ -101,6 +101,17 @@ Thoughtful design and careful implementation is the first line of defense agains
 * In order to commit code, you should be a collaborator on the repository you are working on. You can always commit code to your own fork. In order to become a collaborator on one of the shared archives, ask for collaboration rights.
 * If you intend to push changes to a shared master branch rather than your own fork, be sure you know what you are doing and completely understand the consequences.
 
+## Local installation and SNAPSHOT deployment
+After updating server code or other shared artifacts, such as the broker core, it is important to run full-system tests in a local development environment. As long as code depends on the current SNAPSHOT version, the Maven `install` goal will install artifacts in your local Maven repository `~/.m2/repository` where they will override downloads from the Sonatype SNAPSHOT repository. If the common module has been changed, then in general it is necessary to do this in three steps: common, powertac-server, broker-core. In order to support javadoc generation, the common module must be installed as
+```
+  mvn clean source:jar install
+```
+Once common is installed, powertac-server and broker-core are installed as
+```
+  mvn clean install
+```
+SNAPSHOT deployments are done by substituting `deploy` for `install` in these commands. Note that whenever the common module is re-installed or re-deployed, you must also install or deploy both powertac-server and broker-core, because otherwise the updates to common will not show up in the running code. For the same reason, if you update a server module and want to re-install it without doing a full re-install of powertac-server, you must also re-install all modules down the dependency tree. Fortunately the dependency tree is shallow. On the other hand, it is a very bad idea to do partial deployments because of possible negative impacts on colleagues.
+
 ## Releasing code and other artifacts
 A release is a stable foundation on which our stakeholders can base their work. A particular release may contain all or many of these elements:
 
