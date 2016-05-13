@@ -143,9 +143,11 @@ Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases
    * Run `mvn release:perform` and again supply your passphrase when asked. At this point, the release should show up as "staged" on the Nexus server.
    * Edit the powertac dependencies in the pom.xml to the development version (0.2.0-SNAPSHOT in this case) and commit.
 1. The server-distribution module is not released using maven; rather, it's a download package. So all that's necessary it to edit the dependencies by hand, tag, commit, and push.
+1. Whenever common or server-master is updated, generally broker-core and logtool-core must also be released. The process is the same as for the server modules.
 1. Close and release all the modules using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
 1. Finally, update the version numbers in server-master/server-distribution/pom.xml. 
 1. Push all changes up to github, including the tags (use git push --tag).
+1. If broker-core was released, then sample-broker must be updated to use it, committed, tagged, and pushed.
 1. For major and minor releases only (not bugfix releases), you need to create the maintenance branches for each released component. You do this as follows: check out the tag that was created by maven during the release:prepare step, then create the branch locally as `git checkout -b release-a.b tagname`, then `git push origin release-a.b`.
 
 Once all the components are available on [Maven Central](http://search.maven.org), you can create and post the actual release package. You do that by tagging the server-distribution release version, then create the release in github.
