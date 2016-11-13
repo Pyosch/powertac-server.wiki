@@ -24,6 +24,7 @@ Brokers register with the web app, and join a game by requesting credentials and
 
 ## Experiment support
 Empirical research using the Power TAC system often involves running at least hundreds of games with multiple brokers and control of random-number seeds. A typical study will choose one factor to vary across sets of games; once the games have finished, logfiles are analyzed to determine the impact of the tested variation. In the Power TAC environment, there are four kinds of factors that might be varied in an empirical study:
+
 1. The number of competing brokers, to study the impact of competition on brokers and customers.
 1. Broker population, to study the impact of including or excluding a single broker.
 1. Broker configuration, to study the impact of modifying one of the brokers in a population.
