@@ -21,3 +21,24 @@ The tournament configuration is intended to support multi-round tournaments, wit
 A single web app called the [Tournament Manager](Tournament Scheduler) can control multiple servers on multiple hosts, by storing game configuration in a shared database and then starting a server on a remote host, or notifying a running server of a game configuration that is ready to run. Weather and market price data will be served by remote services, hosted on their own databases. The shared database will hold summary information for completed games, including access information for retrieving game logs.
 
 Brokers register with the web app, and join a game by requesting credentials and a URL for an active simulation. With this information, it then logs into the simulation server and runs its game interactions.
+
+## Experiment support
+Empirical research using the Power TAC system often involves running at least hundreds of games with multiple brokers and control of random-number seeds. A typical study will choose one factor to vary across sets of games; once the games have finished, logfiles are analyzed to determine the impact of the tested variation. In the Power TAC environment, there are four kinds of factors that might be varied in an empirical study:
+
+1. The number of competing brokers, to study the impact of competition on brokers and customers.
+1. Broker population, to study the impact of including or excluding a single broker.
+1. Broker configuration, to study the impact of modifying one of the brokers in a population.
+1. Server configuration, to study the impact of policies, such as market rules, or of customer populations or behaviors.
+
+In each type of study, the researcher must be able to specify
+* the type of study;
+* the game sizes (numbers of brokers to be used/game), which might vary for a type-1 study;
+* the brokers to be used, which might vary for a type-2 study;
+* the broker for which configuration is to be varied, and the variations, for a type-3 study;
+* the server configuration, which might vary for a type-4 study;
+* the number of games to run, or the number of sets to run if the game sizes are varied or if the game size is less than the number of brokers;
+* the set of random-number seeds to be used for each game.
+
+The setup is similar to the tournament setup, except that all the brokers are run locally, under control of the jenkins installation, and visualizers are not necessarily started for each game. Game logs need not be archived for public access, but must be readily accessible by the researcher in a way that reflects the structure of the study -- in other words, if three different configurations of a single broker are being compared (a type-3 study), it should be clear which logs correspond to each of the configurations.
+
+[[figures/system-experiment.png|alt=experiment configuration|align=center]]
