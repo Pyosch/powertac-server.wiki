@@ -23,3 +23,5 @@ A single web app called the [Tournament Manager](Tournament Scheduler) can contr
 Brokers register with the web app, and join a game by requesting credentials and a URL for an active simulation. With this information, it then logs into the simulation server and runs its game interactions.
 
 ## Experiment support
+
+[[figures/system-experiment.png|alt=experiment configuration|align=center]]
