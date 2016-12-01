@@ -16,4 +16,6 @@ This is needed for further development of the balancing market in the DU.
 * The tariffs targeting to them will be charging tariffs and will look similar to the tariffs for controllable capacities.
 * Apart from their charging behavior that serves their mobility needs, they are also subject to curtailment. This curtailment can be either shifting like a conventional household appliance or curtailment including discharging.
 
+## [Electric forklift trucks](Electric-forklift-trucks)
+
 ## [Population models for storage types](Population-models-for-storage-types)
