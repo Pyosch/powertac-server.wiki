@@ -1,3 +1,5 @@
+[_up_](Customer-models)
+
 A customer model for the Power TAC simulator must provide several capabilities:
 * Initialize, with properties set by a configuration file.
 * Simulate the model elements in each timestep.
