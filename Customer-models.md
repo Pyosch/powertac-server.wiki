@@ -17,5 +17,6 @@ This is needed for further development of the balancing market in the DU.
 * Apart from their charging behavior that serves their mobility needs, they are also subject to curtailment. This curtailment can be either shifting like a conventional household appliance or curtailment including discharging.
 
 ## [Electric forklift trucks](Electric-forklift-trucks)
+An optimizing model that represents a fleet of electric forklifts in which battery packs are swapped out for charging, operated on a shift schedule.
 
 ## [Population models for storage types](Population-models-for-storage-types)
