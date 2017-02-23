@@ -5,12 +5,13 @@ Represents an energy-storage device with some ability to remotely control chargi
 ### Parameters
 Some parameters apply to the device (or a population of devices) and some to the intersection of devices and tariffs. This implies that population models must be subdivided by tariff, and the subdivisions will change when customers change tariffs.
 
-* Capacity (kwh)
-* State of charge (kwh, by tariff) - current status
-* Max charge rate (kw) - also maximum down-regulation capacity
-* Default charge rate (kw)
-* Max discharge rate (kw) - also maximum up-regulation capacity
-* Internal discharge rate (kw) - zero for an ideal battery, represents the rate of heat loss for a thermal storage device.
+* Capacity (kWh)
+* State of charge (kWh, by tariff) - current status
+* Max charge rate (kW) - also maximum down-regulation capacity
+* Default charge rate (kW)
+* Max discharge rate (kW) - also maximum up-regulation capacity
+* Charging efficiency (change in state-of-charge / charging energy input)
+* Internal discharge rate (kW) - zero for an ideal battery, represents the rate of heat loss for a thermal storage device.
 
 In addition, devices like water heaters have a heat usage rate that may vary over time. This also applies to refrigerated systems that lose energy when doors are opened and when stock is added that must be cooled.
 
