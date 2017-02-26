@@ -1,6 +1,6 @@
 [_up_](Customer-models)
 
-The following are the factored-customer model instantiations included in the standard distribution.  This file is derived from the documentation in the XML config file for the factored-customer model.  Please refer to the config file for the latest details:  [https://github.com/powertac/factored-customer/blob/master/src/main/resources/FactoredCustomers.xml](https://github.com/powertac/factored-customer/blob/master/src/main/resources/FactoredCustomers.xml).
+The following are the factored-customer model instantiations included in the standard distribution.  This file is derived from the documentation in the XML config file for the factored-customer model.  Please refer to the config files for the latest details:  [https://github.com/powertac/factored-customer/blob/master/src/main/resources/config/](https://github.com/powertac/factored-customer/blob/master/src/main/resources/config/).
 
 ### BrooksideHomes
 A prototypical multicontracting consumer population of 30000 households in a suburban area with consumption peaking in the morning and evening. The aggregate capacity is generated using a timeseries forecasting model learned from a fine-grained model based on the MEREGIO project household model developed by Gottwalt, et al.
