@@ -1,3 +1,5 @@
+[_up_](Customer-models)
+
 The following are the factored-customer model instantiations included in the standard distribution.  This file is derived from the documentation in the XML config file for the factored-customer model.  Please refer to the config file for the latest details:  [https://github.com/powertac/factored-customer/blob/master/src/main/resources/FactoredCustomers.xml](https://github.com/powertac/factored-customer/blob/master/src/main/resources/FactoredCustomers.xml).
 
 ### BrooksideHomes
