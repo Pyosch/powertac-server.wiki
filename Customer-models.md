@@ -3,6 +3,8 @@
 ## [Building a new customer model](Building-a-customer-model)
 Step-by-step instructions for building a new customer model and integrating it into the Power TAC server.
 
+## [Population models (factored customers)](Factored-Customers)
+
 ## Bottom-up model for offices (details from Antonios?)
 
 ## [Controllable loads/sources in customer models](Controllable-capacity)
