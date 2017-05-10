@@ -128,15 +128,16 @@ For the code, the [maven-release-plugin](http://maven.apache.org/plugins/maven-r
 Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases are always created from the master branch, and bugfix snapshots and releases are always created from a release branch. In order to satisfy dependencies at each stage of the release process, the server must be released in three stages:
 
 1. powertac-core comes first, unless a server release is being made without a corresponding release of one or more of the powertac-core modules. The standard maven release:prepare - release:perform process works well.
-1. Stage and release powertac-core before proceeding.
-1. Next we need to prepare powertac-server for release. All modules must be updated to use the release version of powertac-core modules. Once the powertac-core modules are synced on maven central, all the dependencies in the individual modules should be satisfied as long as they depend on the release version of powertac-core modules, and as long as they use the `powertac.version` property correctly.
-1. The powertac-server super-module should be released in one step using release:prepare and release:perform.
+1. Close and release powertac-core using the [Sonatype Nexus server](https://oss.sonatype.org/index.html) before proceeding.
+1. Next we need to prepare powertac-server for release. It should be enough to edit powertac-server/pom.xml and fix the dependency on powertac-parent to the release version. Don't update other dependencies at this point.
+1. Commit the updated powertac-server module.
+1. The powertac-server super-module is released in two steps using release:prepare and release:perform.
+1. Whenever powertac-core is updated and released, broker-core must also be updated, committed, and re-released. The process is the same as for the powertac-server module.
+1. Close and release all the modules on the Sonatype Nexus server.
 1. The server-distribution module is not released using maven; rather, it's a download package. So all that's necessary it to edit the dependencies by hand, tag, commit, and push.
-1. Whenever a powertac-core module is updated and released, generally broker-core must also be re-released. The process is the same as for the server modules.
-1. Close and release all the modules using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
-1. Finally, update the version numbers in server-master/server-distribution/pom.xml. 
 1. Push all changes up to github, including the tags (use git push --tag).
-1. If broker-core was released, then sample-broker must be updated to use it, committed, tagged, and pushed.
+1. Finally, update the version numbers in powertac-server/pom.xml and sample-broker/pom.xml to depend on the new snapshot version of powertac-core and common.
+1. Deploy the new snapshot versions of powertac-core and powertac-server.
 1. For major and minor releases only (not bugfix releases), you need to create the maintenance branches for each released component. You do this as follows: check out the tag that was created by maven during the release:prepare step, then create the branch locally as `git checkout -b release-a.b tagname`, then `git push origin release-a.b`.
 
 Once all the components are available on [Maven Central](http://search.maven.org), you can create and post the actual release package. You do that by tagging the server-distribution release version, then create the release in github.
