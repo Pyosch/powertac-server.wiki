@@ -132,12 +132,11 @@ Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases
 1. Next we need to prepare powertac-server for release. It should be enough to edit powertac-server/pom.xml and fix the dependencies on powertac-parent to the release version (there should be two of these; one is the powertac.version property). Don't update other dependencies at this point.
 1. Commit the updated powertac-server module.
 1. The powertac-server super-module is released in two steps using release:prepare and release:perform.
-1. Whenever powertac-core is updated and released, broker-core must also be updated, committed, and re-released. The process is the same as for the powertac-server module.
-1. Close and release all the modules on the Sonatype Nexus server.
+1. Close and release powertac-server on the Sonatype Nexus server.
 1. The server-distribution module is not released using maven; rather, it's a download package. So all that's necessary it to edit the dependencies by hand, tag, commit, and push.
-1. Push all changes up to github, including the tags (use git push --tag).
-1. Finally, update the version numbers in powertac-server/pom.xml and sample-broker/pom.xml to depend on the new snapshot version of powertac-core and common.
-1. Deploy the new snapshot versions of powertac-core and powertac-server.
+1. The sample-broker module is distributed in source form, so if it is being released, it also needs to be hand-edited to update dependencies, committed, tagged, and pushed.
+1. Push all changes up to github, including the tags (use git push --tags).
+1. Deploy the new snapshot versions of powertac-core and powertac-server, and update server-distribution and sample-broker to the snapshot version.
 1. For major and minor releases only (not bugfix releases), you need to create the maintenance branches for each released component. You do this as follows: check out the tag that was created by maven during the release:prepare step, then create the branch locally as `git checkout -b release-a.b tagname`, then `git push origin release-a.b`.
 
 Once all the components are available on [Maven Central](http://search.maven.org), you can create and post the actual release package. You do that by tagging the server-distribution release version, then create the release in github.
