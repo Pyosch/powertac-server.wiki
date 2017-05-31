@@ -129,7 +129,7 @@ Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases
 
 1. powertac-core comes first, unless a server release is being made without a corresponding release of one or more of the powertac-core modules. The standard maven release:prepare - release:perform process works well.
 1. Close and release powertac-core using the [Sonatype Nexus server](https://oss.sonatype.org/index.html) before proceeding.
-1. Next we need to prepare powertac-server for release. It should be enough to edit powertac-server/pom.xml and fix the dependency on powertac-parent to the release version. Don't update other dependencies at this point.
+1. Next we need to prepare powertac-server for release. It should be enough to edit powertac-server/pom.xml and fix the dependencies on powertac-parent to the release version (there should be two of these; one is the powertac.version property). Don't update other dependencies at this point.
 1. Commit the updated powertac-server module.
 1. The powertac-server super-module is released in two steps using release:prepare and release:perform.
 1. Whenever powertac-core is updated and released, broker-core must also be updated, committed, and re-released. The process is the same as for the powertac-server module.
