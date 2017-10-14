@@ -26,6 +26,9 @@ Frosty Storage is a cold-storage warehouse, one of the models in the factored-cu
 
 According to an [engineering summary of large cold-storage warehouses](https://seagrant.uaf.edu/map/workshops/cold-storage/Cole.pdf), the energy cost breakdown is approximately 15-20% for battery charging (lift trucks), 70-75% cooling, and 10% other (lighting, controls, etc.).
 
+### Example: Household with interruptible load
+Load curtailment can be used for up-regulation. If a load (a water heater, for example) would normally be using 2 kWh in the current hour, then a 50% curtailment would reduce the load to 1 kWh and defer the additional 1 kWh to the next timeslot (or it might spread it out over the next _n_ timeslots). One way to think about this is to day that the energy used in a given timeslot _t_ is the sum of the "normal" load _d_t_ for that timeslot plus any load shifted into the current timeslot by earlier curtailment. If we only curtail the normal load, then we don't risk indefinite deferral of needed energy consumption.
+
 ### Operation
 Up-regulation can be accomplished by reducing the charge rate, or by discharging if the max discharge rate is greater than zero. Charge rate can be below the internal discharge rate as long as charge level > 0.
 
