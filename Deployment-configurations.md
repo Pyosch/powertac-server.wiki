@@ -23,7 +23,7 @@ A single web app called the [Tournament Manager](Tournament Scheduler) can contr
 Brokers register with the web app, and join a game by requesting credentials and a URL for an active simulation. With this information, it then logs into the simulation server and runs its game interactions.
 
 ## Experiment support
-Empirical research using the Power TAC system often involves running at least hundreds of games with multiple brokers and control of random-number seeds. A typical study will choose one factor to vary across sets of games; once the games have finished, logfiles are analyzed to determine the impact of the tested variation. In the Power TAC environment, there are four kinds of factors that might be varied in an empirical study:
+Empirical research using the Power TAC system often involves running at least hundreds of games with multiple brokers and control of random-number seeds. A typical study will choose one factor to vary across sets of games; once the sets have finished, logfiles are analyzed to determine the impact of the tested variation. In the Power TAC environment, there are four kinds of factors that might be varied in an empirical study:
 
 1. The number of competing brokers, to study the impact of competition on brokers and customers.
 1. Broker population, to study the impact of including or excluding a single broker.
@@ -36,9 +36,9 @@ In each type of study, the researcher must be able to specify
 * the brokers to be used, which might vary for a type-2 study;
 * the broker for which configuration is to be varied, and the variations, for a type-3 study;
 * the server configuration, which might vary for a type-4 study;
-* the number of games to run, or the number of sets to run if the game sizes are varied or if the game size is less than the number of brokers;
+* the number of games to run in each set, or the number of combination-sets to run if the game sizes are varied or if the game size is less than the number of brokers;
 * the set of random-number seeds to be used for each game.
 
-The setup is similar to the tournament setup, except that all the brokers are run locally, under control of the jenkins installation, and visualizers are not necessarily started for each game. Game logs need not be archived for public access, but must be readily accessible by the researcher in a way that reflects the structure of the study -- in other words, if three different configurations of a single broker are being compared (a type-3 study), it should be clear which logs correspond to each of the configurations.
+The setup is similar to the tournament setup, except that all the brokers are run locally, under control of the jenkins installation, and visualizers are not necessarily started for each game, or may not be needed at all. Game logs need not be archived for public access, but must be readily accessible by the researcher in a way that reflects the structure of the study -- in other words, if three different configurations of a single broker are being compared (a type-3 study), it should be clear which logs correspond to each of the configurations.
 
 [[figures/system-experiment.png|alt=experiment configuration|align=center]]

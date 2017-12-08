@@ -69,7 +69,7 @@ If you see an issue for which you have ideas or information to contribute, pleas
 ### Assigning issues
 If you see an issue that you would like to work on, feel free to assign it to yourself, by attaching the label with your name. If there is no label with your name, then create one if you have the necessary authority, or ask to have it added.
 
-Project leadership will assign many of the issues, and will communicate those assignments to assignees.
+Important issues that are not claimed by project members will need to be assigned by project leadership.
 
 ### Working an issue
 Generally, this involves a series of steps, many of which should result in comments added to the issue so we can see your status.
@@ -94,33 +94,29 @@ For all but the most trivial issues, the fix should be confirmed by a second per
 Thoughtful design and careful implementation is the first line of defense against defects. Next is attention to compiler errors and warnings. Careful unit and integration testing is also a strong defense against nasty surprises at the system level.
 
 ## Committing Code
-* Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]. Note that the server setup uses submodules; if you want to know how **submodules** work, see (Submodules on [[Pro Git|http://progit.org/book/ch6-6.html]], [[Git Book|http://book.git-scm.com/5_submodules.html]] or some recent blog posts like [[http://longair.net/blog/2010/06/02/git-submodules-explained/]] or [[http://pacific.mpi-cbg.de/wiki/index.php/Git_submodule_tutorial]])
-* All substantial work should be done on a branch or fork (forks are generally easier), and preferably merged by someone else, for two reasons: (1) it allows you to commit partially-completed work and share development with a colleague before the work is complete, and (2) it forces someone else to look at your code and run your tests before it becomes generally available.
+* Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]. Note that the server setup uses submodules; if you want to know how **submodules** work, see (Submodules on [[Pro Git|http://progit.org/book/ch6-6.html]], [[Git Book|http://book.git-scm.com/5_submodules.html]] or some useful blog posts like [[http://longair.net/blog/2010/06/02/git-submodules-explained/]] or [[http://pacific.mpi-cbg.de/wiki/index.php/Git_submodule_tutorial]])
+* All substantial work, especially work that involves multiple modules, should be done on a branch or fork (forks are generally easier), and preferably merged by someone else, for two reasons: (1) it allows you to commit partially-completed work and share development with a colleague before the work is complete, and (2) it forces someone else to look at your code and run your tests before it becomes generally available.
 * When new work or bugfixes are ready for general consumption, issue a pull request on the fork, and one of the "owner group" will do the inspection, merge, and testing, and commit your changes to the master branch (the development trunk).
 * In order to commit code, you should be a collaborator on the repository you are working on. You can always commit code to your own fork. In order to become a collaborator on one of the shared archives, ask for collaboration rights.
 * If you intend to push changes to a shared master branch rather than your own fork, be sure you know what you are doing and completely understand the consequences.
 
 ## Local installation and SNAPSHOT deployment
-After updating server code or other shared artifacts, such as the broker core, it is important to run full-system tests in a local development environment. As long as code depends on the current SNAPSHOT version, the Maven `install` goal will install artifacts in your local Maven repository `~/.m2/repository` where they will override downloads from the Sonatype SNAPSHOT repository. If the common module has been changed, then in general it is necessary to do this in three steps: common, powertac-server, broker-core. In order to support javadoc generation, the common module must be installed as
-```
-  mvn clean source:jar install
-```
-Once common is installed, powertac-server and broker-core are installed as
+After updating server code or other shared artifacts, such as the broker core, it is important to run full-system tests in a local development environment. As long as code depends on the current SNAPSHOT version, the Maven `install` goal will install artifacts in your local Maven repository `~/.m2/repository` where they will override downloads from the Sonatype SNAPSHOT repository. If the common module has been changed, then in general it is necessary to do this in three steps: powertac-core, powertac-server, broker-core. Installation is done with maven:
 ```
   mvn clean install
 ```
-SNAPSHOT deployments are done by substituting `deploy` for `install` in these commands. Note that whenever the common module is re-installed or re-deployed, you must also install or deploy both powertac-server and broker-core, because otherwise the updates to common will not show up in the running code. For the same reason, if you update a server module and want to re-install it without doing a full re-install of powertac-server, you must also re-install all modules down the dependency tree. Fortunately the dependency tree is shallow. On the other hand, it is a very bad idea to do partial deployments because of possible negative impacts on colleagues.
+SNAPSHOT deployments are done by substituting `deploy` for `install` in these commands. Note that whenever any of the modules in powertac-core is re-installed or re-deployed, you must also install or deploy both powertac-server and broker-core, because otherwise the updates to common or other powertac-core modules will not show up in the running code. For the same reason, if you update a server module and want to re-install it without doing a full re-install of powertac-server, you must also re-install all modules down the dependency tree. Fortunately the dependency tree is shallow. It is a *very bad* idea to do partial deployments because of possible negative impacts on colleagues.
 
 ## Releasing code and other artifacts
 A release is a stable foundation on which our stakeholders can base their work. A particular release may contain all or many of these elements:
 
 * A release identifier, typically of the form a.b.c, where a is incremented for major releases, b for minor releases, and c for bugfix releases. The first release of the Java/Spring version is 0.1.0. The version for the 2012 competition should be 1.0.x.
 * A compatible set of versions of a number of code modules. At least the top-level modules must be labeled with the release identifier.
-* A written description of the release, ([here's an example](http://www.powertac.org/wiki/index.php/Getting_Started#Release_notes_for_Power_TAC_server_version_0.1.0.2C_December_2011)) with a list of features and known issues. The issues should all be in the github issue tracker, and the release notes should link to the individual issues. The feature list in most cases should concentrate on differences from the previous release.
+* A written description of the release, ([here's an example](http://www.powertac.org/wiki/index.php/Release_History#Power_TAC_simulation_server.2C_game_visualizer.2C_and_sample_broker.2C_version_1.4.2.2C_May_2017)) with a list of features and known issues. The issues should all be in the github issue tracker, and the release notes should link to the individual issues. The feature list in most cases should concentrate on differences from the previous release.
 * A tag, with the name of the release, in the git repos of all modules included in the release.
 * For all major and minor releases, a new branch, with the name of the release in the git repos of all included modules. This is the branch on which maintenance of the release will take place, from where bugfix releases will originate.
 * A set of jars, including binary, source, and javadoc, as required for promotion to Maven Central.
-* A distribution package, generated from the directory server-master/server-distribution in the released version of powertac-server. This package must be named for the release, and packaged into a compressed tar and uploaded as a "download package" on the [powertac-server download page](https://github.com/powertac/powertac-server/downloads).
+* A release of the server-distribution module. This is created and distributed through the [server-distribution release page](https://github.com/powertac/server-distribution/releases).
 * An update of the game specification that matches the code.
 
 ### Creating a release package
@@ -131,23 +127,16 @@ For the code, the [maven-release-plugin](http://maven.apache.org/plugins/maven-r
 
 Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases are always created from the master branch, and bugfix snapshots and releases are always created from a release branch. In order to satisfy dependencies at each stage of the release process, the server must be released in three stages:
 
-1. common comes first, unless a server release is being made without a corresponding common release. The standard maven release:prepare - release:perform process works well.
-1. server-master and webapp-dependencies come next. server-master depends on common, and other server components depend on them. They cannot be staged using the release plugin as long as they live in the same github repo with powertac-server. This is because the release:perform process seems to get confused at the point where it tries to checkout the tagged version from git. It ends up trying to find all the server component poms in empty directories. To release server-master, first update the property `powertac.version` to the release version id, and change the dependency on common if it is not the same as the new release version. Then edit out `SNAPSHOT` from the version id, commit and tag it (using an [annotated tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) named vx.y.z), then [sign it and create a bundle](http://central.sonatype.org/pages/manual-staging-bundle-creation-and-deployment.html). The bundle will be a jar file with a name like `server-master-x.y.z.jar`. Then stage and release the bundle using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
-1. Next we need to prepare powertac-server for release. All modules must be updated to use the release version of server-master. Once common, server-master, and webapp-depedencies are synced on maven central, all the dependencies in the individual modules should be satisfied as long as they depend on the release version of server-master, and as long as they use the `powertac.version` property correctly.
-1. It might be nice to release powertac-server in one shot, but that assumes that we will always release all modules together, that they will all have the same version numbers. It also assumes that a multi-module maven project can be released over a multi-module git repo, which does not appear to be the case. Therefore, we will release the server by module. This must be done in dependency order for all modules that need to be released: [server-interface, accounting, auctioneer, balancing-market, default-broker, distribution-utility, customer-models, ev-customer, factored-customer, genco, household-customer, officecomplex-customer, server-main, visualizer]. Note that powertac-server is not in this list - it is a developer's artifact and does not need to be released. The release process per module involves multiple steps (this example shows the release of version 0.1.0, after which the development version should become 0.2.0-SNAPSHOT:
-   * Make sure your local workspace is up-to-date and clean, and that all changes are pushed to github.
-   * To ensure that there are no dependencies on uncommitted artifacts, it is best to clone all the server modules from github into a new workspace. The remainder of the process is then done in this new workspace.
-   * In pom.xml, update the dependency on server-master to the released version and commit.
-   * Unless you are mixing module versions, the `powertac.version` property should force depencency on released modules as you work through the modules.
-   * Run `mvn release:prepare -DdevelopmentVersion=0.2.0-SNAPSHOT -DreleaseVersion=0.1.0` - this will prompt you for your gpg passphrase partway through.
-   * Run `mvn release:perform` and again supply your passphrase when asked. At this point, the release should show up as "staged" on the Nexus server.
-   * Edit the powertac dependencies in the pom.xml to the development version (0.2.0-SNAPSHOT in this case) and commit.
+1. powertac-core comes first, unless a server release is being made without a corresponding release of one or more of the powertac-core modules. The standard maven release:prepare - release:perform process works well.
+1. Close and release powertac-core using the [Sonatype Nexus server](https://oss.sonatype.org/index.html) before proceeding.
+1. Next we need to prepare powertac-server for release. It should be enough to edit powertac-server/pom.xml and fix the dependencies on powertac-parent to the release version (there should be two of these; one is the powertac.version property). Don't update other dependencies at this point.
+1. Commit the updated powertac-server module.
+1. The powertac-server super-module is released in two steps using release:prepare and release:perform.
+1. Close and release powertac-server on the Sonatype Nexus server.
 1. The server-distribution module is not released using maven; rather, it's a download package. So all that's necessary it to edit the dependencies by hand, tag, commit, and push.
-1. Whenever common or server-master is updated, generally broker-core and logtool-core must also be released. The process is the same as for the server modules.
-1. Close and release all the modules using the [Sonatype Nexus server](https://oss.sonatype.org/index.html).
-1. Finally, update the version numbers in server-master/server-distribution/pom.xml. 
-1. Push all changes up to github, including the tags (use git push --tag).
-1. If broker-core was released, then sample-broker must be updated to use it, committed, tagged, and pushed.
+1. The sample-broker module is distributed in source form, so if it is being released, it also needs to be hand-edited to update dependencies, committed, tagged, and pushed.
+1. Push all changes up to github, including the tags (use git push --tags).
+1. Deploy the new snapshot versions of powertac-core and powertac-server, and update server-distribution and sample-broker to the snapshot version.
 1. For major and minor releases only (not bugfix releases), you need to create the maintenance branches for each released component. You do this as follows: check out the tag that was created by maven during the release:prepare step, then create the branch locally as `git checkout -b release-a.b tagname`, then `git push origin release-a.b`.
 
 Once all the components are available on [Maven Central](http://search.maven.org), you can create and post the actual release package. You do that by tagging the server-distribution release version, then create the release in github.

@@ -5,12 +5,15 @@ Represents an energy-storage device with some ability to remotely control chargi
 ### Parameters
 Some parameters apply to the device (or a population of devices) and some to the intersection of devices and tariffs. This implies that population models must be subdivided by tariff, and the subdivisions will change when customers change tariffs.
 
-* Capacity (kwh)
-* Charge level (kwh, by tariff) - current status
-* Max charge rate (kw) - also maximum down-regulation capacity
-* Default charge rate (kw)
-* Max discharge rate (kw) - also maximum up-regulation capacity
-* Internal discharge rate (kw) - zero for an ideal battery, represents the rate of heat loss for a thermal storage device.
+* Capacity (kWh)
+* State of charge (kWh, by tariff) - current status
+* Max charge rate (kW) - also maximum down-regulation capacity
+* Default charge rate (kW)
+* Max discharge rate (kW) - also maximum up-regulation capacity
+* Charging efficiency (change in state-of-charge / charging energy input)
+* Internal discharge rate (kW) - zero for an ideal battery, represents the rate of heat loss for a thermal storage device.
+
+In addition, devices like water heaters have a heat usage rate that may vary over time. This also applies to refrigerated systems that lose energy when doors are opened and when stock is added that must be cooled.
 
 ### Specific Parameters for Electric Vehicles
 * Charging Availability
@@ -22,6 +25,9 @@ Some parameters apply to the device (or a population of devices) and some to the
 Frosty Storage is a cold-storage warehouse, one of the models in the factored-customer module. By allowing its temperature to vary, it has some energy-storage capacity. Maximum consumption is the rate of consumption when the refrigeration unit is continuously running; default consumption is the steady-state consumption, also the rate of heat loss to the environment plus energy needed to cool stock turnover and the people and other equipment in the building. For a frozen-goods warehouse, there is a maximum temperature and a minimum temperature. If the difference between max and min temperature is 10C, then the energy storage capacity is about 12 kWh per tonne-equivalent of water in the warehouse. So a decent-sized warehouse might store 6000 kWh. 
 
 According to an [engineering summary of large cold-storage warehouses](https://seagrant.uaf.edu/map/workshops/cold-storage/Cole.pdf), the energy cost breakdown is approximately 15-20% for battery charging (lift trucks), 70-75% cooling, and 10% other (lighting, controls, etc.).
+
+### Example: Household with interruptible load
+Load curtailment can be used for up-regulation. If a load (a water heater, for example) would normally be using 2 kWh in the current hour, then a 50% curtailment would reduce the load to 1 kWh and defer the additional 1 kWh to the next timeslot (or it might spread it out over the next _n_ timeslots). One way to think about this is to day that the energy used in a given timeslot _t_ is the sum of the "normal" load _d_t_ for that timeslot plus any load shifted into the current timeslot by earlier curtailment. If we only curtail the normal load, then we don't risk indefinite deferral of needed energy consumption.
 
 ### Operation
 Up-regulation can be accomplished by reducing the charge rate, or by discharging if the max discharge rate is greater than zero. Charge rate can be below the internal discharge rate as long as charge level > 0.
