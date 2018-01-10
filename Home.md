@@ -34,6 +34,9 @@ Details on the structure of the Power TAC software system.
 ## [[Models]]
 Information about the various models that are part of the Power TAC simulation
 
+## [[Tournaments and Experiments]]
+What is a tournament, what is an experiment, what's needed to run them, and how do you set them up?
+
 ## [[Roles and Tasks]]
 Who is working on what?
 
