@@ -35,12 +35,12 @@ Here is an example of an xml file that specifies an experiment comparing two dif
 
         <instance-def>
           <!-- These vars are used in each instance. The number of entries here
-	       determines the number of sims to run for each instance. If
-	       you wanted to replicate the environment from an archived
-	       game, you could just specify the same state log for each
-	       entry. You need to specify at least seeds and weather. If
-	       boot records are not given here, then a new one will be
-	       generated for each sim. -->
+               determines the number of sims to run for each instance. If
+               you wanted to replicate the environment from an archived
+               game, you could just specify the same state log for each
+               entry. You need to specify at least seeds and weather. If
+               boot records are not given here, then a new one will be
+               generated for each sim. -->
           <var seeds="filenameS00" boot="filenameB00" weather="filenameW00"/>
           <var seeds="filenameS01" boot="filenameB01" weather="filenameW01"/>
           <var seeds="filenameS02" boot="filenameB02" weather="filenameW02"/>
