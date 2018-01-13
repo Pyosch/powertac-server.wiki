@@ -15,3 +15,49 @@ Each experiment instance in a given set consists of some number of simulations. 
 In general, it does not make sense to run an experiment until you know exactly how you will measure the effect you are studying. Usually that will involve writing data extractors and analyzers. Many examples are available in the [powertac-tools repo](https://github.com/powertac/powertac-tools).
 
 It often happens that the effect is found, but the necessary confidence level is not reached. In many cases, this can be resolved by running another experiment set with the same baseline and treatment, but different weather-boot-seed sets.
+
+## Example
+Here is an example of an xml file that specifies an experiment comparing two different brokers in a custom configuration:
+
+    <powertac-experiment>
+      <experiment-set name="xxx">
+        <server-version>1.5.0-SNAPSHOT</server-version>
+
+        <!-- Brokers used in each instance -->
+        <broker name="AgentUDE17" keepLogs="false"/>
+        <broker name="COLDPower17" keepLogs="false"/>
+
+        <!-- config common to all instances -->
+        <config-var name="accounting.accountingService.bankInterest"
+                    value=".06"/>
+        <config-var name="distributionutility.distributionUtilityService.feePerPoint"
+                    value="-24.0"/>
+
+        <instance-def>
+          <!-- These vars are used in each instance. The number of entries here
+	       determines the number of sims to run for each instance. If
+	       you wanted to replicate the environment from an archived
+	       game, you could just specify the same state log for each
+	       entry. You need to specify at least seeds and weather. If
+	       boot records are not given here, then a new one will be
+	       generated for each sim. -->
+          <var seeds="filenameS00" boot="filenameB00" weather="filenameW00"/>
+          <var seeds="filenameS01" boot="filenameB01" weather="filenameW01"/>
+          <var seeds="filenameS02" boot="filenameB02" weather="filenameW02"/>
+          <var seeds="filenameS03" boot="filenameB03" weather="filenameW03"/>
+          <var seeds="filenameS04" boot="filenameB04" weather="filenameW04"/>
+          <!-- typically 10 or more of these -->
+        </instance-def>
+
+        <!-- Finally, here are the instances -->
+        <experiment-instances>
+          <!-- Here we define the instances. Each config will be run n
+               times, where n is the number of per-instance
+               vars. Each instance is defined by a single broker
+               or config var value. -->
+          <broker name="ewiTest022" keepLogs="true"/>
+          <broker name="ewiTest023" keepLogs="true"/>
+        </experiment-instances>
+
+      </experiment-set>
+    </powertac-experiment>
