@@ -34,6 +34,8 @@ In Eclipse, simply load powerac-server/powertac-style.xml.
 ### Version Control
 After cloning the git repository, it's a good idea to start a new local branch before you start working. When you're done with your work you may pull the latest changes from the server into your master branch, then merge your working branch with the master branch and finally commit and push the master branch.
 
+For larger changes or inexperienced/new developers or if you just want another set of eyes to look at your work, it's a very good idea to submit changes through pull requests instead of committing directly to the master branch.
+
 ### Coding Guidelines
 
 * Please follow our [[Coding Guidelines]].
