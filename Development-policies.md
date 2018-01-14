@@ -44,9 +44,9 @@ For larger changes or inexperienced/new developers or if you just want another s
 * For all other code, include a header comment that explains what the code is, what role it plays, and how to use it. 
 
 ### Unit Testing
-For server and broker modules, we use JUnit 4.x as a unit-testing framework. For modules using the Maven directory layout, each class under src/test/java will be assumed to be a unit test if it has at least one method annotated with `@Test`. Maven will run them in nor particular order given the `test` goal (as in `mvn clean test`).
+For server and broker modules, we use JUnit 4.x as a unit-testing framework. For modules using the Maven directory layout, each class under src/test/java will be assumed to be a unit test if it has at least one method annotated with `@Test`. Maven will run them in nor particular order given the `test` goal (as in `mvn clean test`) or any goal that includes `test` as a prerequisite.
 
-Unit tests are normally packaged in the same packages as their targets, to allow access to package-visible resources in units under test. Thus it often makes sense to provide test-accessible attributes methods in your production code under package visibility. Most modern IDEs will generate test stubs for you, given a class with a set of methods. However, good unit testing is generally focused on features rather than just on method coverage, so a better approach is to write test methods for each significant feature, and test methods for simple variable setters and getters are mostly a waste of time.
+Unit tests are normally packaged in the same Java packages as their targets, to allow access to package-visible resources in units under test. Thus it often makes sense to provide test-accessible methods (and sometimes fields) in your production code under package visibility. Most modern IDEs will generate test stubs for you, given a class with a set of methods. However, good unit testing is generally focused on features rather than just on method coverage, so a better approach is to write test methods for each significant feature, and test methods for simple setters and getters are less important.
 
 ### Package (namespace) usage
 The top-level package name for all Power TAC code will be `org.powertac`. Because of the large number of institutions involved in development, it makes no sense to use the names of individual institutions to name packages, and the project owns the powertac.org url.
@@ -55,10 +55,10 @@ The top-level package name for all Power TAC code will be `org.powertac`. Becaus
 We are using [Apache Maven](http://maven.apache.org/) for dependency management and build automation. One place to start learning it is [Maven by Example](http://www.sonatype.com/books/mvnex-book/reference/public-book.html). Specific tips and procedures for its use are at [[Using Maven]].
 
 ## Third-Party packages
-Third-party components may be used after careful testing and after consideration of architectural impact, as long as they are automatically resolvable with the maven dependency resolution process. If a component is going to be used by multiple Power TAC components, be sure you test with all of them, and that dependency versions are kept in sync.
+Third-party components may be used after careful testing and after consideration of architectural impact, as long as they are automatically resolvable with the maven dependency resolution process. If a component is going to be used by multiple Power TAC components, be sure you test with all of them, and please keep dependency versions in sync (in other words, we don't want two different versions of the same dependency to get sucked into a build).
 
 ## Issue Tracking
-We use [GitHub's issue tracking system](https://github.com/powertac/powertac-server/issues).
+We use [GitHub's issue tracking system](https://github.com/powertac/powertac-server/issues) on the powertac-server repo.
 
 ### Raising an issue
 If you see something that does not work, something that needs to be done, or something that seems incorrect or confusing, and there is not already an issue that describes the problem, please create a new issue. Describe the problem as clearly as you can, and include relevant error messages and details on how you can re-create the problem. If you suspect the problem is due to your own configuration or lack of preparation (it's a complex system, so that applies to all of us on occasion), then you may of course ask for clarification on the [developers Nabble list](http://power-tac-developers.975333.n3.nabble.com/) first.
@@ -69,9 +69,7 @@ When you raise an issue, do your best to classify it by attaching the appropriat
 If you see an issue for which you have ideas or information to contribute, please feel free to add comments to the issue. Just make sure that you poke the "comment" button and not the "comment and close" button when you are finished. Note that you can link wiki pages from issue comments as ../wiki/PageName.
 
 ### Assigning issues
-If you see an issue that you would like to work on, feel free to assign it to yourself, by attaching the label with your name. If there is no label with your name, then create one if you have the necessary authority, or ask to have it added.
-
-Important issues that are not claimed by project members will need to be assigned by project leadership.
+If you see an issue that you would like to work on, feel free to assign it to yourself. Important issues that are not claimed by project members will be assigned by project leadership.
 
 ### Working an issue
 Generally, this involves a series of steps, many of which should result in comments added to the issue so we can see your status.
@@ -96,18 +94,18 @@ For all but the most trivial issues, the fix should be confirmed by a second per
 Thoughtful design and careful implementation is the first line of defense against defects. Next is attention to compiler errors and warnings. Careful unit and integration testing is also a strong defense against nasty surprises at the system level.
 
 ## Committing Code
-* Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]]. Note that the server setup uses submodules; if you want to know how **submodules** work, see (Submodules on [[Pro Git|http://progit.org/book/ch6-6.html]], [[Git Book|http://book.git-scm.com/5_submodules.html]] or some useful blog posts like [[http://longair.net/blog/2010/06/02/git-submodules-explained/]] or [[http://pacific.mpi-cbg.de/wiki/index.php/Git_submodule_tutorial]])
+* Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]].
 * All substantial work, especially work that involves multiple modules, should be done on a branch or fork (forks are generally easier), and preferably merged by someone else, for two reasons: (1) it allows you to commit partially-completed work and share development with a colleague before the work is complete, and (2) it forces someone else to look at your code and run your tests before it becomes generally available.
 * When new work or bugfixes are ready for general consumption, issue a pull request on the fork, and one of the "owner group" will do the inspection, merge, and testing, and commit your changes to the master branch (the development trunk).
 * In order to commit code, you should be a collaborator on the repository you are working on. You can always commit code to your own fork. In order to become a collaborator on one of the shared archives, ask for collaboration rights.
 * If you intend to push changes to a shared master branch rather than your own fork, be sure you know what you are doing and completely understand the consequences.
 
 ## Local installation and SNAPSHOT deployment
-After updating server code or other shared artifacts, such as the broker core, it is important to run full-system tests in a local development environment. As long as code depends on the current SNAPSHOT version, the Maven `install` goal will install artifacts in your local Maven repository `~/.m2/repository` where they will override downloads from the Sonatype SNAPSHOT repository. If the common module has been changed, then in general it is necessary to do this in three steps: powertac-core, powertac-server, broker-core. Installation is done with maven:
+After updating server code or other shared artifacts, such as the broker core, it is important to run full-system tests in a local development environment. As long as code depends on the current SNAPSHOT version, the Maven `install` goal will install artifacts in your local Maven repository `~/.m2/repository` where they will override downloads from the Sonatype SNAPSHOT repository. If anything in powertac-core has been changed, then in general it is necessary to do this in three steps: powertac-core, powertac-server, broker-core. Installation is done with maven:
 ```
   mvn clean install
 ```
-SNAPSHOT deployments are done by substituting `deploy` for `install` in these commands. Note that whenever any of the modules in powertac-core is re-installed or re-deployed, you must also install or deploy both powertac-server and broker-core, because otherwise the updates to common or other powertac-core modules will not show up in the running code. For the same reason, if you update a server module and want to re-install it without doing a full re-install of powertac-server, you must also re-install all modules down the dependency tree. Fortunately the dependency tree is shallow. It is a *very bad* idea to do partial deployments because of possible negative impacts on colleagues.
+SNAPSHOT deployments are done by substituting `deploy` for `install` in these commands, except that you need credentials for committing to the Sonatype Nexus system. Note that whenever any of the modules in powertac-core is re-installed or re-deployed, you must also install or deploy both powertac-server and broker-core, because otherwise the updates to common or other powertac-core modules will not show up in the running code. It is a *very bad* idea to do partial deployments because of possible negative impacts on colleagues.
 
 ## Releasing code and other artifacts
 A release is a stable foundation on which our stakeholders can base their work. A particular release may contain all or many of these elements:
