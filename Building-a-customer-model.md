@@ -2,7 +2,12 @@
 
 A customer model for the Power TAC simulator must provide several capabilities:
 * Initialize, with properties set by a configuration file.
+  * create and configure tariff evaluator
+* Advertise capabilities in the CustomerInfo.
 * Simulate the model elements in each timestep.
+  * use energy
+  * calculate and communicate regulation capacity for current timeslot
+  * deal with regulation actions in earlier timeslots
 * Record state transitions in the state log file.
 * Record significant events in the trace log file.
 * Evaluate and subscribe to tariffs.
