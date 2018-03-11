@@ -12,7 +12,7 @@ Brokers can revoke tariffs they previously published any time during the competi
 - Involved: [[Br-As|Role-concept]]
 - A `RevokeTariffCommand` enters the server as JMS message with XML payload  from a broker. It is then unmarshalled into a `RevokeTariffCommand` object (see below) and the broker credentials are validated (authentication). The `RevokeTariffCommand` is then forwarded to the AccountingService, which removes the respective tariff from the `PublishedTariffList`. When this list is sent out to the public upon the next timeslot change, the revoked tariff is no longer included.  
 
-'[[/figures/xyz.png]]
+[[/figures/xyz.png]]
 
 ## Class Diagramm
 [[/classDiagrams/RevokeTariffCommand.png]]
