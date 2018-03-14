@@ -32,6 +32,8 @@ Here is an example of an xml file that specifies an experiment comparing two dif
                     value=".06"/>
         <config-var name="distributionutility.distributionUtilityService.feePerPoint"
                     value="-24.0"/>
+        <config-var name="server-main.competitionControlService.gameLength"
+                    value="1700"/>
 
         <instance-def>
           <!-- These vars are used in each instance. The number of entries here
