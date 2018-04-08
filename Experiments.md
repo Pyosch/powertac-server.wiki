@@ -6,7 +6,7 @@ An experiment typically involves a hypothesis, a baseline, a treatment, and an a
 
 A visualization of an experiment is shown below. Each circle in the grid is a simulation session. Sessions along the x-dimension have different initial conditions (random seeds, weather); sessions along the y-dimension have different treatments related to the hypothesis.
 
-![experiment grid](figures.experiment.png)
+![experiment grid](https://github.com/powertac/powertac-server/wiki/figures/experiment.png){: width="500px"}
 
 The baseline is just a well-defined setup of server and broker configuration. A treatment is some variation on the baseline. It could be removing or adding one or more brokers, swapping out one or more brokers, changing some aspect of server configuration. Note that changing configuration in a broker is equivalent to swapping out a broker. For larger changes, it's often helpful to define a "trajectory" between the baseline and the treatment to see how the system behaves along that path. So if the treatment is 10,000 electric vehicles, then the trajectory might run from 100 to 10,000 in several steps. We call the baseline and the set of steps in the treatment an _experiment set_.  The baseline and each step in the trajectory is an _experiment instance_.
 
