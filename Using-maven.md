@@ -1,5 +1,9 @@
 [_up_](Development-policies)
 
+By the end of 2017, this page is mostly obsolete. We use multi-module maven builds, but the github modules have been consolidated into powertac-core and powertac-server, plus source modules sample-broker and powertac-tools. In STS, you still have to open the individual modules inside powertac-core and powertac-server.
+
+***
+
 Maven is designed to work with a specific project/directory setup, which is fairly different from the scheme we pulled over from the grails prototype. The first step is to convert all our projects to the maven format, and get STS to see them as maven projects.
 
 ## Project structure
