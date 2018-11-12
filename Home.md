@@ -11,7 +11,7 @@ This space is for discussing and communicating design and implementation details
 * **Discussions**: Please subscribe to the developers mailing list at [[http://power-tac-developers.975333.n3.nabble.com/]].
 * **Papers**: Can be found at [[http://www.powertac.org]].
 * **Data**: Ryan and Erik have written up info on accessing public [[weather data|Weather-Data-Instructions]] and [[wholesale price data|Energy-Price-Data-Instructions]].
-* **Javadoc**: We generate documentation on the Minnesota Jenkins CI server. Both the sample broker use the server use the core module. Note that the common package has a bit more content in the server version, because the server-interface module adds some server-specific content to the that package.
+* **Javadoc**: We generate documentation using the Travis CI service on github. Both the sample broker and the server link to the [powertac-core module](https://github.com/powertac/powertac-core).
 
     * Sample Broker (pending...)
     * [Server](https://powertac.github.io/master/apidocs/)
