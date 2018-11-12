@@ -13,11 +13,10 @@ This space is for discussing and communicating design and implementation details
 * **Data**: Ryan and Erik have written up info on accessing public [[weather data|Weather-Data-Instructions]] and [[wholesale price data|Energy-Price-Data-Instructions]].
 * **Javadoc**: We generate documentation on the Minnesota Jenkins CI server. Both the sample broker use the server use the core module. Note that the common package has a bit more content in the server version, because the server-interface module adds some server-specific content to the that package.
 
-    * [Core](https://tac-ci.cs.umn.edu/job/powertac-core/ws/target/site/apidocs/index.html)
-    * [Sample Broker](https://tac-ci.cs.umn.edu/job/sample-broker/ws/target/site/apidocs/index.html)
-    * [Server](https://tac-ci.cs.umn.edu/job/powertac-server/ws/target/site/apidocs/index.html)
+    * [Sample Broker](pending...)
+    * [Server](https://powertac.github.io/javadox/apidocs/)
 
-* **Continuous integration** We use the [Jenkins CI platform at Minnesota](https://tac-ci.cs.umn.edu/) to run a continuous integration process. Each time the master branch of a module is updated, it will be pulled into jenkins and rebuilt, and all tests run. This system also generates up-to-date javadocs.
+* **Continuous integration** We use the Travis CI system on github to run a continuous integration process. Each time the master branch of a module is updated, it will be pulled into Travis and rebuilt, and all tests run. This system also generates up-to-date javadocs.
 
 ## [[Getting Started]]
 Find out how to set up a development environment and hook up to the various tools that we use to share and coordinate our work.
