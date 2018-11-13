@@ -13,7 +13,7 @@ This space is for discussing and communicating design and implementation details
 * **Data**: Ryan and Erik have written up info on accessing public [[weather data|Weather-Data-Instructions]] and [[wholesale price data|Energy-Price-Data-Instructions]].
 * **Javadoc**: We generate documentation using the Travis CI service on github. Both the sample broker and the server link to the [powertac-core module](https://github.com/powertac/powertac-core).
 
-    * Sample Broker (pending...)
+    * [Broker](https://powertac.github.io/broker/master/apidocs/)
     * [Server](https://powertac.github.io/server/master/apidocs/)
 
 * **Continuous integration** We use the Travis CI system on github to run a continuous integration process. Each time the master branch of a module is updated, it will be pulled into Travis and rebuilt, and all tests run. This system also generates up-to-date javadocs.
