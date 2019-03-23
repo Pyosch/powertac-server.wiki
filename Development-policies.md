@@ -79,10 +79,11 @@ Generally, this involves a series of steps, many of which should result in comme
   * It's a duplicate of some other issue. Add a comment with the other issue number, and close it.
   * There is some other issue that must be understood and resolved before progress can be made. If this issue is already posted, then add a comment about the dependency, otherwise raise the new issue and note the dependency in the original issue. It may make sense at this point to remove the assignment.
   * It's one that you understand and can start work on. If appropriate, add a comment that describes your plan for resolving the issue, and gives an estimate of when you expect to complete the work.
-* Develop the fix. This may involve software and unit-test changes as well as documentation changes. In almost all cases, your work should be done on your own fork, which you will need to [update](http://support.github.com/discussions/repos/56-howto-update-a-fork-from-its-parent) before starting work. The only exception is when the fix is very simple, you are confident that it can be fixed in a single short step, you test carefully before committing, and you have commit access to the associated repository.
+* Before modifying or adding code, create an environment for the work that will not impact others until you have completed and tested the fix. If you have commit access to the github repo, that means creating a local branch for the work with `git checkout -b branch-name`. Otherwise you will need to work on your own fork of the repository. You may need to [update](http://support.github.com/discussions/repos/56-howto-update-a-fork-from-its-parent) your fork before starting work.
+* Develop the fix. This may involve software and unit-test changes as well as documentation changes. Make sure you have included one or more test cases that failed before the fix and succeed after the fix. That way the same problem won't arise again.
 * Once your fix is complete, add a comment to the issue describing what you did and the outcome of your testing. Also make sure any relevant documentation has been updated to reflect the changes you have made.
 * Issue a pull request to get your changes incorporated into the trunk.
-* The module gatekeeper will inspect your work and run tests, before merging your work into the trunk, and will then close the issue.
+* The module maintainer will inspect your work and run tests before merging your work into the trunk, and will then close the issue.
 
 ### Dealing with unexpected problems
 If you have made a completion estimate and are unable to meet it, please add a comment that either gives a new completion estimate, or explains why you are unable to make progress. Please do this _before_ the expected completion date if possible. If necessary, we can defer (lower the priority) or reassign the issue in these cases.
@@ -101,7 +102,7 @@ Thoughtful design and careful implementation is the first line of defense agains
 * If you intend to push changes to a shared master branch rather than your own fork, be sure you know what you are doing and completely understand the consequences.
 
 ## Local installation and SNAPSHOT deployment
-After updating server code or other shared artifacts, such as the broker core, it is important to run full-system tests in a local development environment. As long as code depends on the current SNAPSHOT version, the Maven `install` goal will install artifacts in your local Maven repository `~/.m2/repository` where they will override downloads from the Sonatype SNAPSHOT repository. If anything in powertac-core has been changed, then in general it is necessary to do this in three steps: powertac-core, powertac-server, broker-core. Installation is done with maven:
+After updating server code or other shared artifacts, such as the broker core, it is important to run full-system tests in a local development environment. As long as code depends on the current SNAPSHOT version, the Maven `install` goal will install artifacts in your local Maven repository `~/.m2/repository` where they will override downloads from the Sonatype SNAPSHOT repository. If anything in powertac-core has been changed, then in general it is necessary to do this in two steps: powertac-core, powertac-server. Installation is done with maven:
 ```
   mvn clean install
 ```
@@ -110,39 +111,40 @@ SNAPSHOT deployments are done by substituting `deploy` for `install` in these co
 ## Releasing code and other artifacts
 A release is a stable foundation on which our stakeholders can base their work. A particular release may contain all or many of these elements:
 
-* A release identifier, typically of the form a.b.c, where a is incremented for major releases, b for minor releases, and c for bugfix releases. The first release of the Java/Spring version is 0.1.0. The version for the 2012 competition should be 1.0.x.
-* A compatible set of versions of a number of code modules. At least the top-level modules must be labeled with the release identifier.
+* A release identifier, typically of the form a.b.c, where a is incremented for major releases, b for minor releases, and c for bugfix releases. The first release of the Java/Spring version is 0.1.0. The version for the 2019 competition is 1.6.x.
+* A compatible set of versions of all repos needed to run the server and sample broker (powertac-core, powertac-server, server-distribution, sample-broker). The top-level modules must be labeled with the release identifier.
 * A written description of the release, ([here's an example](http://www.powertac.org/wiki/index.php/Release_History#Power_TAC_simulation_server.2C_game_visualizer.2C_and_sample_broker.2C_version_1.4.2.2C_May_2017)) with a list of features and known issues. The issues should all be in the github issue tracker, and the release notes should link to the individual issues. The feature list in most cases should concentrate on differences from the previous release.
 * A tag, with the name of the release, in the git repos of all modules included in the release.
-* For all major and minor releases, a new branch, with the name of the release in the git repos of all included modules. This is the branch on which maintenance of the release will take place, from where bugfix releases will originate.
+* For all major releases, a new branch called release-x.y in the git repos of all included modules. This is the branch on which maintenance of the release will take place, from where bugfix releases will originate.
 * A set of jars, including binary, source, and javadoc, as required for promotion to Maven Central.
-* A release of the server-distribution module. This is created and distributed through the [server-distribution release page](https://github.com/powertac/server-distribution/releases).
-* An update of the game specification that matches the code.
+* A release of the server-distribution module. This is created and distributed through the [server-distribution release page](https://github.com/powertac/server-distribution/releases). Sample-broker is also distributed in source form, and therefore is treated as server-distribution.
+* An update of the game specification, if necessary, that matches the code.
 
 ### Creating a release package
 A release package contains packaged versions of the server with its components, the broker framework, and the common package, along with descriptive documentation in the form of release notes that describe the capabilities of the release and list known outstanding issues.
 
-We use the [Sonatype maven repo](https://oss.sonatype.org) for snapshot artifacts, and [Maven Central](http://search.maven.org) for release artifacts. The process of posting snapshots and releases is [described in detail on the Sonatype site](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). If you need access to post snapshots and release packages, please contact John.
+We use the [Sonatype maven repo](https://oss.sonatype.org) for snapshot artifacts, and [Maven Central](http://search.maven.org) for release artifacts. The process of posting snapshots and releases is [described in detail on the Sonatype site](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). If you need access to post snapshots and release packages, please contact John. Once you have access, you will also need to register your code-signing certificate with your Sonatype account.
 For the code, the [maven-release-plugin](http://maven.apache.org/plugins/maven-release-plugin/index.html) takes care of generating many of the artifacts required for a release. It does not generate the distribution package for the server or the source package for the sample broker.
 
-Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases are always created from the master branch, and bugfix snapshots and releases are always created from a release branch. In order to satisfy dependencies at each stage of the release process, the server must be released in three stages:
+Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases are always created from the release branch created for the major release; and bugfix snapshots and releases are always created from the release branch. In order to satisfy dependencies at each stage of the release process, the server must be released in three stages:
 
 1. powertac-core comes first, unless a server release is being made without a corresponding release of one or more of the powertac-core modules. The standard maven release:prepare - release:perform process works well.
 1. Close and release powertac-core using the [Sonatype Nexus server](https://oss.sonatype.org/index.html) before proceeding.
-1. Next we need to prepare powertac-server for release. It should be enough to edit powertac-server/pom.xml and fix the dependencies on powertac-parent to the release version (there should be two of these; one is the powertac.version property). Don't update other dependencies at this point.
-1. Commit the updated powertac-server module.
+1. If the release fails, you will need to abandon the commits made during the failed release process. This is easily done by renaming the release branch with `git branch -m branch-name new-name` and then creating a new release branch for the next attempt. You will then need to force the newly-created release branch to github with `git push -f origin branch-name`.
+1. Next we need to prepare powertac-server for release. On the release branch, it should be enough to edit powertac-server/pom.xml and fix the dependencies on powertac-parent to the release version (there should be two of these; one is the powertac.version property). Don't update other dependencies at this point.
+1. Commit the updated powertac-server module and push it to github as `git push origin release-branch`.
 1. The powertac-server super-module is released in two steps using release:prepare and release:perform.
 1. Close and release powertac-server on the Sonatype Nexus server.
 1. The server-distribution module is not released using maven; rather, it's a download package. So all that's necessary it to edit the dependencies by hand, tag, commit, and push.
-1. The sample-broker module is distributed in source form, so if it is being released, it also needs to be hand-edited to update dependencies, committed, tagged, and pushed.
+1. The sample-broker module is distributed in source form, so if it is being released, it also needs to be hand-edited on the release branch to update dependencies, committed, tagged, and pushed.
 1. Push all changes up to github, including the tags (use git push --tags).
-1. Deploy the new snapshot versions of powertac-core and powertac-server, and update server-distribution and sample-broker to the snapshot version.
-1. For major and minor releases only (not bugfix releases), you need to create the maintenance branches for each released component. You do this as follows: check out the tag that was created by maven during the release:prepare step, then create the branch locally as `git checkout -b release-a.b tagname`, then `git push origin release-a.b`.
+1. If you have created a major release on a branch release-x.y, then you will need to update the master branch of powertac-core, powertac-server, server-distribution, and sample-broker to x.y+1.0-SNAPSHOT. In powertac-core and powertac-server you will need to make this change in all the submodules.
+1. Deploy the new snapshot versions of powertac-core and powertac-server.
 
 Once all the components are available on [Maven Central](http://search.maven.org), you can create and post the actual release package. You do that by tagging the server-distribution release version, then create the release in github.
 
 ### Post-release development
-After a release, there will always be a main development branch for work on the next release, and a release branch for maintenance of the release. Depending on the project state, after a release x.y.z, the pom versions on the main development branch (the master branch) will be updated to either x.y+1.0-SNAPSHOT or x.y.z+1-SNAPSHOT, depending on project plans. The pom versions on the maintenance release branch will start at x.y.1-SNAPSHOT, and only the bugfix id will be incremented as new versions of individual modules are released. The release branch will be named release-x.y.
+After a release, there will always be a main development branch for work on the next release, and a release branch for maintenance of the release. Depending on the project state, after a release x.y.z, the pom versions on the main development branch (the master branch) will be x.y+1.0-SNAPSHOT. The pom versions on the maintenance release branch will start at x.y.1-SNAPSHOT, and only the bugfix id will be incremented as new versions of individual modules are released. The release branch will be named release-x.y.
 
 ## Maintaining backward compatibility
 
