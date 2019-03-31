@@ -33,6 +33,3 @@ Ideas for implementing a broker framework in the R language.
 
 ## [Scenarios](Scenarios)
 A collection of operational scenarios to help clarify and understand how the server works.
-
-## [Server roles and database tables](Role Concept)
-**NOTE:** This applies only to the Grails prototype server. Associations between major server roles and database tables.
