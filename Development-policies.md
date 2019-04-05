@@ -102,11 +102,11 @@ Thoughtful design and careful implementation is the first line of defense agains
 * If you intend to push changes to a shared master branch rather than your own fork, be sure you know what you are doing and completely understand the consequences.
 
 ## Local installation and SNAPSHOT deployment
-After updating server code or other shared artifacts, such as the broker core, it is important to run full-system tests in a local development environment. As long as code depends on the current SNAPSHOT version, the Maven `install` goal will install artifacts in your local Maven repository `~/.m2/repository` where they will override downloads from the Sonatype SNAPSHOT repository. If anything in powertac-core has been changed, then in general it is necessary to do this in two steps: powertac-core, powertac-server. Installation is done with maven:
+After updating server code, it is important to run full-system tests in a local development environment. As long as code depends on the current SNAPSHOT version, the Maven `install` goal will install artifacts in your local Maven repository `~/.m2/repository` where they will override downloads from the Sonatype SNAPSHOT repository. If anything in powertac-core has been changed, then in general it is necessary to do this in two steps: powertac-core, powertac-server. Installation is done with maven:
 ```
   mvn clean install
 ```
-SNAPSHOT deployments are done by substituting `deploy` for `install` in these commands, except that you need credentials for committing to the Sonatype Nexus system. Note that whenever any of the modules in powertac-core is re-installed or re-deployed, you must also install or deploy both powertac-server and broker-core, because otherwise the updates to common or other powertac-core modules will not show up in the running code. It is a *very bad* idea to do partial deployments because of possible negative impacts on colleagues.
+SNAPSHOT deployments are done by substituting `deploy` for `install` in these commands, except that you need credentials for committing to the Sonatype Nexus system. Note that whenever any of the modules in powertac-core is re-installed or re-deployed, you must also install or deploy powertac-server, because otherwise the updates to common or other powertac-core modules will not show up in the running code. It is a *very bad* idea to do partial deployments because of possible negative impacts on colleagues.
 
 ## Releasing code and other artifacts
 A release is a stable foundation on which our stakeholders can base their work. A particular release may contain all or many of these elements:
