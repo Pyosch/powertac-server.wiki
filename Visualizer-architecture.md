@@ -1,5 +1,7 @@
 [_up_](Architecture)<br/>
 
+This page is badly out of date.
+
 # Overview
 This page will lay out the architecture and plan of how the game visualizer will be implemented, along with a description of technologies used and other important information.
 
