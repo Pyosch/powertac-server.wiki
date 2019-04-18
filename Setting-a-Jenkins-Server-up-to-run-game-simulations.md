@@ -24,11 +24,18 @@ Then under "Throttle Concurrent Builds", add :<br/>
 </ul>
 
 # Configure Jenkins
-There's a script to install all 4 jobs needed for the TS to function, which takes an optional parameter : host:port. Without arguments localhost:8080 will be used.
+There's a script to install all 4 jobs needed for the TS to function.<br/>
+For this, you need to add an API token for Jenkins: 
+1. Click your name (upper-right corner).
+2. Click Configure (left-side menu).
+3. Use "Add new Token" button to generate a new one.
 
-    $ ./configure-jenkins.sh {apache-tomcat-url:8080}
+Remember this token, as it can not be viewed afterwards, and it is needed for the tournament properties.<br/>
+Run the script once the HOST, USER and TOKEN are set:
 
-Navigate to http://localhost:8080/jenkins/ and ensure that 4 new jobs were created, called "start-sim-server", "start-boot-server", "abort-server-instance" and "kill-server-instance".
+    $ ./configure-jenkins.sh
+
+Navigate to http://{apache-tomcat-url}:8080/jenkins/ and ensure that 4 new jobs were created, called "start-sim-server", "start-boot-server", "abort-server-instance" and "kill-server-instance".
 
 # Why do I need a Jenkins' Slave?
    The reason of using Jenkins' slave is there is no the need of having a Jenkins master server (a Jenkins installation) for every machine we want to deploy a competition. A Jenkins' slave can be thought as a "thread", which takes its own configuration, and can be deployed to a machine in other to perform a job. Using slaves allow the remote deployment of jobs, which can be performed in a different machine other than the "main" one where the central Jenkins server is installed. Another advantage of slaves is its setup simplicity, and it also can stay "online", waiting for another job to be deployed. Finally, there is not the need to create a different job for each slave: The slave can be reconfigured, and redeployed to the target machine. 
