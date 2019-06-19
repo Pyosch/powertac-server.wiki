@@ -57,6 +57,8 @@ Here is an example of an xml file that specifies an experiment comparing two dif
           <!-- typically 10 or more of these -->
         </instances>
 
+        <reuse-boot-record>true</reuse-boot-record>
+
         <!-- Finally, here are the instances -->
         <treatments>
           <!-- Here we define the instances. Each config will be run n
