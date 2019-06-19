@@ -41,7 +41,7 @@ Here is an example of an xml file that specifies an experiment comparing two dif
         <config-var name="server-main.competitionControlService.gameLength"
                     value="1700"/>
 
-        <instance-def>
+        <instances>
           <!-- These vars are used in each instance. The number of entries here
                determines the number of sims to run for each instance. If
                you wanted to replicate the environment from an archived
@@ -55,17 +55,17 @@ Here is an example of an xml file that specifies an experiment comparing two dif
           <var seeds="filenameS03" boot="filenameB03" weather="filenameW03"/>
           <var seeds="filenameS04" boot="filenameB04" weather="filenameW04"/>
           <!-- typically 10 or more of these -->
-        </instance-def>
+        </instances>
 
         <!-- Finally, here are the instances -->
-        <experiment-instances>
+        <treatments>
           <!-- Here we define the instances. Each config will be run n
                times, where n is the number of per-instance
                vars. Each instance is defined by a single broker
                or config var value. -->
           <broker name="ewiTest022" keepLogs="true"/>
           <broker name="ewiTest023" keepLogs="true"/>
-        </experiment-instances>
+        </treatments>
 
       </experiment-set>
     </powertac-experiment>
