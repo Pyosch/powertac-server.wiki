@@ -7,9 +7,9 @@ If you do not need source, you can operate the server from a [binary release or 
 ## Prerequisites
 
 * Required software
-   * JDK 1.8 or higher
-   * Maven 2 (maven 3.3.x or higher)
-   * git (1.9.0.0 or later)
+   * JDK 1.11 or higher
+   * Maven 2 (maven 3.6.3 or higher)
+   * git (2.17.0 or later)
 * Optional software
    * A decent IDE, preferably one that knows how to work with Spring, AspectJ, and Maven. Most of us use the [Springsource tool suite STS](http://www.springsource.com/developer/sts), a packaged version of Eclipse.
 
