@@ -128,7 +128,7 @@ For the code, the [maven-release-plugin](http://maven.apache.org/plugins/maven-r
 
 Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases are always created from the release branch created for the major release; and bugfix snapshots and releases are always created from the release branch. In order to satisfy dependencies at each stage of the release process, the server must be released in three stages:
 
-1. powertac-core comes first, unless a server release is being made without a corresponding release of one or more of the powertac-core modules. The standard maven release:prepare - release:perform process works well.
+1. powertac-core comes first, unless a server release is being made without a corresponding release of one or more of the powertac-core modules. Start by creating the release branch; the rest of the process takes place on the branch. The standard maven release:prepare - release:perform process works well.
 1. Close and release powertac-core using the [Sonatype Nexus server](https://oss.sonatype.org/index.html) before proceeding.
 1. If the release fails, you will need to abandon the commits made during the failed release process. This is easily done by renaming the release branch with `git branch -m branch-name new-name` and then creating a new release branch for the next attempt. You will then need to force the newly-created release branch to github with `git push -f origin branch-name`.
 1. Next we need to prepare powertac-server for release. On the release branch, it should be enough to edit powertac-server/pom.xml and fix the dependencies on powertac-parent to the release version (there should be two of these; one is the powertac.version property). Don't update other dependencies at this point.
