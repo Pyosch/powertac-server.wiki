@@ -136,8 +136,8 @@ Released artifacts cannot depend on SNAPSHOT artifacts. Major and minor releases
 1. Commit the updated powertac-server module and push it to github as `git push origin release-branch`.
 1. The powertac-server super-module is released in two steps using release:prepare and release:perform.
 1. Close and release powertac-server on the Sonatype Nexus server.
-1. The server-distribution module is not released using maven; rather, it's a download package. So all that's necessary it to edit the dependencies by hand, tag, commit, and push.
-1. The sample-broker module is distributed in source form, so if it is being released, it also needs to be hand-edited on the release branch to update dependencies, committed, tagged, and pushed.
+1. The server-distribution module is not released using maven; rather, it's a download package. So all that's necessary is to create the release branch, edit the dependencies by hand, test, commit, tag, and push both the commit and the tag. At this point, you should be able to go to the server-distribution and see the new release. 
+1. The sample-broker module is distributed in source form, so if it is being released, it also needs to be hand-edited on the release branch to update dependencies, tagged, committed, and pushed.
 1. Push all changes up to github, including the tags (use git push --tags).
 1. If you have created a major release on a branch release-x.y, then you will need to update the master branch of powertac-core, powertac-server, server-distribution, and sample-broker to x.y+1.0-SNAPSHOT. In powertac-core and powertac-server you will need to make this change in all the submodules.
 1. Deploy the new snapshot versions of powertac-core and powertac-server.
