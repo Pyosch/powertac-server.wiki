@@ -12,15 +12,16 @@
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="361.23819"
-   height="255.0443"
+   width="385.32074"
+   height="272.04724"
    id="svg6028"
    version="1.1"
-   inkscape:version="0.91 r13725"
+   inkscape:version="0.92.3 (2405546, 2018-03-11)"
    sodipodi:docname="system-research.svg"
    inkscape:export-filename="/home/jcollins/development/powertac/powertac-server.wiki/figures/system-research-lg.png"
    inkscape:export-xdpi="299.94791"
-   inkscape:export-ydpi="299.94791">
+   inkscape:export-ydpi="299.94791"
+   viewBox="0 0 361.23819 255.0443">
   <defs
      id="defs6030">
     <marker
@@ -33,8 +34,8 @@
        inkscape:isstock="true">
       <path
          id="path4307"
-         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
          transform="matrix(0.8,0,0,0.8,10,0)"
          inkscape:connector-curvature="0" />
     </marker>
@@ -47,8 +48,8 @@
        style="overflow:visible">
       <path
          id="path3891"
-         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
-         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;marker-start:none"
          transform="matrix(-0.8,0,0,-0.8,-10,0)"
          inkscape:connector-curvature="0" />
     </marker>
@@ -161,8 +162,8 @@
        style="overflow:visible">
       <path
          id="path3891-93"
-         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
-         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;marker-start:none"
          transform="matrix(-0.8,0,0,-0.8,-10,0)"
          inkscape:connector-curvature="0" />
     </marker>
@@ -175,8 +176,8 @@
        style="overflow:visible">
       <path
          id="path3891-3"
-         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
-         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;marker-start:none"
          transform="matrix(-0.8,0,0,-0.8,-10,0)"
          inkscape:connector-curvature="0" />
     </marker>
@@ -194,11 +195,11 @@
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
-     inkscape:window-width="1391"
-     inkscape:window-height="759"
-     inkscape:window-x="141"
-     inkscape:window-y="117"
-     inkscape:window-maximized="0"
+     inkscape:window-width="1873"
+     inkscape:window-height="1016"
+     inkscape:window-x="47"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1"
      fit-margin-top="0"
      fit-margin-left="0"
      fit-margin-right="0"
@@ -230,18 +231,27 @@
        ry="38.5" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="204.07349"
        y="383.58362"
        id="text6556"><tspan
          sodipodi:role="line"
          id="tspan6558"
          x="204.07349"
-         y="383.58362">Simulation</tspan><tspan
+         y="383.58362"
+         style="font-size:13px;line-height:1.25">Simulation</tspan><tspan
          sodipodi:role="line"
          x="204.07349"
          y="399.83362"
-         id="tspan6560">server</tspan></text>
+         id="tspan6560"
+         style="font-size:13px;line-height:1.25">server</tspan></text>
+    <ellipse
+       style="fill:#fbf4df;fill-opacity:1;stroke:#000000;stroke-width:0.99999994;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path6781-3"
+       cx="366.28049"
+       cy="285.80823"
+       rx="65"
+       ry="28.999998" />
     <ellipse
        style="fill:#fbf4df;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="path6781"
@@ -251,17 +261,18 @@
        ry="29" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="336.17993"
        y="283.20862"
        id="text6562"><tspan
          sodipodi:role="line"
          id="tspan6564"
          x="336.17993"
-         y="283.20862">Broker</tspan></text>
+         y="283.20862"
+         style="font-size:13px;line-height:1.25">Broker</tspan></text>
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#Arrow1Lstart);marker-mid:url(#Arrow1Lend-6);marker-end:url(#Arrow1Lend)"
-       d="m 331.74835,304.89158 -48.11029,52.6289"
+       d="m 332.87514,305.1076 -49.23708,52.41288"
        id="path6971"
        inkscape:connector-type="polyline"
        inkscape:connection-start="#path6781"
@@ -327,7 +338,7 @@
             <path
                id="path4829-8"
                i:knockout="Off"
-               d="m 67.637,115.765 -13.187,0 0,-41.758 13.187,0 0,41.758 z"
+               d="M 67.637,115.765 H 54.45 V 74.007 h 13.187 z"
                style="stroke-width:3"
                inkscape:connector-curvature="0" />
             <linearGradient
@@ -358,7 +369,7 @@
             <path
                id="path4836-1"
                i:knockout="Off"
-               d="m 115.088,81.095 c 0,6.627 -5.373,12 -12,12 l -88.088,0 c -6.627,0 -12,-5.373 -12,-12 l 0,-66.11 c 0,-6.627 5.373,-12 12,-12 l 88.088,0 c 6.627,0 12,5.373 12,12 l 0,66.11 z"
+               d="m 115.088,81.095 c 0,6.627 -5.373,12 -12,12 H 15 c -6.627,0 -12,-5.373 -12,-12 v -66.11 c 0,-6.627 5.373,-12 12,-12 h 88.088 c 6.627,0 12,5.373 12,12 z"
                style="fill:url(#XMLID_2_-0);stroke-width:6"
                inkscape:connector-curvature="0" />
             <linearGradient
@@ -413,7 +424,7 @@
             <path
                id="path4855-2"
                i:knockout="Off"
-               d="m 59.104,46.693 c 16.863,-15.871 50.599,0 50.599,0 l 0,-29.43 c 0,-5.982 -4.85,-10.832 -10.832,-10.832 l -79.512,0 c -5.982,0 -10.832,4.85 -10.832,10.832 l 0,29.43 c 0,0 33.714,15.871 50.577,0 z"
+               d="m 59.104,46.693 c 16.863,-15.871 50.599,0 50.599,0 v -29.43 c 0,-5.982 -4.85,-10.832 -10.832,-10.832 H 19.359 c -5.982,0 -10.832,4.85 -10.832,10.832 v 29.43 c 0,0 33.714,15.871 50.577,0 z"
                style="opacity:0.48999999;fill:url(#XMLID_3_-5);stroke:none"
                inkscape:connector-curvature="0" />
           </g>
@@ -422,14 +433,15 @@
     </switch>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="436.67993"
        y="452.95401"
        id="text6562-9-8"><tspan
          sodipodi:role="line"
          id="tspan6564-0-9"
          x="436.67993"
-         y="452.95401">Admin</tspan></text>
+         y="452.95401"
+         style="font-size:13px;line-height:1.25">Admin</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-61)"
        d="m 408.5,450.12185 -54,-41"
@@ -438,7 +450,7 @@
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="391"
        y="67.259674"
        id="text4543"
@@ -446,60 +458,66 @@
          sodipodi:role="line"
          id="tspan4545"
          x="391"
-         y="67.259674" /></text>
+         y="67.259674"
+         style="font-size:13px;line-height:1.25"> </tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="551.31445"
        y="103.85817"
        id="text4571"
        inkscape:transform-center-x="-17.512426"
        inkscape:transform-center-y="7.1520575"
-       transform="matrix(0.77607394,0.63064192,-0.63064192,0.77607394,0,0)"><tspan
+       transform="rotate(39.097498)"><tspan
          sodipodi:role="line"
          id="tspan4573"
          x="551.31445"
-         y="103.85817">setup</tspan></text>
+         y="103.85817"
+         style="font-size:13px;line-height:1.25">setup</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="550.22943"
        y="56.709526"
        id="text4575"
        inkscape:transform-center-x="13.948318"
-       transform="matrix(0.74788868,0.66382416,-0.66382416,0.74788868,0,0)"
+       transform="rotate(41.592181)"
        inkscape:transform-center-y="-11.468649"><tspan
          sodipodi:role="line"
          id="tspan4577"
          x="550.22943"
-         y="56.709526">watch</tspan></text>
+         y="56.709526"
+         style="font-size:13px;line-height:1.25">watch</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
-       x="-71.994461"
-       y="460.52701"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="-74.635094"
+       y="460.28552"
        id="text4599"
        inkscape:transform-center-x="-4.1229858"
        inkscape:transform-center-y="-14.249533"
-       transform="matrix(0.63977174,-0.76856498,0.76856498,0.63977174,0,0)"><tspan
+       transform="rotate(-50.225199)"><tspan
          sodipodi:role="line"
          id="tspan4601"
-         x="-71.994461"
-         y="460.52701">login/</tspan><tspan
+         x="-74.635094"
+         y="460.28552"
+         style="font-size:13px;line-height:1.25">login,</tspan><tspan
          sodipodi:role="line"
-         x="-71.994461"
-         y="476.77701"
-         id="tspan4301">interact</tspan></text>
+         x="-74.635094"
+         y="476.53552"
+         id="tspan4301"
+         style="font-size:13px;line-height:1.25">interact</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="427.67993"
        y="467.96829"
        id="text6562-9"><tspan
          sodipodi:role="line"
          id="tspan6564-0"
          x="427.67993"
-         y="467.96829">Visualizer</tspan></text>
+         y="467.96829"
+         style="font-size:13px;line-height:1.25">Visualizer</tspan></text>
     <rect
        style="fill:#eaeaea;fill-opacity:1;stroke:#000000;stroke-width:0.50728893;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect6333"
@@ -510,21 +528,23 @@
        ry="3.2659862" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="161.5"
        y="476.03983"
        id="text6335"><tspan
          sodipodi:role="line"
          id="tspan6337"
          x="161.5"
-         y="476.03983">weather data</tspan><tspan
+         y="476.03983"
+         style="font-size:13px;line-height:1.25">weather data</tspan><tspan
          sodipodi:role="line"
          x="161.5"
          y="492.28983"
-         id="tspan6339">price data</tspan></text>
+         id="tspan6339"
+         style="font-size:13px;line-height:1.25">price data</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-61)"
-       d="m 48.683914,179.76699 -16.774599,30.3578"
+       d="M 47.931735,179.63302 30.395409,210.12479"
        id="path6341"
        transform="translate(186.5,248.86218)"
        inkscape:connector-type="polyline"
@@ -535,14 +555,15 @@
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="188.5"
        y="445.03983"
        id="text6541"><tspan
          sodipodi:role="line"
          id="tspan6543"
          x="188.5"
-         y="445.03983">fetch</tspan></text>
+         y="445.03983"
+         style="font-size:13px;line-height:1.25">fetch</tspan></text>
     <ellipse
        style="fill:#dffbed;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="path6038-1"
@@ -553,18 +574,20 @@
        ry="38" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="309.16406"
        y="386.62625"
        id="text6552-6"><tspan
          sodipodi:role="line"
          id="tspan6554-7"
          x="309.16406"
-         y="386.62625">Visualizer</tspan><tspan
+         y="386.62625"
+         style="font-size:13px;line-height:1.25">Visualizer</tspan><tspan
          sodipodi:role="line"
          x="309.16406"
          y="402.87625"
-         id="tspan3099">webapp</tspan></text>
+         id="tspan3099"
+         style="font-size:13px;line-height:1.25">webapp</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-61)"
        d="M 414.13142,423.9693 377.32481,394.4598"
@@ -582,14 +605,15 @@
        ry="22.98097" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="305.3815"
        y="482.96594"
        id="text6562-3"><tspan
          sodipodi:role="line"
          id="tspan6564-6"
          x="305.3815"
-         y="482.96594">Game log</tspan></text>
+         y="482.96594"
+         style="font-size:13px;line-height:1.25">Game log</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
        d="m 287.61627,425.0865 21.2132,31.81981"
@@ -597,13 +621,14 @@
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:13px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Charter';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="296.7749"
        y="437.00403"
        id="text6562-7"><tspan
          sodipodi:role="line"
          id="tspan6564-5"
          x="296.7749"
-         y="437.00403">write</tspan></text>
+         y="437.00403"
+         style="font-size:13px;line-height:1.25">write</tspan></text>
   </g>
 </svg>
