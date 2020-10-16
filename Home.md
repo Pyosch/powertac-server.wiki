@@ -3,7 +3,7 @@
 ## Introduction
 This space is for managing the development of the server for the Power TAC competitive simulation. Please feel free to add material to existing pages or to create new pages. 
 
-This space is for discussing and communicating design and implementation details of the server. At the [[powertac.org|http://www.powertac.org]] site you will find an overview and public wiki that is primarily focused on the needs of potential participants. 
+Here we discuss and communicate design and implementation details of the server and tools. At the [[powertac.org|http://www.powertac.org]] site you will find an overview and public wiki that is primarily focused on the needs of potential participants and broker developers. 
 
 ## Resources
 * **Specification**: [2020 Power TAC game specification](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3564107).
