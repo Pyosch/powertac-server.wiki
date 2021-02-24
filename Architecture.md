@@ -35,4 +35,4 @@ Ideas for implementing a broker framework in the R language.
 A collection of operational scenarios to help clarify and understand how the server works.
 
 ## [Grid integration](Grid-integration)
-Linking of Power TAC and pandapower
+Linking of Power TAC and a grid model
