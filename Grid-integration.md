@@ -22,9 +22,9 @@ Genco model provides capacity to the wholesale market
 * Change to direct delivery of data PTAC <-> Grid
 * Grid information within powertac
 * Exchange information on where the customers are on the grid
-  Phase 2 - customer demand, gridmodel runs, congestion info comes back
-  Phase 3 - grid congestions are considered in the balancing market
-  Phase 4 - changes in the tariff market (only every 6 timeslots)
+* Phase 2 - customer demand, gridmodel runs, congestion info comes back
+* Phase 3 - grid congestions are considered in the balancing market
+* Phase 4 - changes in the tariff market (only every 6 timeslots)
 
 1. API - Customer model to grid
 2. Grid model service within PTAC to pandapower
