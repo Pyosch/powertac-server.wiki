@@ -9,7 +9,7 @@ The second API determines the interaction between the simulation in Power TAC an
 
 ## Co-Simulation
 
-The grid model docks on phase 2 and phase 3 in each timeslot of the simulation process. After the customer models have decided on the amount of consumption and production in phase 2, the result is transmitted to the grid model via API #2. The model, then, can calculate the power flow and determines imbalances that will be settled in phase 3.
+The grid model docks on phase 2 and phase 3 in each timeslot of the simulation process. After the customer models have decided on the amount of consumption and production in phase 2, the result is transmitted to the grid model via the grid model interface. The model, then, can calculate the power flow and determines imbalances that will be settled in phase 3.
 
 
 
