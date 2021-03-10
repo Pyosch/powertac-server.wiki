@@ -1,3 +1,24 @@
+For the co-simulation of Power TAC and the grid, a python-based grid model is integrated into the Power TAC simulation process. The grid model is based on the python API pandapower and a publicly available dataset on distribution grid topologies, also available as a python API. The grid model is capable of calculating (optimal) power flows of loads allocated to different nodes. The grid model's interaction with Power TAC is determined by two APIs.
+
+## 1. Interaction of Customer Models and Grid
+By this API the customer models are mapped to the grid. Whilst the individual models can be allocated to different nodes of the grid easily, the population models will be allocated based on bundles to different sections of the grid. By this, it is ensured that the statistical performance of the population models is not affected. The API is defined by a json-file.
+
+
+## 2. Interaction of Power TAC and Grid Model (Grid Model Interface)
+The second API determines the interaction between the simulation in Power TAC and the grid model and enables bidirectional information exchange. Power TAC sends information on the consumption and production behavior of the customer models. This information is processed by the grid model by calculating the resulting power flow in the physical grid. The information on congestion is then fed into Power TAC again. Again, the information is exchanged back and forth by json files. The API is designed as a domain service that is called by the server information. Thus, there is no direct link between the customer models and the grid model.
+
+## Co-Simulation
+
+The grid model docks on phase 2 and phase 3 in each timeslot of the simulation process. After the customer models have decided on the amount of consumption and production in phase 2, the result is transmitted to the grid model via API #2. The model, then, can calculate the power flow and determines imbalances that will be settled in phase 3.
+
+
+
+
+
+
+
+## Nodes
+
 Not the brokers responsibility to pay for grid congestion
 
 Tarif transactions stream for the broker
