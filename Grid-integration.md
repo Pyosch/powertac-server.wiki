@@ -34,16 +34,16 @@ Genco model provides capacity to the wholesale market
 
 ## Step 2: Check the API between Power TAC and the grid model
 * Which libraries are we using?
-* Which dataformat (json)?
+* Which data format (json)?
 * what should the messages between Power TAC and the grid model look like?
 * Check Timeslot event: https://github.com/powertac/powertac-server/wiki/Time-management
-* Check tarif of customers and transfer across api
+* Check tariff of customers and transfer across api
 * What is the demand response capacity available? ->  grid model to PTAC
 * Xml files are an api for the server - broker interaction
 * Change to direct delivery of data PTAC <-> Grid
 * Grid information within powertac
 * Exchange information on where the customers are on the grid
-* Phase 2 - customer demand, gridmodel runs, congestion info comes back
+* Phase 2 - customer demand, grid model runs, congestion info comes back
 * Phase 3 - grid congestions are considered in the balancing market
 * Phase 4 - changes in the tariff market (only every 6 timeslots)
 
