@@ -6,7 +6,7 @@ The information will be sent from the grid to power TAC via a json-file containi
 * Node ID
 * Load/generator/storage at node alongside
   * Max. power
-  * 
+  * Min. power (other than zero)
 
 Whilst the individual models can be allocated and adjusted to different nodes of the grid easily, the population models will be allocated based on bundles to different sections of the grid. In other words, we will have blocks of populations assigned to grid nodes for population models. Population blocks in different grid nodes may have conflict of preference in tariffs that should be addressed during API development. By this, it is ensured that the statistical performance of the population models is not affected. The API is defined by a json-file.
 
@@ -14,13 +14,35 @@ Whilst the individual models can be allocated and adjusted to different nodes of
 ## 2. Interaction of Power TAC and Grid Model (Grid Model Interface)
 The second API determines the interaction between the simulation in Power TAC and the grid model and enables bidirectional information exchange. Power TAC sends information on the consumption and production behavior of the customer models for each of the loads, generators and storages at each node back to the grid model. This information is processed by the grid model by calculating the resulting power flow on the physical layer. The information on congestion is then fed into Power TAC again. Again, the information is exchanged back and forth by json files. The API is designed as a domain service that is called by the server information. Thus, there is no direct link between the customer models and the grid model.
 
-a. After the market clearing, power TAC sends a json-file to the grid model containing:
+### Version A. 
+After the market clearing, power TAC sends a json-file to the grid model containing:
 * Node IDs
 * Load/generator/storage at node alongside
   * Power value according to market clearing
   * Max. power value depending on available flexibility
   * Min. power value depending on available flexibility
-  * List of lists with the cost c between two power values [[p1, p2, c1], [p2, p3, c2], …]
+  * List of lists with the cost c between two power values [[p1, p2, c1], [p2, p3, c2], …] ([Additional Information](https://pandapower.readthedocs.io/en/v2.6.0/opf/formulation.html#cost-functions))
+
+Within the grid model, this information is mapped to the corresponding energy resources in the model and an optimal power flow solves the congestions that may appear with the flexibility provided. The resulting power values for each energy resource are sent to power TAC via a json-file. Within power TAC, the provided flexibilities are evaluated and charged accordingly.
+
+### Version B.
+After the market clearing, power TAC sends a json-file to the grid model containing:
+* Node IDs
+* Load/generator/storage at node alongside
+  * Power value according to market clearing
+
+Within the grid model, this information is mapped to the corresponding energy resources in the model and a power flow is run. The grid model then returns a json-file to power TAC containing:
+* Node IDs
+* Lines alongside
+  * Connected node(s)
+  * Line Capacity
+  * Current power transmitted
+* Transformers alongside
+  * Connected line(s)
+  * Max. power
+  * Current power value
+
+Within power TAC the congestions are resolved with the flexibility provided by the energy resources available. The results are sent to the grid model for verification, to start another power flow.
 
 ## Co-Simulation
 
