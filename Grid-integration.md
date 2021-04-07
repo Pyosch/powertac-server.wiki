@@ -1,7 +1,7 @@
-For the co-simulation of Power TAC and the grid, a python-based grid model is integrated into the Power TAC simulation process. The grid model is based on the python API pandapower and a publicly available dataset on distribution grid topologies, also available via an API. The grid model is capable of calculating (optimal) power flows of loads allocated to different nodes. The grid model's interaction with Power TAC is determined by two APIs.
+For the co-simulation of Power TAC and the grid, a python-based grid model is integrated into the Power TAC simulation process. The grid model is based on the python API pandapower and a publicly available dataset on distribution grid topologies, also available via an API. The grid model is capable of calculating (optimal) power flows of loads, generators and storages allocated to different nodes. The grid model's interaction with Power TAC is determined by two APIs.
 
 ## 1. Interaction of Customer Models and Grid (Customer-Grid Interface)
-By this API the customer models are mapped to the grid. Whilst the individual models can be allocated to different nodes of the grid easily, the population models will be allocated based on bundles to different sections of the grid. In other words, we will have blocks of populations assigned to grid nodes for population models. Population blocks in different grid nodes may have conflict of preference in tariffs that should be addressed during API development.  By this, it is ensured that the statistical performance of the population models is not affected. The API is defined by a json-file.
+By this API the customer models are mapped to the grid. Whilst the individual models can be allocated to different nodes of the grid easily, the population models will be allocated based on bundles to different sections of the grid. In other words, we will have blocks of populations assigned to grid nodes for population models. Population blocks in different grid nodes may have conflict of preference in tariffs that should be addressed during API development. By this, it is ensured that the statistical performance of the population models is not affected. The API is defined by a json-file.
 
 
 ## 2. Interaction of Power TAC and Grid Model (Grid Model Interface)
@@ -12,7 +12,7 @@ The second API determines the interaction between the simulation in Power TAC an
 The grid model docks on phase 2 and phase 3 in each timeslot of the simulation process. After the customer models have decided on the amount of consumption and production in phase 2, the production and the demand is mapped and aggregated based on the Customer-Grid Interface. Then, the results are transmitted to the grid model via the grid model interface. Based on these, the grid model calculates the power flow and determines imbalances that will be settled in phase 3.
 
 
-
+[[figures/timeslot-timeline-new.png|width=700px]]
 
 
 
