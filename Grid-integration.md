@@ -27,11 +27,13 @@ Within the grid model, this information is mapped to the corresponding energy re
 
 | Grid side     | Power TAC side |
 | ------------- | -------------  |
-| NodeID        | CustomerID.    |
-| CongestionEvents  | CustomerInfo:consumption/production|
-|CustomerInfo :   updated after OPF |CustomerFlex|
+| `NodeID`        | `CustomerID`    |
+| `CongestionEvents`  | `CustomerInfo`:* *consumption/production|
+|`CustomerInfo` :  * *updated after OPF |`CustomerFlex`|
+|   |`CustomFlexPrice`:* *price for each flexible resource|
 
-
+`CustomerFlex`: Up-reg. capacity--> EV/battery discharge, DR
+Down-reg. capacity--> EV/battery charge
 
 ### Version B.
 After the market clearing, power TAC sends a json-file to the grid model containing:
