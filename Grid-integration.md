@@ -14,6 +14,14 @@ Whilst the individual models can be allocated and adjusted to different nodes of
 ## 2. Interaction of Power TAC and Grid Model (Grid Model Interface)
 The second API determines the interaction between the simulation in Power TAC and the grid model and enables bidirectional information exchange. Power TAC sends information on the consumption and production behavior of the customer models for each of the loads, generators and storages at each node back to the grid model. This information is processed by the grid model by calculating the resulting power flow on the physical layer. The information on congestion is then fed into Power TAC again. Again, the information is exchanged back and forth by json files. The API is designed as a domain service that is called by the server information. Thus, there is no direct link between the customer models and the grid model.
 
+a. After the market clearing, power TAC sends a json-file to the grid model containing:
+* Node IDs
+* Load/generator/storage at node alongside
+  * Power value according to market clearing
+  * Max. power value depending on available flexibility
+  * Min. power value depending on available flexibility
+  * List of lists with the cost c between two power values [[p1, p2, c1], [p2, p3, c2], …]
+
 ## Co-Simulation
 
 The grid model docks on phase 2 and phase 3 in each timeslot of the simulation process. After the customer models have decided on the amount of consumption and production in phase 2, the production and the demand is mapped and aggregated based on the Customer-Grid Interface. Then, the results are transmitted to the grid model via the grid model interface. Based on these, the grid model calculates the power flow and determines imbalances that will be settled in phase 3.
