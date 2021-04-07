@@ -25,6 +25,18 @@ After the market clearing, power TAC sends a json-file to the grid model contain
 
 Within the grid model, this information is mapped to the corresponding energy resources in the model and an optimal power flow solves the congestions that may appear with the flexibility provided. The resulting power values for each energy resource are sent to power TAC via a json-file. Within power TAC, the provided flexibilities are evaluated and charged accordingly.
 
+| Grid side     | Power TAC side |
+| ------------- | -------------  |
+| NodeID        | CustomerID.    |
+| CongestionEvents  | CustomerInfo: 
+                      consumption/production|
+|CustomerInfo :   
+updated after OPF |CustomerFlex:
+                   Up-reg. capacity EV/battery discharge, DR
+                   Down-reg. capacity EV/battery charge|
+
+
+
 ### Version B.
 After the market clearing, power TAC sends a json-file to the grid model containing:
 * Node IDs
