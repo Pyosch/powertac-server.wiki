@@ -25,7 +25,7 @@ After the market clearing, power TAC sends a json-file to the grid model contain
 
 Within the grid model, this information is mapped to the corresponding energy resources in the model and an optimal power flow solves the congestions that may appear with the flexibility provided. The resulting power values for each energy resource are sent to power TAC via a json-file. Within power TAC, the provided flexibilities are evaluated and charged accordingly.
 
-###The back an forth process at each time slot between grid simulation and Power TAC:
+#### The back an forth process at each time slot between grid simulation and Power TAC:
 After phase 2, net consumption of customers and their flexible capacity are defined in Power TAC.
 
 1- Brokers offer tariffs with a regulation rate, this rate is what should be paid to subscribed customers for regulation. The price of customers’ flexibility in OPF would be the regulation rate that customers are subscribed to. Knowing available capacity for each customer and the associated price, grid simulation as OPF runs to dispatch the flexibilities in order to relieve the potential congestion. (output: scheduled regulation)
