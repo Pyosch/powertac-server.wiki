@@ -30,11 +30,11 @@ Within the grid model, this information is mapped to the corresponding energy re
 
 **2-** Brokers offer tariffs with a regulation rate, this rate is what should be paid to subscribed customers for regulation. The price of customers’ flexibility in OPF would be the regulation rate that customers are subscribed to. Knowing available capacity for each customer and the associated price, grid simulation as OPF runs to dispatch the flexibilities in order to relieve the potential congestion. (output: scheduled regulation)
 
-**3-** Brokers also offer the same prices for regulation in the balancing market, yet the balancing market is cleared with a VCG auction and the clearing price for each broker might not be the same as what she offers. Therefore, brokers get paid the clearing price and will pay the customer the predefined rate for flexibility. This means that they can profit from the balancing market if the regulation tariff rate is lower than balancing market clearing price. (Question: the quantity of regulation accepted in the balancing market should be subtracted from what is scheduled in grid simulation as leftover capacity?)
+**3-** Brokers also offer the same prices for regulation in the balancing market, yet the balancing market is cleared with a VCG auction and the clearing price for each broker might not be the same as what she offers. Therefore, brokers get paid the clearing price and will pay the customer the predefined rate for flexibility. This means that they can profit from the balancing market if the regulation tariff rate is lower than balancing market clearing price. (the quantity of regulation accepted in the balancing market should be subtracted from what is scheduled in grid simulation as *leftover capacity*)
 
 **4-** DSO should pay the cost of congestion management (any cost to relieve congestion) to brokers after clearing in the balancing market. Because it is an alternative for grid enhancement. 
 
-**5-** At the end of this stage, leftover capacity would be scheduled to remove any imbalance.
+**5-** At the end of this stage, *leftover capacity* would be scheduled to remove any imbalance.
 
 
 This can be written in a table format as follows:
