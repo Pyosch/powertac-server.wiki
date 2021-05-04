@@ -36,6 +36,7 @@ Within the grid model, this information is mapped to the corresponding energy re
 
 **5-** At the end of this stage, *leftover capacity* would be scheduled to remove any imbalance.
 
+[[figures/timeslot-timeline-grid.png|width=700px]]
 
 This can be written in a table format as follows:
 
@@ -74,7 +75,7 @@ Within power TAC the congestions are resolved with the flexibility provided by t
 The grid model docks on phase 2 and phase 3 in each timeslot of the simulation process. After the customer models have decided on the amount of consumption and production in phase 2, the production and the demand is mapped and aggregated based on the Customer-Grid Interface. Then, the results are transmitted to the grid model via the grid model interface. Based on these, the grid model calculates the power flow and determines imbalances that will be settled in phase 3.
 
 
-[[figures/timeslot-timeline-new.png|width=700px]]
+
 
 
 
