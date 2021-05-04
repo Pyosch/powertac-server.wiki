@@ -26,15 +26,15 @@ After the market clearing, power TAC sends a json-file to the grid model contain
 Within the grid model, this information is mapped to the corresponding energy resources in the model and an optimal power flow solves the congestions that may appear with the flexibility provided. The resulting power values for each energy resource are sent to power TAC via a json-file. Within power TAC, the provided flexibilities are evaluated and charged accordingly.
 
 #### The process between grid simulation and Power TAC:
-**1-** After phase 2, net consumption of customers and their flexible capacity are defined in Power TAC.
+**-** After phase 2, net consumption of customers and their flexible capacity are defined in Power TAC.
 
-**2-** Brokers offer tariffs with a regulation rate, this rate is what should be paid to subscribed customers for regulation. The price of customers’ flexibility in OPF would be the regulation rate that customers are subscribed to. Knowing available capacity for each customer and the associated price, grid simulation as OPF runs to dispatch the flexibilities in order to relieve the potential congestion. (output: scheduled regulation)
+**-** Brokers offer tariffs with a regulation rate, this rate is what should be paid to subscribed customers for regulation. The price of customers’ flexibility in OPF would be the regulation rate that customers are subscribed to. Knowing available capacity for each customer and the associated price, grid simulation as OPF runs to dispatch the flexibilities in order to relieve the potential congestion. (output: scheduled regulation)
 
-**3-** Brokers also offer the same prices for regulation in the balancing market, yet the balancing market is cleared with a VCG auction and the clearing price for each broker might not be the same as what she offers. Therefore, brokers get paid the clearing price and will pay the customer the predefined rate for flexibility. This means that they can profit from the balancing market if the regulation tariff rate is lower than balancing market clearing price. (the quantity of regulation accepted in the balancing market should be subtracted from what is scheduled in grid simulation as *leftover capacity*)
+**-** Brokers also offer the same prices for regulation in the balancing market, yet the balancing market is cleared with a VCG auction and the clearing price for each broker might not be the same as what she offers. Therefore, brokers get paid the clearing price and will pay the customer the predefined rate for flexibility. This means that they can profit from the balancing market if the regulation tariff rate is lower than balancing market clearing price. (the quantity of regulation accepted in the balancing market should be subtracted from what is scheduled in grid simulation as *leftover capacity*)
 
-**4-** DSO should pay the cost of congestion management (any cost to relieve congestion) to brokers after clearing in the balancing market. Because it is an alternative for grid enhancement. 
+**-** DSO should pay the cost of congestion management (any cost to relieve congestion) to brokers after clearing in the balancing market. Because it is an alternative for grid enhancement. 
 
-**5-** At the end of this stage, *leftover capacity* would be scheduled to remove any imbalance.
+**-** At the end of this stage, *leftover capacity* would be scheduled to remove any imbalance.
 
 [[figures/timeslot-timeline-grid.png|width=700px]]
 
@@ -44,9 +44,9 @@ Messages required to exchange in API 2: grid model interface
 | Grid side     | Power TAC side |
 | ------------- | -------------  |
 | `NodeID`        | `CustomerID`    |
-| `CongestionEvents`  | `CustomerInfo`:*Consumption/production*|
+| `CongestionEvents`  | `CustomerInfo`:*Consumption(production)*|
 |`CustomerInfo` :  *updated after OPF* |`CustomerFlex`|
-| `SchedFlex`:  *OPF decides to use to relieve congestion*  |`CustomFlexPrice`:*price for each flexible resource: regulation rate based on tariff*|
+| `SchedFlex`:  *OPF schedules flexibility to relieve congestion*  |`CustomFlexPrice`:*price for each flexible resource: regulation rate based on tariff*|
 
 `CustomerFlex`: **Up-reg.** capacity--> EV/battery discharge, DR -
 **Down-reg.** capacity--> EV/battery charge
