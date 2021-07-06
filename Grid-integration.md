@@ -21,7 +21,7 @@ The grid model is running on a REST "server", implemented in flask on the Python
 The REST server of the grid model can be addressed via a REST call from the Power TAC side. For this call the Spring RestTemplate is implemented as a Java @Service. Via the @Autowired annotation, this service can be called in different locations of the Power TAC server to interact with the grid model.
 
 ### Grid information request
-By extending the url of the REST server with ../gridinfo/<grid_element> Power TAC can request the information about the <grid_element>.
+By extending the url of the REST server with ../gridinfo/<grid_element> Power TAC can request the information about the <grid_element>. Elements are for example 'sgen', 'load' and 'storage'. By retrieving this information from the grid model, the information for the adjustments of the customer models in API 1 can be adjusted.
 
 ### Version A. 
 After the market clearing, power TAC sends a json-file to the grid model containing:
