@@ -12,7 +12,16 @@ Whilst the individual models can be allocated and adjusted to different nodes of
 The described approach ensures that the multiple population model instances can act independently from each other and dependent on the node they are assigned to which might result in different preferences in tariffs. The API is defined by a json-file.
 
 ## 2. Interaction of Power TAC and Grid Model (Grid Model Interface)
-The second API determines the interaction between the simulation in Power TAC and the grid model and enables bidirectional information exchange. Power TAC sends information on the consumption and production behavior of the customer models for each of the loads, generators and storages at each node back to the grid model. This information is processed by the grid model by calculating the resulting power flow on the physical layer. The information on congestion is then fed into Power TAC again. Again, the information is exchanged back and forth by json files. The API is designed as a domain service that is called by the server information. Thus, there is no direct link between the customer models and the grid model.
+The second API determines the interaction between Power TAC and the grid model and enables bidirectional information exchange. Power TAC sends information on the consumption and production behavior of the customer models for each of the loads, generators and storages at each node back to the grid model. This information is processed by the grid model by calculating the resulting power flow on the physical layer. The information on congestion is then fed into Power TAC again. Again, the information is exchanged back and forth by json files. The API is designed as a domain service that is called by the server information. Thus, there is no direct link between the customer models and the grid model.
+
+### REST API for information exchange between the grid model and Power TAC
+The grid model is running on a REST "server", implemented in flask on the Python side. This server needs to be started separately before running simulations with grid considerations. In the standard configuration, it can be accessed via http://127.0.0.1:5000/. This url can be extended with the specific requests mentioned below.
+
+### REST API for information exchange between Power TAC and the grid model
+The REST server of the grid model can be addressed via a REST call from the Power TAC side. For this call the Spring RestTemplate is implemented as a Java @Service. Via the @Autowired annotation, this service can be called in different locations of the Power TAC server to interact with the grid model.
+
+### Grid information request
+By extending the url of the REST server with ../gridinfo/<grid_element> Power TAC can request the information about the <grid_element>.
 
 ### Version A. 
 After the market clearing, power TAC sends a json-file to the grid model containing:
