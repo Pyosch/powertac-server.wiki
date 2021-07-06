@@ -170,14 +170,14 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="2.8284271"
-     inkscape:cx="195.81657"
+     inkscape:cx="260.3249"
      inkscape:cy="88.155521"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
      inkscape:window-width="3840"
      inkscape:window-height="2066"
-     inkscape:window-x="1909"
+     inkscape:window-x="2293"
      inkscape:window-y="-11"
      inkscape:window-maximized="1"
      fit-margin-top="0"
@@ -192,7 +192,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -425,7 +425,7 @@
          x="323.29932"
          y="591.61218"
          id="tspan4273"
-         style="font-size:11px;line-height:1.25;font-family:sans-serif">6</tspan></text>
+         style="font-size:11px;line-height:1.25;font-family:sans-serif">5</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:sans-serif;-inkscape-font-specification:Sans;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
@@ -563,7 +563,7 @@
          x="279.09741"
          y="591.61218"
          id="tspan4247"
-         style="font-size:11px;line-height:1.25;font-family:sans-serif">5</tspan></text>
+         style="font-size:11px;line-height:1.25;font-family:sans-serif">4</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:sans-serif;-inkscape-font-specification:Sans;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
@@ -624,7 +624,7 @@
          x="366.04321"
          y="591.61218"
          id="tspan4273-2"
-         style="font-size:11px;line-height:1.25;font-family:sans-serif">7</tspan></text>
+         style="font-size:11px;line-height:1.25;font-family:sans-serif">6</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend-6)"
        d="m 327.31889,467.7167 21,-33.5"
@@ -688,7 +688,7 @@
          x="238.11459"
          y="591.17535"
          style="font-size:11px;line-height:1.25;font-family:sans-serif;stroke-width:1"
-         id="tspan3841">4</tspan><tspan
+         id="tspan3841">3</tspan><tspan
          sodipodi:role="line"
          x="238.11459"
          y="598.31012"
