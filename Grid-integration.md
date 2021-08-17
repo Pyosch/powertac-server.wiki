@@ -39,9 +39,12 @@ The REST server of the grid model is then addressed via a REST call from power T
 
 Within the grid model, this information is mapped to the corresponding energy resources in the model and an optimal power flow solves the congestions that may appear with the flexibility provided. The resulting power values for each energy resource as well as the flexibility used from each customer are sent to power TAC via a json-string. The resulting balancing controll is then posted to the TariffSubscriptions in order to update the regulation capacity for the balancing control sequence.
 
-Afterwards phase four with the balancing controll starts. In this phase, the price for the remaining capacity is determined.
+Afterwards phase four with the balancing control starts. In this phase, the price for the remaining capacity is determined.
 
 TBD: Within power TAC, the provided flexibilities are evaluated and charged accordingly.
+
+Pricing A:
+During the phase four (BalancingMarket) the price for flexibility is cleared and applied for all flexibility that has been using during phases three and four.
 
 ------- Further Notes ---------
 
