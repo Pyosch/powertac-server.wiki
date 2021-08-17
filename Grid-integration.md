@@ -45,6 +45,11 @@ TBD: Within power TAC, the provided flexibilities are evaluated and charged acco
 
 Pricing A:
 During the phase four (BalancingMarket) the price for flexibility is cleared and applied for all flexibility that has been using during phases three and four.
+->Problem with A: Where does the price for flexibility come from, if the DSO is not supposed to know details of the customers tariffs.
+
+Pricing B:
+Change phase three and four. Clear the balancing market to get a price for the flexibility and then run the opf based on these prices.
+-> Problem with B: If the opf uses up too much flexibility, the price in the balancing market would be affected due to a smaller availability of flexibility.
 
 ------- Further Notes ---------
 
