@@ -1,4 +1,4 @@
-For the co-simulation of Power TAC and the grid, a python-based grid model is integrated into the Power TAC simulation process. The grid model is based on the python API pandapower and a publicly available dataset on distribution grid topologies, also available via an API. The grid model is capable of calculating (optimal) power flows of loads, generators and storages allocated to different nodes. The grid model's interaction with Power TAC is determined by two APIs.
+For the co-simulation of Power TAC and the grid, a python-based grid model is integrated into the Power TAC simulation process. The grid model is based on the python package pandapower and a publicly available dataset on distribution grid topologies, also available via a python package. The grid model is capable of calculating (optimal) power flows of loads, generators and storages allocated to different nodes. The grid model's interaction with Power TAC is determined by two APIs.
 
 ## 1. Interaction of Customer Models and Grid (Customer-Grid Interface)
 By this API the customer models are mapped to the grid. The grid model provides information on the size of the grid in terms of the number of nodes as well as the loads, generators and storages currently operated at these nodes. 
@@ -12,23 +12,23 @@ Whilst the individual models can be allocated and adjusted to different nodes of
 The described approach ensures that the multiple population model instances can act independently from each other and dependent on the node they are assigned to which might result in different preferences in tariffs. The API is defined by a json-file.
 
 ## 2. Interaction of Power TAC and Grid Model (Grid Model Interface)
-The second API determines the interaction between Power TAC and the grid model and enables bidirectional information exchange. Power TAC sends information on the consumption and production behavior of the customer models for each of the loads, generators and storages at each node back to the grid model. This information is processed by the grid model by calculating the resulting power flow on the physical layer. The information on congestion is then fed into Power TAC again. Again, the information is exchanged back and forth by json files. The API is designed as a domain service that is called by the server information. Thus, there is no direct link between the customer models and the grid model.
+The second API determines the interaction between Power TAC and the grid model and enables bidirectional information exchange. Power TAC sends information on the consumption and production behavior of the customer models for each of the loads, generators and storages at each node back to the grid model. The grid model runs an optimal power flow in order to manage arising congestions in the grid. The results of this optimal power flow are then sent back to power TAC via a json file. The API is designed as a domain service that is called by the server information. Thus, there is no direct link between the customer models and the grid model.
 
 ### REST API for information exchange between the grid model and Power TAC
 The grid model is running on a REST "server", implemented in flask on the Python side. This server needs to be started separately before running simulations with grid considerations. In the standard configuration, it can be accessed via http://127.0.0.1:5000/. This url can be extended with the specific requests mentioned below.
 
 ### REST API for information exchange between Power TAC and the grid model
-In order to implement the API, a new GridService is implemented following the implementation of the BalancingMarketService. The GridService extends TimeslotPhaseProcessor and therefore acquires phase 3 after the CustomerModelService, which was used for the BalancingMarketService in the previous Versions of powerTAC, without grid considerations. The BalancingMarketServices therefore moves to phase 4 and the subsequent Services increase by one phase accordingly.
+In order to implement the API, a new GridService is implemented following the implementation of the BalancingMarketService. The GridService extends TimeslotPhaseProcessor and therefore acquires phase 3 after the CustomerModelService, which was used for the BalancingMarketService in the previous Versions of powerTAC, without grid considerations. The BalancingMarketService therefore moves to phase 4 and the subsequent Services increase by one phase accordingly.
 
 [[figures/timeslot-timeline-grid.png|width=700px]]
 
 The phase of the GridService subdivides in the steps, depicted in the following figure: 
 
-[[figures/grid_and_balancing-control-seq.png|width=700px]]
+[[figures/grid_and_balancing-control-seq.png|width=900px]]
 
 After the start of phase 3, the customers at each node are requested from the Customer Repo. Afterwards, the current subscriptions of each customer are requested from the Customers. Along with the information about the subscriptions, the information about the amount of energy used and generated by each customer, as well as the available regulation capacity can be acquired from the TariffSubscription.
 
-The REST server of the grid model is then addressed via a REST call from power TAC. This REST call is designed in correspondence to the WeatherService, which requests weather information from a REST interface during the tournaments. The GridService calls an OpfRequester, which connects via a url request to the grid API on the Python side. During a synchronus request, power TAC sends a json-string to the grid model containing:
+The REST server of the grid model is then addressed via an url request by power TAC. This call is designed in correspondence to the WeatherService, which requests weather information from a REST interface during the tournaments. The GridService calls an OpfRequester, which connects via an url request to the grid API on the Python side. During a synchronous request, power TAC sends a json-string to the grid model containing:
 
 * Node IDs
 * Load/generator/storage of customers at node alongside
@@ -37,11 +37,23 @@ The REST server of the grid model is then addressed via a REST call from power T
   * Min. power value depending on available flexibility per customer
   * List of lists with the cost c between two power values per customer [[p1, p2, c1], [p2, p3, c2], …] ([Additional Information](https://pandapower.readthedocs.io/en/v2.6.0/opf/formulation.html#cost-functions))
 
-Within the grid model, this information is mapped to the corresponding energy resources in the model and an optimal power flow solves the congestions that may appear with the flexibility provided. The resulting power values for each energy resource as well as the flexibility used from each customer are sent to power TAC via a json-string. The resulting balancing controll is then posted to the TariffSubscriptions in order to update the regulation capacity for the balancing control sequence.
+> Maybe we don't even need to provide min and max power seperately, since they would be in the list anyway
 
-Afterwards phase four with the balancing controll starts. In this phase, the price for the remaining capacity is determined.
+Within the grid model, this information is mapped to the corresponding energy resources in the model and an optimal power flow solves the congestions that may appear with the flexibility provided. The resulting power values for each energy resource as well as the flexibility used from each customer are sent to power TAC via a json-string. The resulting balancing control is then posted to the TariffSubscriptions in order to update the regulation capacity for the balancing control sequence. The price for the flexibility, used by the grid model during the optimal power flow, is determined by the regulation rates is the corresponding customer subscriptions.
+
+Afterwards phase four with the balancing control starts. In this phase, the price for the remaining capacity is determined.
 
 TBD: Within power TAC, the provided flexibilities are evaluated and charged accordingly.
+
+Pricing A:
+During the phase four (BalancingMarket) the price for flexibility is cleared and applied for all flexibility that has been using during phases three and four.
+->Problem with A: Where does the price for flexibility come from, if the DSO is not supposed to know details of the customers tariffs.
+
+Pricing B:
+Change phase three and four. Clear the balancing market to get a price for the flexibility and then run the opf based on these prices.
+-> Problem with B: If the opf uses up too much flexibility, the price in the balancing market would be affected due to a smaller availability of flexibility.
+
+------- Further Notes ---------
 
 ### Grid information request
 By extending the url of the REST server with ../gridinfo/<grid_element> Power TAC can request the information about the <grid_element>. Elements are for example 'sgen', 'load' and 'storage'. By retrieving this information from the grid model, the information for the adjustments of the customer models in API 1 can be adjusted.
@@ -69,26 +81,3 @@ Messages required to exchange in API 2: grid model interface
 
 `CustomerFlex`: **Up-reg.** capacity--> EV/battery discharge, DR -
 **Down-reg.** capacity--> EV/battery charge
-
-### Version B.
-After the market clearing, power TAC sends a json-file to the grid model containing:
-* Node IDs
-* Load/generator/storage at node alongside
-  * Power value according to market clearing
-
-Within the grid model, this information is mapped to the corresponding energy resources in the model and a power flow is run. The grid model then returns a json-file to power TAC containing:
-* Node IDs
-* Lines alongside
-  * Connected node(s)
-  * Line Capacity
-  * Current power transmitted
-* Transformers alongside
-  * Connected line(s)
-  * Max. power
-  * Current power value
-
-Within power TAC the congestions are resolved with the flexibility provided by the energy resources available. The results are sent to the grid model for verification, to start another power flow.
-
-## Co-Simulation
-
-The grid model docks on phase 2 and phase 3 in each timeslot of the simulation process. After the customer models have decided on the amount of consumption and production in phase 2, the production and the demand is mapped and aggregated based on the Customer-Grid Interface. Then, the results are transmitted to the grid model via the grid model interface. Based on these, the grid model calculates the power flow and determines imbalances that will be settled in phase 3.
